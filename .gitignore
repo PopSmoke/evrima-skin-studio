@@ -18,9 +18,10 @@
 *.pak
 *.dll
 *.exe
-/app/outputs/EvrimaSkinEditor/palettes/library.json
-/PACKAGE-MANIFEST.json
-/LOSSLESS-STORAGE.json
+*.bin
+/app/studio/editor/palettes/library.json
+/Documentation/PACKAGE-MANIFEST.json
+/Documentation/LOSSLESS-STORAGE.json
 # Local caches and private development settings.
 __pycache__/
 *.pyc
@@ -28,3 +29,8 @@ __pycache__/
 .env
 .env.*
 *.log
+
+*.skin-project.json
+*.skin-library.json
+*.composition.json
+*.tmp

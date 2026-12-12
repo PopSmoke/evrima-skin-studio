@@ -1,0 +1,22 @@
+{
+  "name": "Evrima Skin Studio",
+  "edition": "Idle Edition",
+  "version": "1.14.0-preview",
+  "platform": "Windows x64",
+  "models": 29,
+  "idle_clips": 29,
+  "pattern_choices": 98,
+  "full_resolution_textures": 270,
+  "source_build": 24664737,
+  "texture_storage": "lossless WebP / PNG",
+  "texture_pixels_unchanged": true,
+  "oviraptor_texture_build": 26990233,
+  "oviraptor_textures": 25,
+  "oviraptor_adult_patterns": 3,
+  "texture_comparison_build": 26990233,
+  "base_version": "1.13.0-preview",
+  "gateway_backdrops": 3,
+  "interactive_stages": 2,
+  "studio_backdrops": 4,
+  "composition_presets": 6
+}

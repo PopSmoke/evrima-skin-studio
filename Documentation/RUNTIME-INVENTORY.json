@@ -1,0 +1,457 @@
+{
+  "format": "skin-studio-runtime-inventory",
+  "version": 1,
+  "scope": "Bundled runtime binaries and shipped notice files. Excludes Windows system libraries and game assets.",
+  "components": {
+    "Python": "3.12.14",
+    "NumPy": "2.3.5",
+    "Pillow": "12.3.0",
+    "Tcl": "8.6.12",
+    "Tk": "8.6.12",
+    "SQLite": "3.53.1",
+    "OpenSSL": "OpenSSL 3.5.8 25 Aug 2026"
+  },
+  "pillow_features": {
+    "pil": "12.3.0",
+    "tkinter": "8.6",
+    "freetype2": "2.14.3",
+    "littlecms2": "2.19",
+    "webp": "1.6.0",
+    "avif": "1.4.2",
+    "libjpeg_turbo": "3.1.4.1",
+    "zlib_ng": "2.3.3",
+    "jpg": "8.0",
+    "jpg_2000": "2.5.4",
+    "zlib": "1.3.1.zlib-ng",
+    "libtiff": "4.7.1"
+  },
+  "binaries": [
+    {
+      "file": "runtime/DLLs/_asyncio.pyd",
+      "bytes": 75056,
+      "sha256": "6b9cb4b3dafdf559777a08ed0529cb8669173bc85290817b167a00668b23f8e5"
+    },
+    {
+      "file": "runtime/DLLs/_bz2.pyd",
+      "bytes": 88880,
+      "sha256": "74d7400786810eebb818d34f1dbb3f5c030be84c0051970f3a9efdee9ce2d8ea"
+    },
+    {
+      "file": "runtime/DLLs/_ctypes.pyd",
+      "bytes": 131888,
+      "sha256": "fc308aac12c2c78ee5c12b617b8bbf606758de6ef2e8846f836e7a88ffe87f44"
+    },
+    {
+      "file": "runtime/DLLs/_ctypes_test.pyd",
+      "bytes": 40752,
+      "sha256": "5c48139394a6229e7b1c3955aaf786dd101cb9c2a753385e5fe269e6e6d1cfbf"
+    },
+    {
+      "file": "runtime/DLLs/_decimal.pyd",
+      "bytes": 263984,
+      "sha256": "851d955db66b3c136e106ade17ad1709c0a8c2264dc971123798ae5f7a903e13"
+    },
+    {
+      "file": "runtime/DLLs/_elementtree.pyd",
+      "bytes": 137520,
+      "sha256": "df07d9e114b99411decec48f0f9cd74002240851dd9d25118436055118a78db7"
+    },
+    {
+      "file": "runtime/DLLs/_hashlib.pyd",
+      "bytes": 70448,
+      "sha256": "60570ffbff38c8625aa104eb1156cae2673ed0519c65ba8ce299f0ea6f458816"
+    },
+    {
+      "file": "runtime/DLLs/_lzma.pyd",
+      "bytes": 168240,
+      "sha256": "dbb3de2695a29d50d7d969b1d262583685d3988a5c373e0cf5f5bb9fd390c2ff"
+    },
+    {
+      "file": "runtime/DLLs/_msi.pyd",
+      "bytes": 48944,
+      "sha256": "2f3730d0ebf3add33c68cd49b7a9eedb35fcea5becfa99a99827db88c9db358d"
+    },
+    {
+      "file": "runtime/DLLs/_multiprocessing.pyd",
+      "bytes": 39728,
+      "sha256": "87a57a3530af0ecf24e097b2926de2f57ba63df87ae0176ec189ec2d150dea90"
+    },
+    {
+      "file": "runtime/DLLs/_overlapped.pyd",
+      "bytes": 59696,
+      "sha256": "4aa3ceb250bbd848b4bf5a0561a7ac46469312ccf04166f48da8edbd172bc1ad"
+    },
+    {
+      "file": "runtime/DLLs/_queue.pyd",
+      "bytes": 36144,
+      "sha256": "9743937fe444e4ba22b2abb73b2dcbabc055a459bb1c4866b9bcc9c169396407"
+    },
+    {
+      "file": "runtime/DLLs/_socket.pyd",
+      "bytes": 87344,
+      "sha256": "ed44327a6440523e8714ef30dc4af468339fbe0cb39dad81d7fefea608259204"
+    },
+    {
+      "file": "runtime/DLLs/_sqlite3.pyd",
+      "bytes": 127792,
+      "sha256": "296d11fcb452528a750f97bca64083171551ac7793e6d4299c641d8f1404dc80"
+    },
+    {
+      "file": "runtime/DLLs/_ssl.pyd",
+      "bytes": 180528,
+      "sha256": "547e4613198632c9739b20f093aa14d0103b8969196b7d0a37dfac5905069dbe"
+    },
+    {
+      "file": "runtime/DLLs/_testbuffer.pyd",
+      "bytes": 59184,
+      "sha256": "09497ba1bfa1b765924c45dcf0afdc640e5f55d94d3e67c662a26bc9e2ee3f67"
+    },
+    {
+      "file": "runtime/DLLs/_testcapi.pyd",
+      "bytes": 313648,
+      "sha256": "5915a37e857b09321d52f82e42f10bf19e8a53d2b5e4dc7e790036c9a3cac7e2"
+    },
+    {
+      "file": "runtime/DLLs/_testclinic.pyd",
+      "bytes": 70960,
+      "sha256": "017142e08e41c0b3bc5d780b12640dddd62da9e139979442f8a3976b73e0557f"
+    },
+    {
+      "file": "runtime/DLLs/_testconsole.pyd",
+      "bytes": 31024,
+      "sha256": "e1d7a4ea295e94ff63ff09ab37c1abe968ec48351ab6dd41c738beb1fa26af04"
+    },
+    {
+      "file": "runtime/DLLs/_testimportmultiple.pyd",
+      "bytes": 28976,
+      "sha256": "57263bb1ae62f3b9807531926e7f363dffc8cb4f41dbf6d7d7ce285ce0482b6e"
+    },
+    {
+      "file": "runtime/DLLs/_testinternalcapi.pyd",
+      "bytes": 55600,
+      "sha256": "42d48a71b360bbb67d9a2bebb9961cc631c3b6e1d3ead84e89a0e2045f305dfc"
+    },
+    {
+      "file": "runtime/DLLs/_testmultiphase.pyd",
+      "bytes": 43312,
+      "sha256": "42732e46d44ad6fc5b0eb1ce7a067bcef1c40204bc0c423fba7d781758d4126d"
+    },
+    {
+      "file": "runtime/DLLs/_testsinglephase.pyd",
+      "bytes": 34096,
+      "sha256": "b8a81cac8fb4ed453d5623ed0957efd7b40fd6c54d53f0845e8d6ad2056dbcdb"
+    },
+    {
+      "file": "runtime/DLLs/_tkinter.pyd",
+      "bytes": 70960,
+      "sha256": "d67cd476fc464bf54fdf2a41545aaa64c07c0491abbfa34daf21aabdf54b8573"
+    },
+    {
+      "file": "runtime/DLLs/_uuid.pyd",
+      "bytes": 29488,
+      "sha256": "a6bb9522afcc2833a098100960bfca94b755c39f1cf29e374d7cf551ed9e157e"
+    },
+    {
+      "file": "runtime/DLLs/_wmi.pyd",
+      "bytes": 41264,
+      "sha256": "8471433bbb87c9ad3581ec2c1a71b3be20a81104f1ddcaa2514e89a3a29c5b5b"
+    },
+    {
+      "file": "runtime/DLLs/_zoneinfo.pyd",
+      "bytes": 52016,
+      "sha256": "7d87152c88744e53894ec255a2ca7a1d2d208d64ee2d674a5e11d1d865274bc0"
+    },
+    {
+      "file": "runtime/DLLs/libcrypto-3-x64.dll",
+      "bytes": 8003376,
+      "sha256": "836cfdd01dc3252417b2880bfdd5bb8a2dbde8b5da9583c2fb7def534c5eca9f"
+    },
+    {
+      "file": "runtime/DLLs/libffi-8.dll",
+      "bytes": 43824,
+      "sha256": "9034f55feed4fd07c334b6ec77814bde51d8212ae3d71febe30592e1259ecce4"
+    },
+    {
+      "file": "runtime/DLLs/libssl-3-x64.dll",
+      "bytes": 1599280,
+      "sha256": "63262035f81565bae336dc9be2f6403f1adcd6cf52d447b85c9e28352a39911e"
+    },
+    {
+      "file": "runtime/DLLs/pyexpat.pyd",
+      "bytes": 226096,
+      "sha256": "786a233620f13f7578003cb8a216c95969ea6df2a00c8ba86342612fac90035f"
+    },
+    {
+      "file": "runtime/DLLs/select.pyd",
+      "bytes": 34608,
+      "sha256": "06d9bede4d10609bcef1ae3f73d91eefb200aab5a2a94a18538cb0553f8a5ffa"
+    },
+    {
+      "file": "runtime/DLLs/sqlite3.dll",
+      "bytes": 1623344,
+      "sha256": "c145910db0ee9ae8c9ee836d64fa8b891ec290642903505d85f6694f9ce15e73"
+    },
+    {
+      "file": "runtime/DLLs/tcl86t.dll",
+      "bytes": 1866480,
+      "sha256": "fbfd065f861ec0a90dd513bc209c56bbc23c54d2839964a0ec2df95848af7860"
+    },
+    {
+      "file": "runtime/DLLs/tk86t.dll",
+      "bytes": 1541872,
+      "sha256": "cd2f60075064dfc2e65c88b239a970cb4bd07cb3eec7cc26fb1bf978d4356b08"
+    },
+    {
+      "file": "runtime/DLLs/unicodedata.pyd",
+      "bytes": 1143600,
+      "sha256": "15de2bfd54ad85e7cc8cb3afcc2b9c23c9d7c98c94af355e3e6cc23178652c04"
+    },
+    {
+      "file": "runtime/DLLs/winsound.pyd",
+      "bytes": 34096,
+      "sha256": "a03a6b876e067ca30c36fe71a3198a20ca98dba7b46aa38d920e2eb4b4038710"
+    },
+    {
+      "file": "runtime/Lib/site-packages/numpy/_core/_multiarray_tests.cp312-win_amd64.pyd",
+      "bytes": 79152,
+      "sha256": "7f094da0e564eeda5210aa41e2632258386593a7fc9a108b9168d0214d3ddb0d"
+    },
+    {
+      "file": "runtime/Lib/site-packages/numpy/_core/_multiarray_umath.cp312-win_amd64.pyd",
+      "bytes": 4544816,
+      "sha256": "c196fc778318d8dcf620867d7d628addcb3abb9ea99d235e8103c706a61a7af8"
+    },
+    {
+      "file": "runtime/Lib/site-packages/numpy/_core/_operand_flag_tests.cp312-win_amd64.pyd",
+      "bytes": 27952,
+      "sha256": "56451a7113361d419a0281940280304b4e8af2237c9c522fc3bba2ee9f2ac5c4"
+    },
+    {
+      "file": "runtime/Lib/site-packages/numpy/_core/_rational_tests.cp312-win_amd64.pyd",
+      "bytes": 55600,
+      "sha256": "ea1f81149e0affdc9952418bcb2eaed64516de810c47b419300da353a587a140"
+    },
+    {
+      "file": "runtime/Lib/site-packages/numpy/_core/_simd.cp312-win_amd64.pyd",
+      "bytes": 2426160,
+      "sha256": "fb09a98848426918dbf54897a2a562566c518ed9b43b728f4d54beb64e4af257"
+    },
+    {
+      "file": "runtime/Lib/site-packages/numpy/_core/_struct_ufunc_tests.cp312-win_amd64.pyd",
+      "bytes": 30000,
+      "sha256": "3e2d7ce7fa76b9aeaa26139e6d2a31b63b3dad6b87cf02ce6d4d8bd0ee7af030"
+    },
+    {
+      "file": "runtime/Lib/site-packages/numpy/_core/_umath_tests.cp312-win_amd64.pyd",
+      "bytes": 49968,
+      "sha256": "f60b35e7e15bd286e64262d03846d5e0264bf5fb6574b3250f6c84d8af4ad624"
+    },
+    {
+      "file": "runtime/Lib/site-packages/numpy/fft/_pocketfft_umath.cp312-win_amd64.pyd",
+      "bytes": 292144,
+      "sha256": "bb6c563f0fac979374b5b2525604e238c6afcf59d36fb470482a94ab316130a4"
+    },
+    {
+      "file": "runtime/Lib/site-packages/numpy/linalg/_umath_linalg.cp312-win_amd64.pyd",
+      "bytes": 127792,
+      "sha256": "34a31a96f1e4da16a502347a20a95aa7b35a6e6ed3adc3a10b82bd3dc40b17db"
+    },
+    {
+      "file": "runtime/Lib/site-packages/numpy/linalg/lapack_lite.cp312-win_amd64.pyd",
+      "bytes": 34096,
+      "sha256": "be319e991bb3dc77c88fe3d533db338d4df173f61a4e1b96c711d9a12ba123af"
+    },
+    {
+      "file": "runtime/Lib/site-packages/numpy/random/_bounded_integers.cp312-win_amd64.pyd",
+      "bytes": 223024,
+      "sha256": "36cab0597ac8f16f72e7ca16763f9af616101753751d8570af355fa22388eb1e"
+    },
+    {
+      "file": "runtime/Lib/site-packages/numpy/random/_common.cp312-win_amd64.pyd",
+      "bytes": 175920,
+      "sha256": "b0dbf669852835a9aad407d9da99102e1e4d29eca840d4783ce8018523edc9e7"
+    },
+    {
+      "file": "runtime/Lib/site-packages/numpy/random/_generator.cp312-win_amd64.pyd",
+      "bytes": 600880,
+      "sha256": "8a72f915218244cb09046858d112d6e128591754109a556b4fc80e6f4f458fa7"
+    },
+    {
+      "file": "runtime/Lib/site-packages/numpy/random/_mt19937.cp312-win_amd64.pyd",
+      "bytes": 99632,
+      "sha256": "09759a3ec9d188e9291c131b231ceaf76e6c918419f3d4fbb7bb6617f36f165d"
+    },
+    {
+      "file": "runtime/Lib/site-packages/numpy/random/_pcg64.cp312-win_amd64.pyd",
+      "bytes": 110384,
+      "sha256": "821e0ea62f17407f9f595c8e4f6ed5679c74122c6e5dfc4a4b33c87a368b136d"
+    },
+    {
+      "file": "runtime/Lib/site-packages/numpy/random/_philox.cp312-win_amd64.pyd",
+      "bytes": 94000,
+      "sha256": "2b60fd254ac3b76f41a3d09f17c2d0763258b22489db16a1ecc1d4ee2ac2db67"
+    },
+    {
+      "file": "runtime/Lib/site-packages/numpy/random/_sfc64.cp312-win_amd64.pyd",
+      "bytes": 75568,
+      "sha256": "aed21005f9dbd67c7e7f891df4768b8112cd2a435b92a3413550b2a94342427b"
+    },
+    {
+      "file": "runtime/Lib/site-packages/numpy/random/bit_generator.cp312-win_amd64.pyd",
+      "bytes": 173872,
+      "sha256": "d446e4130b02ae91104ea9077caca80d082e808e561fb4f73d07b676e8bb6089"
+    },
+    {
+      "file": "runtime/Lib/site-packages/numpy/random/mtrand.cp312-win_amd64.pyd",
+      "bytes": 497968,
+      "sha256": "35e662d749ddcc8c9bd981b3c23ef4bc5a7c3c45a60bd99bdd7e255d4a5472af"
+    },
+    {
+      "file": "runtime/Lib/site-packages/numpy.libs/libscipy_openblas64_-9e3e5a4229c1ca39f10dc82bba9e2b2b.dll",
+      "bytes": 20419376,
+      "sha256": "0e3edf17ef2321e8ae882283213c238330c0ecb08f87813b3dff9f05231fd129"
+    },
+    {
+      "file": "runtime/Lib/site-packages/numpy.libs/msvcp140-a4c2229bdc2a2a630acdc095b4d86008.dll",
+      "bytes": 575056,
+      "sha256": "a4c2229bdc2a2a630acdc095b4d86008e5c3e3bc7773174354f3da4f5beb9cde"
+    },
+    {
+      "file": "runtime/Lib/site-packages/PIL/_avif.cp312-win_amd64.pyd",
+      "bytes": 7909168,
+      "sha256": "fdb3aff25d5ebb849199367e74f50849525f80ad69860d363cbae9373b0442eb"
+    },
+    {
+      "file": "runtime/Lib/site-packages/PIL/_imaging.cp312-win_amd64.pyd",
+      "bytes": 2648368,
+      "sha256": "7d5bb1fa6be49f6a402f61938e85c224dc4d17f957535fedf04c3d7b83930ea5"
+    },
+    {
+      "file": "runtime/Lib/site-packages/PIL/_imagingcms.cp312-win_amd64.pyd",
+      "bytes": 288048,
+      "sha256": "63f98bf0c8dc664a194ef313c5bfc998dd364fe9057d825a784be95bf26df276"
+    },
+    {
+      "file": "runtime/Lib/site-packages/PIL/_imagingft.cp312-win_amd64.pyd",
+      "bytes": 2190640,
+      "sha256": "4ebd8fbc2c2499aa852a27afeb17b2c8a2e6a21cf24ab8bc0b63930398e27c27"
+    },
+    {
+      "file": "runtime/Lib/site-packages/PIL/_imagingmath.cp312-win_amd64.pyd",
+      "bytes": 37168,
+      "sha256": "0d7f754d911196fd28c3de7732898d5bd33063c2923ca349a89f240c66fc5027"
+    },
+    {
+      "file": "runtime/Lib/site-packages/PIL/_imagingmorph.cp312-win_amd64.pyd",
+      "bytes": 27952,
+      "sha256": "a1aed40cfb31e192d8eebcb1dec30a7c419e7c7fd10f6204bfadbb6e6099c1af"
+    },
+    {
+      "file": "runtime/Lib/site-packages/PIL/_imagingtk.cp312-win_amd64.pyd",
+      "bytes": 30512,
+      "sha256": "0573f6c6943a4b8c871390df6e6a827cb4f39d018596907f4d0d7d52761f897f"
+    },
+    {
+      "file": "runtime/Lib/site-packages/PIL/_webp.cp312-win_amd64.pyd",
+      "bytes": 431920,
+      "sha256": "17a967b27c52d7b278fdaa8279c0ebdfcf4b69df80ee410b0a3369656d4fa76c"
+    },
+    {
+      "file": "runtime/Lib/venv/scripts/nt/python.exe",
+      "bytes": 277808,
+      "sha256": "eb2f24f221e8f8ba5430e4d9d0247f31eba82907ee6f6b95ae424eacdccbea92"
+    },
+    {
+      "file": "runtime/Lib/venv/scripts/nt/pythonw.exe",
+      "bytes": 265520,
+      "sha256": "aa76344640406b0cc874a3f4cbe18a7c234c508d6b47cc68cad10e4618aca88c"
+    },
+    {
+      "file": "runtime/python.exe",
+      "bytes": 107304,
+      "sha256": "b07b03b9ba866a341a3c13ee69710fbc8d43d4ce2523dee13f6df5c25378d15b"
+    },
+    {
+      "file": "runtime/python3.dll",
+      "bytes": 71984,
+      "sha256": "f91ca7e29e8b4cc9ed7a4a935c1b2558c5c8f23398cb20d7048f977aa16fce8b"
+    },
+    {
+      "file": "runtime/python312.dll",
+      "bytes": 6985520,
+      "sha256": "3b33d49d879dbf3a8aa3fff1bf3859275e76c188a3adec4e7ffe728243652a87"
+    },
+    {
+      "file": "runtime/pythonw.exe",
+      "bytes": 105776,
+      "sha256": "ea3541aa0609bdd9217e8d3919f787b11df301790930260acb677decbd562d1d"
+    },
+    {
+      "file": "runtime/tcl/dde1.4/tcldde14.dll",
+      "bytes": 40752,
+      "sha256": "08658248c196db301bc49618ac01b5e57c0e8d6c2aba1e922183ddb81906e715"
+    },
+    {
+      "file": "runtime/tcl/reg1.3/tclreg13.dll",
+      "bytes": 37680,
+      "sha256": "00f6a367b93214ec4fe0a5c76af42b549dc9fcd561f2efcf0e19d86d0e2e3a1c"
+    },
+    {
+      "file": "runtime/tcl/tix8.4.3/tix84.dll",
+      "bytes": 386352,
+      "sha256": "ab2a722bd2aabe5983a7eabca45608c9a334826f95b17f59db2530d401e9fe8f"
+    },
+    {
+      "file": "runtime/vcruntime140.dll",
+      "bytes": 124544,
+      "sha256": "d5e4d9a3e835fa679450145d6a7d94e36573a509317111904d9b3712c30d9066"
+    },
+    {
+      "file": "runtime/vcruntime140_1.dll",
+      "bytes": 49792,
+      "sha256": "1f2d41c4aa5db0bc33ebf7b66d72943a817d7ce6cbe880502a9403823633093f"
+    }
+  ],
+  "notices": [
+    {
+      "file": "runtime/Lib/site-packages/numpy/_core/include/numpy/random/LICENSE.txt",
+      "bytes": 1039,
+      "sha256": "d544761558b510866c21f7e8a2d5716fca76e0b98117e3b6b86314db7244d150"
+    },
+    {
+      "file": "runtime/Lib/site-packages/numpy/ma/LICENSE",
+      "bytes": 1616,
+      "sha256": "d78dbb208b80d92b4d333e41a4baae50d12444f46e53199fa7726a91de6e2da7"
+    },
+    {
+      "file": "runtime/Lib/site-packages/numpy/random/LICENSE.md",
+      "bytes": 3582,
+      "sha256": "b4bc2f4fa1c95778f1ed3dd8f14706bece399475b978f9f34b5d3cd72521b48a"
+    },
+    {
+      "file": "runtime/Lib/site-packages/numpy-2.3.5.dist-info/LICENSE.txt",
+      "bytes": 46841,
+      "sha256": "596b953e1dcbe829b32ae444387efa15003fc6abdeca8a2179f364a6364c286e"
+    },
+    {
+      "file": "runtime/Lib/site-packages/pillow-12.3.0.dist-info/licenses/LICENSE",
+      "bytes": 78016,
+      "sha256": "4f7866a74802c6326f81faff59a56546b6aec2b10b91973e0e9308de95e79857"
+    },
+    {
+      "file": "runtime/LICENSE.txt",
+      "bytes": 25066,
+      "sha256": "886a0ead2d89030ee62dbff52b04e47ab91998341295bb9c56fb952b4e081c7a"
+    },
+    {
+      "file": "runtime/tcl/tk8.6/demos/license.terms",
+      "bytes": 2307,
+      "sha256": "0d1e4405f6273f091732764ed89b57066be63ce64869be6c71ea337dc4f2f9b5"
+    },
+    {
+      "file": "runtime/tcl/tk8.6/license.terms",
+      "bytes": 2307,
+      "sha256": "0d1e4405f6273f091732764ed89b57066be63ce64869be6c71ea337dc4f2f9b5"
+    }
+  ]
+}

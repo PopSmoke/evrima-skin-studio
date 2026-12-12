@@ -1,0 +1,55 @@
+EVRIMA SKIN STUDIO   /   1.14.0 PREVIEW
+
+Try a preset
+
+1. Open a design. Press F4 for Scene and choose Cinematic still.
+   Select Browse presets or press Ctrl+B in the photo window.
+2. Choose a built-in shot, or use Choose folder to browse your own
+   .composition.json files. Search by name. Previous and Next move
+   between pages of six previews. Refresh rescans the selected folder.
+3. Select a card and choose Apply preset, or double-click a card.
+   Adjust framing and save a PNG with Ctrl+S. Save composition with
+   Ctrl+Shift+S keeps your adjusted settings for another design.
+
+The browser shows your current skin at preview detail. Applying a
+preset uses its saved texture detail. The photo window leaves the
+editor camera and lighting unchanged. Only the selected folder is
+scanned. The browser forgets that folder when you close it.
+
+Render a collection
+
+1. Open Library and choose Clear to reset the filters. To render just
+   one collection, select it after clearing the filters.
+2. Choose Batch render. The list follows the active filters and sort
+   order across all pages. Click a row to preview the design. Use the
+   checkmark or Space to include or exclude it. Check the total.
+3. Choose a composition, select an output folder and review Filenames.
+   Try one design first to check the crop and naming. For 2 to 12
+   designs, Contact sheet adds a comparison PNG with names and colors.
+4. Choose Render PNGs. Progress shows how far the job has advanced.
+   Cancel or Escape stops further exports. Completed PNGs remain in
+   the output folder. Use Unfinished to select remaining designs
+   for another attempt before leaving the batch window. A contact sheet
+   includes only designs from one fully successful run.
+
+Existing filenames are preserved. Studio adds a number when a name
+is already taken. Review any design names included in filenames
+before sharing the exported images.
+
+Transfer colors from Library
+
+1. Open the destination project in the editor. Lock the regions you
+   want to keep in Colors.
+2. In Library, select the design whose colors you want. Choose
+   Transfer colors and review the preview on your current model.
+3. Choose the regions to copy. Turn on Include alpha only if you
+   also want the source alpha channel. Locked, hidden and unavailable
+   regions remain protected.
+4. Choose Apply colors to make one edit. Back in the editor, Ctrl+Z
+   restores the previous design. Save project keeps the new skin.
+
+Keep your work
+
+The offline update creates a separate folder. Your existing library
+and projects stay in their original locations. The preview is unsigned.
+Keep personal designs and rendered files outside the application folder.

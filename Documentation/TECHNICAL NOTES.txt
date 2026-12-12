@@ -1,0 +1,353 @@
+EVRIMA SKIN STUDIO   /   1.14.0 PREVIEW
+
+Check a download
+
+For an offline SHA-256 check, open PowerShell in the folder containing
+the ZIP and run the appropriate command.
+
+    Get-FileHash -Algorithm SHA256 .\EvrimaSkinStudio-1.14.0-preview.zip
+    Get-FileHash -Algorithm SHA256 .\SkinStudio-1.14.0-Update.zip
+
+Compare the complete 64-character hash with the digest supplied by
+a trusted release source. Uppercase and lowercase represent the same
+value. A .sha256 file contains the hash and the matching ZIP name.
+If the values differ, stop and obtain a fresh copy.
+
+After extraction, run Documentation\Verify-Installation.cmd to check
+the files listed in PACKAGE-MANIFEST.json. This check detects missing
+or changed files in that list. It does not authenticate a publisher
+or inspect unrelated files you add to the folder. This build is unsigned.
+
+Batch rendering
+
+Each selected library design becomes a separate image using the chosen
+composition. The original projects, library and existing images stay
+in place. A contact sheet makes one combined image from the current
+design and selected History snapshots. Export collection saves editable
+library data including notes. Choose the format that suits the recipient.
+
+Choosing a file for the task
+
+Save project             Editable animal, pattern, settings and colors
+Save studio setup        Camera, background and lighting in the editor
+Save composition         Reusable framing, pose and cinematic treatment
+Save set in History      Up to 12 named versions for comparison
+Save library             Designs, collection memberships and notes
+Save PNG                 One finished image without framing guides
+Batch render             One PNG per selected library design
+
+To reproduce a photo, reopen its project and load the composition in
+Cinematic still. This restores the shot inside the photo window. It
+leaves the editor's light, camera, project and Undo list intact.
+The composition can use a solid color or a built-in scene. A local
+picture is available for this session only. Composition files exclude
+personal paths, source images, designs and notes. A composition is a
+UTF-8 JSON file up to 64 KiB with the .composition.json extension.
+It stores the texture detail and silhouette smoothing used for the
+photo. Orbit quality is a separate preference for the editor.
+
+Cross-species reuse keeps the camera angles and relative framing.
+Studio uses the same phase of a different idle clip, or the reference
+pose if no clip is available. The resulting silhouette may differ.
+Recheck the crop before exporting a sheet with different species.
+
+Use Scene > Cinematic still > Contact sheet to compare different skins
+under one composition. The selection limit is 12 designs, including
+the current one if selected. The PNG can show design names, species,
+pattern, growth, swatches and a personal picture used as a background.
+Scene > Turntable > 8 views shows the same design from eight angles.
+
+Rendering and inspection
+
+Clearing 3D and Sunlit glade share simplified Gateway scenery. Orbiting
+changes your view of the small stage around the animal. The fixed
+woodland pictures remain available. Both stages focus on the animal
+throughout the orbit. Neither simulates the full game environment.
+The scenery uses a separate OpenGL surface up to 2048 x 1280. Its
+pitch is limited to -3 through 70 degrees. The model keeps its own
+resolution and lighting. If the driver cannot draw the stage, the
+editor falls back to Graphite.
+
+View > Orbit quality controls detail while turning the model. Fast
+and Balanced may temporarily use fewer pixels in large views. Full
+uses the selected viewport detail even while moving.
+Pause or release the pointer to see the final detail. Check color and
+contrast on the settled frame. Full screen uses the same behavior.
+In full screen, press B to cycle the built-in backdrops or Shift+B to
+go back. Press G to check on gray and G again to return. Changing the
+backdrop keeps the current skin. R toggles the reference strip of
+sRGB skin swatches and neutral tones. The strip is a visual aid and
+stays out of saved images. Inspect raw channel values to compare
+colors beyond the display range.
+
+View > Smooth silhouette softens the boundary between model and scene.
+Use a transparent portrait for a cutout. The analysis tools use model
+coverage independently of presentation smoothing. The option starts
+off each session and takes extra time on large displays. Zoom, lighting,
+pose and scene can affect perceived visibility.
+
+A turntable holds one pose and uses consistent scale across the orbit.
+The contact sheet arranges eight views in two rows. Angle analysis fits
+each view separately and excludes ground shadows from measurements.
+Consequently its pictures may differ in framing from a turntable.
+
+A checkpoint set keeps up to 12 named designs separately from the
+session Undo list and library. Keep an editable project in addition to
+any pictures or animations you share.
+
+Compare versions uses the same viewing angle on both sides. Different
+species may be fitted at different scales. A swatch can hide differences
+in negative values, high intensities and alpha. Select a region to
+inspect its numeric values. A full restore replaces the model settings
+and all color regions. Studio asks before changing locked colors.
+Ctrl+Z undoes it.
+
+Transfer colors copies exact stored channels into the current design.
+Leave Include alpha off to keep the destination alpha. Enable it to
+copy the source alpha with the selected RGB channels. Region locks
+still apply. Some regions may be unavailable for a particular sex,
+texture or eye setting. A transferred color can look different on
+another pattern, especially when the painted base texture changes.
+
+Opening an editable project up to 1 MiB in a comparison slot supplies a
+temporary source for that window. Use the editor's File menu for compact
+color JSON. Save the current project after applying any wanted changes.
+
+Scene > Cinematic still holds the current pose and angle. The frame,
+look and vignette belong to that photo. The thirds grid stays out of
+the PNG. A local picture behind the model will appear in the export.
+For a transparent cutout, use Scene > Save portrait PNG with Transparent.
+
+Files and preferences
+
+A project stores the editable dinosaur and skin. A compact skin stores
+color data. A library groups complete designs and notes. A studio setup
+stores a reusable camera, backdrop and lighting combination. Keep each
+file type separate. An update creates a fresh application folder and
+does not migrate your personal files or preferences.
+
+Open workspace settings from File. With Remember workspace enabled,
+camera slots, sidebar layout, lighting and built-in scene controls can
+survive a restart. Without this option the camera slots last for this
+session. To share a setup, use a built-in backdrop or solid color.
+Personal images and reference photos are excluded from setup files.
+A portrait from Scene fits the animal to 16:9. Card and viewport aspect
+ratios may show different edges of the same backdrop.
+
+Key and fill strengths range from 0 to 200% of the selected light color
+preset. At 100% each, with rim off, the original Studio controls apply.
+Key direction is relative to the camera. Rim strength ranges from 0 to
+100%. Choose Top, Left or Right and Neutral, Warm or Cool. A consistent
+camera, pose and light make it easier to compare several backgrounds.
+
+Collection names span 1 to 40 printable characters. Each design may
+belong to one collection. Unfiled and All collections are reserved for
+the filter. Collection membership is library metadata. It stays out of
+skin JSON, project data and group matching for duplicates.
+
+The inspector compares the relative luminance of each visible outline
+pixel with that of its adjacent background pixels. The edge of the
+window itself does not count. The percentage changes with camera angle,
+zoom, backdrop and lighting. Hue and movement also affect visibility.
+
+Duplicates must share the species, pattern, sex, growth, Prime state,
+variation, default eye setting, exact RGBA values and extra overrides.
+Two designs can look identical in hex while retaining different exact
+values. A group can contain distinct notes and testing records.
+
+Scene controls
+
+The three 4K woodland views are fixed compositions using Gateway scenery.
+The dinosaur stays interactive. Environment reflections, in-game lighting
+and camera movement through the forest are outside this preview. The
+optional ground shadow approximates contact with a level floor. Turn it
+off for flying poses or pictures without a visible floor.
+
+Scene changes leave skin data, project history and lighting untouched.
+Choose View to change the light on the dinosaur. The neutral check uses
+#777777 at 100% with no shadow. Directly selecting the Neutral gray tile
+keeps the current brightness and shadow controls. Return restores the
+previous setup until another scene change. Reset restores Graphite.
+Use workspace preferences to remember built-in scenes or a solid color.
+
+Local image reads a still PNG, JPEG or WebP up to 48 MiB, 32 megapixels
+and 12,000 pixels per side. Studio resolves orientation, fits the source
+within 4096 x 4096 and keeps the picture in memory for this session.
+Workspace preferences reopen on Graphite if a local picture was active.
+Photo pixels are visible in cards, portraits and normal saved images.
+Use Transparent when you want to share the dinosaur alone.
+
+The picture fills each frame. Increase Background zoom to create room
+for movement. Drag with the right mouse button to move the scene. Fit
+resets framing. A wide card crops more than a 16:9 portrait. Neither
+changes the design. Pattern and library thumbnails retain a consistent
+plain backdrop. Preview detail under View still controls texture detail
+when exporting a large image.
+
+Workspace
+
+Colors offers four quick palettes and the original colors. Check a box
+beside a region to keep that color while trying quick palettes and Shuffle.
+Unlock all clears these session locks. The full palette browser can honor
+body locks on request. Manual edits, imports and Experiment Lab work
+independently.
+
+Choose the species at the top. Pattern cards show your design in a fixed
+pose, even when the main preview is moving. The arrows page through longer
+lists. All patterns opens the full comparison and contact sheet tools.
+
+Model has growth, sex, variation and Prime. View has lighting, detail and
+image saving. Tools has experiments, checkpoints, recovery and workspace
+preferences. Library opens your saved skins and notes.
+
+Interactive inspection
+
+Click to find nearby color controls. Several can contribute at once.
+Click a color name to see its effect in orange. Compare original holds the
+current camera, pose and lighting while you drag the divider. Escape or Back
+to edit restores the normal view. Changes to the camera or design end
+inspection. Inspection overlays stay out of projects and saved pictures.
+
+The inspector measures visible differences with a pair of 256 px texture
+tests per color. A tiny, hidden or saturated area can give incomplete
+results. Zoom closer or use Tools > Detailed color tests for another look.
+Painted body textures have limited support. Preview labels identify extra
+pattern choices whose in-game numbers are unverified.
+
+OVIRAPTOR
+Choose Oviraptor and set Growth to 100% to compare its three adult patterns.
+Adult pattern 1 uses the stored material. Adult patterns 2 and 3 are manual previews.
+Their playable pattern numbers have not been verified. Younger dinosaurs share age-specific patterns.
+To see all three side by side, open All patterns and enable Include extra previews.
+Save a Studio project to keep the selected pattern.
+
+All 25 Oviraptor texture files come from Steam build 26990233. The base catalog and
+animations remain from build 24664737. The portable edition also includes the
+verified dinosaur distance detail and the View > Texture changes window.
+
+Windows x64 portable package
+
+START
+1. Extract the ENTIRE ZIP into a folder you can write to.
+2. Double-click Open-Skin-Studio.cmd in the extracted folder.
+3. Keep runtime, app and Documentation beside the launcher. You can move the whole
+   folder to another location or drive. No Python installation, Steam launch,
+   server connection or installed game files are required by this package.
+
+INCLUDED
+29 dinosaur models, 98 pattern/texture choices, original full-resolution source
+textures, supported growth/prime shapes, one recovered idle per dinosaur,
+the tested palette library and its reference pictures, and the private runtime.
+The portable edition contains only Studio assets and the supported idle clips.
+
+USE
+Select a dinosaur and pattern. Edit colors with the picker, hex input or Raw RGBA.
+Raw values preserve negative, tiny and large finite numbers without a 0–1 clamp.
+Play pauses/resumes the idle. Loop, Speed, Restart and the timeline control it.
+Pose restores the original mesh pose. Drag to orbit. Scroll to zoom.
+Prime previews the supported shape. It does not determine in-game prime status.
+Keep Default eyes enabled for the original eyes.
+Browse under Colors opens the palette library. Apply uses body colors on the current model.
+Experiment Lab adds channel/section locks, value sweeps and seeded variations.
+Sweep mode can link all body-shader sections, link chosen sections, or create
+a two-section grid. Grids try every combination of two lists (maximum 24).
+Use one value to hold a section fixed. Negative-pair starting points set up
+Body/flank, Body/underbelly or Markings/flank while preserving channel locks.
+Body sections share a shader. Eyes remain separate. Visible interactions depend
+on species, pattern, sex, growth and colors. Batch notes list exact assignments.
+It uses a snapshot of the current design. Apply selected changes it with Undo.
+Up to 24 results are previewed one at a time using existing assets. Cancel or
+clear results anytime. No preview cache is written to disk. Eyes start locked.
+Export selected saves a named JSON. Export all creates a new folder with settings
+notes. Preview differences and bright colors are not proof of in-game emission.
+Recipes / saved sweep settings keeps tagged, searchable experiment recipes in
+a small JSON collection. Use them on the current skin. No source model is stored.
+Preset names, tags and favorite edits are kept on selection, filtering, saving
+and closing. Invalid details remain open for correction. Keep details is optional.
+Discover searches isolated bright channels, signed contrasts, negative mask
+pairs and float32 neighbors. Rank by vivid color, brightness, low white clipping
+or four-state interaction response. Save findings preserves exact inputs and
+measurements. Read COLOR DISCOVERY.txt for examples, controls and limitations.
+Favorite results, export only favorites, or keep them in My skin library before
+rerunning. Result tools also exports labeled contact sheets on demand.
+Refine this result makes a selected result the new lab baseline. Choose a section
+and percentage range. Zero channels use the explicit range. Locks still apply.
+Tools > Presets and workspace provides exact slot copy/paste, tagged
+color presets, a numeric skin-difference inspector and export range checks.
+Export profiles report issues without changing values or guaranteeing acceptance.
+Workspace settings may retain the export folder path on this computer.
+With both workspace checkboxes selected, the same settings also retain
+up to eight recent project paths. Clear the list in File > Recent projects.
+Keep workspace-preferences.json private. Use a studio setup to share a look.
+My skin library's Record in-game test adds a date, model context, server/build,
+preview-match rating and observations. Save the library to retain these records.
+Compare skins and checkpoints shows A/B colors on matching model settings,
+camera, light and reference pose. Keep up to 12 named checkpoints. Save set keeps
+their exact colors and model settings in a small JSON. Load set merges safely.
+Apply B colors keeps the current model. Restore B restores B's original setup.
+Both support Undo. Save comparison PNG exports the current successful pair.
+All patterns renders the current colors on each available
+pattern with matching camera and pose. Asset-only textures are optional and
+labeled. Select a card to apply with Undo, save its editable project, or save a
+contact sheet. Rendering is sequential, cancellable, and uses existing assets.
+My skin library keeps up to 500 complete designs with
+favorites, searchable tags and your own in-game test notes. Save library writes
+a small JSON collection. Open library restores it. No pictures or assets are
+stored. Apply colors or restore a complete design with Undo. Unsaved library
+changes prompt on Studio exit. Export selected JSON uses the design name.
+Detailed color tests probes one color slot with two RGB
+values and highlights pixels that change in the fixed-camera preview. Values
+can be negative or extreme. Alpha and the working design remain unchanged.
+This measures displayed differences, not recovered anatomical masks. Save PNG
+exports the labeled comparison. No new assets or stored thumbnail cache.
+
+SAVE
+Draft recovery is optional and off at startup. Choose a separate recovery JSON
+file in the sidebar to update it after valid design changes (about 1.5 seconds).
+Reopen it with File > Open project or skin after a restart. Enable recovery again each session.
+The copy stores exact design/model settings, not lighting, library or Undo history.
+Save copy now retries a failed update. Stop recovery keeps the file. The latest
+valid draft is flushed on normal exit. A recovery copy is not a manual save;
+automatic updates replace its previous contents, so use a separate project too.
+Preview lighting controls (below texture size) offer Studio, Soft neutral, Warm,
+Cool and Dim presets, camera-relative light direction, and 0–2x strength. Reset
+restores the original light. These are approximate Studio lights.
+Comparisons share the chosen light.
+Lighting stays outside skin JSON. Enable Remember workspace to retain it.
+Undo / Redo restores up to 30 design changes with exact values and model settings.
+New edits replace the redo branch. History stays in this session, with no images
+or assets stored. Ctrl+Z / Ctrl+Y / Ctrl+Shift+Z work outside text fields. Use the
+toolbar while typing. Library metadata and files are not part of design history.
+Name the design, then use Export skin > Save skin JSON to save <Design name>.json. Invalid Windows
+filename characters become underscores. Older compact skin JSON still imports.
+Save project retains species, pattern, growth, prime and the editable design.
+Compact exports contain colors, not those model settings. Keep a project file
+as well if you want to restore the full setup. Save image writes a PNG.
+Your designs are saved only at the destination you choose. This ZIP contains
+no personal saved designs.
+
+PREVIEW LIMITS
+Studio lighting is approximate. Materials for some legacy/experimental models
+are not fully verified. Four species have verified growth/prime size curves;
+22 others have experimental elder shapes, and three retain reference geometry.
+Adult idles are applied to the displayed proportions. These are not the game's
+full animation graph, age-specific movement, environment or postprocessing.
+Palette pictures remain earlier reference tests, as identified in the library.
+
+TROUBLESHOOTING
+Run from the extracted folder, not inside the ZIP. A Windows graphics driver
+with working OpenGL is required. No administrator install is needed.
+If startup fails, check app/studio/editor/last-error.txt or
+%LOCALAPPDATA%/EvrimaSkinStudio/startup-error.txt. This release is not code-signed;
+Windows or organization policies may restrict downloaded programs.
+
+ABOUT
+An independent offline preview tool. Not an official game release.
+Game asset provenance: recovered build 24664737. Models/textures remain the
+original game's assets. No redistribution rights are granted by this package.
+Runtime third-party notices are in runtime/LICENSE.txt and the NumPy/Pillow
+distribution metadata and license folders under runtime/Lib/site-packages.
+
+COMPACT TEXTURE STORAGE
+Textures and palette pictures use lossless compression. No texture resolution,
+color precision, dinosaur model, pattern or adult idle has been removed.

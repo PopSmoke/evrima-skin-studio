@@ -1,0 +1,202 @@
+EVRIMA SKIN STUDIO   /   1.14.0 PREVIEW
+
+1.14.0 local checks
+
+Rendered selected library designs with a saved composition and compared
+the result pixel for pixel with the previous release. Checked cancelling
+after one save, retrying failed items, closing during rendering, and
+preserving the active project. Tested 500 duplicate names, concurrent
+saves, existing files and interrupted writes.
+
+Rendered six designs across two Library pages. Checked filtered batches,
+the optional labeled contact sheet and collisions with existing output.
+Exercised the catalog across 29 species and 98 available patterns.
+
+Previewed all six built-in compositions and tested local folder search,
+paging, invalid files, refresh and applying a preset at full detail.
+Checked direct Library transfers between species, locks, optional alpha,
+Cancel, repeated transfers and single-step Undo.
+
+These checks cover local preview and export. They do not predict how
+a server will handle a skin or guarantee an in-game color match.
+
+1.13.0 local checks
+
+Verified motion previews on Windows in Fast and Balanced with visible
+frame samples. Full uses native detail. Also tested the fallback display
+path. Checked native RGB, depth and Inspector readings on release and
+pause, including during playback, in full screen and during capture.
+
+Transferred selected regions across species, including negative,
+high-range and alpha values. Verified locked and hidden regions,
+editable and default eyes, cancellation, source file validation,
+single-step Undo and preservation of the active project.
+
+Saved and reopened a composition with a held pose, off-center framing,
+custom lighting, grade and a different texture resolution. Reopening
+restored the same pixels. Checked invalid files, private backdrop
+exclusion, cancellation and cross-species application. Checked all
+five cinematic aspect ratios and confirmed clean PNG output.
+
+Rendered all 98 patterns across 29 species. Checked contact sheets
+with 12 designs from four species, long names and an active project.
+Tested changing selections while rendering, cancelling, closing early,
+image dimensions, saved pixels and protected files. Confirmed legacy
+workspace defaults and opt-in persistence for orbit quality.
+
+Use Verify-Installation.cmd and Check-Editor.cmd to check a local copy.
+These tests cover one Windows and NVIDIA configuration. Checks for
+other drivers and in-game appearance remain outstanding.
+
+1.12.0 local checks
+
+Rendered 98 patterns across 29 species. Compared three original
+Clearing 3D camera views to 1.11.0 pixel for pixel. Checked ten
+Sunlit glade views, including foreground RGB and depth, and high
+and low camera positions on an ultrawide frame.
+
+Checked motion previews on a still backdrop and both stages. Tested
+fast release, full-screen drag, pause while dragging, playback, and
+capture during movement. Matched the settled image, depth mask and
+Inspector measurements against full-resolution redraws. Tested the
+full-screen color strip, all nine built-in backdrops, gray check and
+return. Verified that the portrait excludes the reference strip.
+
+Compared current, Undo and saved versions, including different species,
+alpha, negative and high-range values, rapid switching, locked colors
+and restoring a version with one Undo. Opened both new tools at small
+window sizes. Tested all five cinematic formats against their full-size
+renders. Checked framing, guides, cancellation, save path protection,
+playback restoration and unchanged editable colors.
+
+These checks used a local Windows machine with NVIDIA graphics.
+Other drivers and the in-game appearance remain unverified.
+
+Run Verify-Installation.cmd for package integrity and Check-Editor.cmd
+for a local rendering check. Older results follow by version.
+
+1.11.0 local checks
+
+Rendered 98 available patterns across 29 species. Compared 87 poses
+before and after renderer changes. Normals, RGB and depth masks matched.
+The median raw mesh draw at 5120 x 1440 changed from 17.65 to 14.17 ms
+on one RTX 5070 with 16 paired samples. This excludes compositing and
+display. Smoothing adds processing time. Against a higher-resolution
+reference, mean coverage error fell 38.7% over 24 silhouette checks.
+
+Checked the clearing at nine angles, a simulated unavailable driver,
+neutral background return and saved setup restoration. Confirmed raw
+Inspector readings, color picking, preview, Undo and transparent cutouts
+with smoothing enabled. Matched angle analysis to the fitted view.
+Decoded all 96 frames of a six-second loop. Checked the PNG sheet and
+confirmed that cancelling an export preserved the previous file.
+
+Exercised timeline previews, snapshot import and restore, palette blend
+endpoints and Undo, collection export and reopening, moving recent files,
+preference opt-in and clearing. Tested standard and case-variant active
+library paths. Hardlink behavior still needs an independent check.
+
+These checks cover a local Windows preview. Other drivers and game
+output have not been verified.
+
+Run Verify-Installation.cmd to check the extracted files and
+Check-Editor.cmd to test the local graphics driver. Earlier test
+summaries below describe the release under which they were performed.
+
+1.10.0 local checks
+
+Exercised the searchable browser with 29 species and rendered all 98
+available patterns. Checked keyboard navigation, cancelling, changing
+species and Undo. The new sheet contains 29 model cutouts with no source
+paths or attached photo metadata.
+
+Compared ten default and rim-lit renders to 1.9.0. Each matched pixel for
+pixel. Checked the three new light setups, independent key and fill,
+camera bookmarks, workspace opt-out and legacy preferences. Tested
+portable setup reload and return without changing the underlying skin.
+
+Verified image sampling, palette suggestions, locked regions, alpha,
+custom eyes and Undo. Checked 500 library entries, named collections,
+duplicate filters, unfiling, legacy import and save/reopen. Re-saving
+in 1.9.0 drops collection memberships. Keep a separate copy.
+
+Checked background comparison with a fixed pose, matched the reference
+contrast readings and verified early close. Captured and reloaded
+1920 x 1080 and 3840 x 2160 portraits. Tested smooth 1080p in RGB and
+RGBA, including partially covered edges. Preview and saved pixels matched.
+
+At 5120 x 1440 the median transfer time to a hidden Tk image fell from
+55.78 to 35.77 ms in 14 paired trials with identical display pixels.
+This measures one step only. Animation, GPU rendering, visible screen
+composition and interaction costs are outside the measurement.
+
+Run Verify-Installation.cmd to check the extracted files and
+Check-Editor.cmd to test the local graphics driver. Earlier test
+summaries below describe the release under which they were performed.
+
+1.9.0 local checks
+
+Tested direct color selection with a scenic backdrop, picker preview,
+Apply and Undo. Checked sidebar resizing, the collapsed pattern strip,
+camera bookmarks and full screen at 5120 x 1440. Tested five harmony
+schemes across 3,840 combinations of seed, contrast and locked regions.
+Checked duplicate grouping with 500 temporary designs. Verified contrast
+on synthetic edges, clipped views and a shadow-free background.
+
+Compared rim lighting across 29 species. With rim disabled, the reference
+frame matched 1.8.0. The optimized shadow pass produced identical masks
+in 145 comparisons. On a held pose at 1037 x 493 the median time to draw
+and composite a frame went from 23.21 to 17.61 ms in 24 paired runs.
+This excludes animation updates and display time. Overall rendering time
+changed little at 5120 x 1440. Timing depends on hardware and the view.
+
+Use Verify-Installation.cmd in this folder to compare application files
+with the release manifest. Run Check-Editor.cmd on the target Windows
+computer to test the graphics driver. The earlier test summaries below
+describe the specific release under which each check was performed.
+
+1.8.0 scene checks
+
+Compared model pixels against the same raw render across 29 species
+and 98 available patterns on the Mist ridge backdrop. Tested all seven
+built-in backgrounds on a held pose, plus a solid color and local image.
+Checked neutral return, brightness, blur, shadows, zoom, right-drag and
+framing reset. Checked that the skin, Undo count and material generation
+stay fixed while changing the scene.
+
+Tested original comparison, region masks, live color edits, Apply and
+Undo. Reopened an RGB 1920 x 1080 portrait and a 3840 x 2160 RGBA cutout.
+Checked card dimensions, PNG metadata, invalid image handling, local
+picture privacy and compatibility with older workspace settings.
+
+The following coverage records checks from the 1.7.0 release.
+
+Windows x64 editor checks
+
+Compared temporary previews with the image after Apply and verified Undo
+restores both the initial numbers and the rendered frame. Exercised the
+256, 512 and 1024 px detail settings, rapid changes, resize, invalid inputs,
+alpha, negative numbers, original comparison, Cancel and keyboard focus.
+The picker was checked for retained callbacks and image objects.
+
+Checked continuous dragging and final frame equality, switching views,
+minimizing and restoring playback, and correcting unrenderable raw values.
+Tested context-menu command routing and numeric clipboard formats with a
+simulated clipboard. Verified that export waits for a pending design.
+
+Tested 392 card exports covering four configurations of every available
+pattern. Checked framing, dimensions, PNG reload and absence of attached
+metadata. Tested a 500-entry collection with mixed models, paging, search,
+favorites, rename, save and reopen. Checked the 18-image gallery limit.
+All test entries were temporary. No example projects ship with the editor.
+
+Exercised experiment sweeps, variation batches, baseline comparison,
+refinement, discovery, palette locks, archives, library metadata, comparison
+and pattern exports. Tested keyboard navigation and Help search. Window
+checks included 960 x 650 and 1390 x 865. Fixed painted textures, partial
+preview coverage and manual patterns are described in TECHNICAL NOTES.
+
+These tests measure local editor behavior. In-game appearance, individual
+server import rules, other Windows graphics drivers, unusual display scales
+and all possible numeric combinations have not been verified. The package
+is unsigned. Verify-Installation.cmd checks listed file sizes and hashes.

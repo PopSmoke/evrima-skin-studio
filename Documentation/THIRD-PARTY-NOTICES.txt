@@ -1,0 +1,30 @@
+SKIN STUDIO   /   BUNDLED RUNTIME
+
+The paths below start at the extracted application folder. The original
+copyright and license notices are present in the listed files.
+
+CPython 3.12.14 for Windows x64
+    runtime\LICENSE.txt
+    See also Additional Conditions for this Windows binary build.
+
+Tcl 8.6.12 and Tk 8.6.12
+    runtime\tcl\tk8.6\license.terms
+    runtime\LICENSE.txt
+
+NumPy 2.3.5 and its bundled component notices
+    runtime\Lib\site-packages\numpy-2.3.5.dist-info\LICENSE.txt
+    The NumPy runtime includes a BLAS binary in numpy.libs.
+
+Pillow 12.3.0 and its bundled imaging library notices
+    runtime\Lib\site-packages\pillow-12.3.0.dist-info\licenses\LICENSE
+
+RUNTIME-INVENTORY.json records package versions, Pillow capabilities
+and SHA-256 hashes for the runtime executables, DLLs, Python extension
+modules and included notice files. It also lists the SQLite and OpenSSL
+versions reported by the bundled Python build. Studio uses the local
+Windows graphics driver and fonts from the operating system.
+
+This inventory covers the bundled runtime. Game models, textures,
+animations and scenery belong to their respective owners. See CREDITS.txt.
+Review the game content and runtime distribution terms before sharing
+any build publicly.

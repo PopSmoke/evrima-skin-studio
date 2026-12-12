@@ -1,0 +1,4671 @@
+{
+  "build": 26990233,
+  "baseline": 24664737,
+  "catalog_sha256": "292abf71d94d880dab37e862e955609209d979d2ca14214fd5bbb219ff60754c",
+  "counts": {
+    "unchanged": 203,
+    "smaller_package": 23,
+    "legacy": 16,
+    "verified_2k": 3,
+    "previous_refresh": 25
+  },
+  "textures": {
+    "/Game/TheIsle/Characters/Dinosaurs/Allosaurus/Textures/T_Allosaurus_Adult_Pattern_1": {
+      "status": "unchanged",
+      "saved_size": [
+        2048,
+        2048
+      ],
+      "saved_sha256": "716f4757dedba3d168e158808a553b1b52793d9fc786a2bce52c9831dde28689",
+      "installed_bulk_bytes": 2793472,
+      "source_png_sha256": "889c6b75de1b63a69bf12e61fd534ba6dbe5ad49a8515024c2a5a5bd0a692b3b"
+    },
+    "/Game/TheIsle/Characters/Dinosaurs/Allosaurus/Textures/T_Allosaurus_Adult_Pattern_2": {
+      "status": "unchanged",
+      "saved_size": [
+        2048,
+        2048
+      ],
+      "saved_sha256": "f6278ca12518a3c3b10132d52f29a4e00a76b34d963ab5875a0cce3aec4c7d00",
+      "installed_bulk_bytes": 2793472,
+      "source_png_sha256": "35f11f4b85f34bfeb3245d415068e2b1dc9c6ddac94ac77f52a8f31e7d036444"
+    },
+    "/Game/TheIsle/Characters/Dinosaurs/Allosaurus/Textures/T_Allosaurus_Adult_Pattern_3": {
+      "status": "unchanged",
+      "saved_size": [
+        2048,
+        2048
+      ],
+      "saved_sha256": "556f01ce6ad451f6e48d4631263af8cb32abc50be0f8767aef524d9614d75ae3",
+      "installed_bulk_bytes": 2793472,
+      "source_png_sha256": "59b62fd709b884a7ccf22602d9ca8edc7f18c0281878f5d70c3ac5614cf1aa6c"
+    },
+    "/Game/TheIsle/Characters/Dinosaurs/Allosaurus/Textures/T_Allosaurus_Hatchling_Pattern": {
+      "status": "unchanged",
+      "saved_size": [
+        2048,
+        2048
+      ],
+      "saved_sha256": "7034af54e15076f2965f19a2ed18f78547115d43cc7642469137bd88e8e22422",
+      "installed_bulk_bytes": 2793472,
+      "source_png_sha256": "8fbcd0de631a14cf9b6ac253f6cac5e49f8319af857cb6f748709c15176671b1"
+    },
+    "/Game/TheIsle/Characters/Dinosaurs/Allosaurus/Textures/T_Allosaurus_Juvenile_Pattern": {
+      "status": "unchanged",
+      "saved_size": [
+        2048,
+        2048
+      ],
+      "saved_sha256": "ed7ba7225ce0c2b6443b4b8f66466d3a7feda154d4d106756fd54a19e74772e9",
+      "installed_bulk_bytes": 2793472,
+      "source_png_sha256": "0c0975a225327acaae83feb8923b7df676ff39c6f1a1a7a3bfd60b18dc51ce9b"
+    },
+    "/Game/TheIsle/Characters/Dinosaurs/Allosaurus/Textures/T_Allosaurus_M": {
+      "status": "unchanged",
+      "saved_size": [
+        2048,
+        2048
+      ],
+      "saved_sha256": "3859e7f329bcce65226f507ee00532716faf8f896336e3fd983dd17fd0a2a461",
+      "installed_bulk_bytes": 5586944,
+      "source_png_sha256": "c6e6b8d386438a28006897f3588c5101f27089f047e52a2a8ea4123e1c7f60d1"
+    },
+    "/Game/TheIsle/Characters/Dinosaurs/Allosaurus/Textures/T_Allosaurus_N": {
+      "status": "smaller_package",
+      "saved_size": [
+        4096,
+        4096
+      ],
+      "saved_sha256": "f60a6b2755e5f72e6a6b122d28241cecbca95a05405b05a2c204cbc58ff0684c",
+      "installed_bulk_bytes": 5586944,
+      "source_png_sha256": "e7887461653e6945328d87749e591b43eb5d33b38bf4b0d8a1970750141b6859"
+    },
+    "/Game/TheIsle/Characters/Dinosaurs/Allosaurus/Textures/T_Allosaurus_RAC": {
+      "status": "smaller_package",
+      "saved_size": [
+        4096,
+        4096
+      ],
+      "saved_sha256": "4fbb049b0885e5b42a126af7f76f167ce8e411ba6166fcaa814310ec10b2328a",
+      "installed_bulk_bytes": 2793472,
+      "source_png_sha256": "c7f4f53755d30514bd6a8a38b22b9db0e0e589f1ca9d2fa03f32e8056c1dc30a"
+    },
+    "/Game/TheIsle/Characters/Dinosaurs/Allosaurus/Textures/T_Allosaurus_Simple_Skin_Test": {
+      "status": "unchanged",
+      "saved_size": [
+        2048,
+        2048
+      ],
+      "saved_sha256": "f1f3f2cd6fc149a9873d097ba32b7a8315fb9a373a53a4cb9ad4dc73349fb7ec",
+      "installed_bulk_bytes": 5586944,
+      "source_png_sha256": "924a4392b53fd94ad7b4aa0d3e4f35833c9714bad9718735532b8b405ce703c9"
+    },
+    "/Game/TheIsle/Characters/Dinosaurs/Austroraptor/Textures/T_Austroraptor_Adult_N": {
+      "status": "smaller_package",
+      "saved_size": [
+        4096,
+        4096
+      ],
+      "saved_sha256": "362ef71d0cd9f3a41646984e8a2b633764a2aac7902bb3ae3814c35a3c94994a",
+      "installed_bulk_bytes": 5586944,
+      "source_png_sha256": "6b2475d042ea89e44e6db6a1bfcac0f0ceeb4cc083b30d84c547a8d8a16607c6"
+    },
+    "/Game/TheIsle/Characters/Dinosaurs/Austroraptor/Textures/T_Austroraptor_Adult_Pattern_1": {
+      "status": "unchanged",
+      "saved_size": [
+        2048,
+        2048
+      ],
+      "saved_sha256": "a3175c6fd42d3a4bbd799eebfe2e0290430b8f5bb877dc82acda5c801616ff90",
+      "installed_bulk_bytes": 2793472,
+      "source_png_sha256": "df19023db4f0aeef3f0225323bd6afe6d23f3ddb08490b15275c78c85c7ee577"
+    },
+    "/Game/TheIsle/Characters/Dinosaurs/Austroraptor/Textures/T_Austroraptor_Adult_Pattern_2": {
+      "status": "unchanged",
+      "saved_size": [
+        2048,
+        2048
+      ],
+      "saved_sha256": "5c56f51e524c47c01d62f34004ed50960d4b79a219d2e62d98890a1cec6a0dff",
+      "installed_bulk_bytes": 2793472,
+      "source_png_sha256": "66f3e4948c8e5f9e8bc9ba24529af2d2fbe8dcbbcce8000c5a07511dfdb733d1"
+    },
+    "/Game/TheIsle/Characters/Dinosaurs/Austroraptor/Textures/T_Austroraptor_Adult_Pattern_3": {
+      "status": "unchanged",
+      "saved_size": [
+        2048,
+        2048
+      ],
+      "saved_sha256": "5fda3442cf00169ddce5edca8e28666de3ebdba470df6370b2d7323d498f0cbb",
+      "installed_bulk_bytes": 2793472,
+      "source_png_sha256": "6d922f5f52b04295302a23b4689d1f50565f1c81f429b42b624200c23815f05f"
+    },
+    "/Game/TheIsle/Characters/Dinosaurs/Austroraptor/Textures/T_Austroraptor_Adult_Pattern_Heron_M": {
+      "status": "unchanged",
+      "saved_size": [
+        2048,
+        2048
+      ],
+      "saved_sha256": "1ce6a30c0724b11427c46978585c942b8e383c48c4cda68d7b72b459647b5d6b",
+      "installed_bulk_bytes": 2793472,
+      "source_png_sha256": "675c8324d941a8b981b1226630b6dde7e481886a460ec4c0da86eb2739558aaf"
+    },
+    "/Game/TheIsle/Characters/Dinosaurs/Austroraptor/Textures/T_Austroraptor_Hatchling_Pattern": {
+      "status": "unchanged",
+      "saved_size": [
+        2048,
+        2048
+      ],
+      "saved_sha256": "dc6c9c2c18b343e099b83ffb11b3e09c671680194f09e33a0698d9bec0b28814",
+      "installed_bulk_bytes": 2793472,
+      "source_png_sha256": "d25124d999b5b666adb50312eda7800667502efa11cca027168b435f4203c07b"
+    },
+    "/Game/TheIsle/Characters/Dinosaurs/Austroraptor/Textures/T_Austroraptor_Juvenile_Pattern": {
+      "status": "unchanged",
+      "saved_size": [
+        2048,
+        2048
+      ],
+      "saved_sha256": "ad5bb8a428545d033083c3a2d1f3b4afa89b86fca7557e1198aaa3b6aa0ee48a",
+      "installed_bulk_bytes": 2793472,
+      "source_png_sha256": "e5f58e437c98527fc065bd7c6838a8c10ff40c4f6a77bb3c77d02e12a2ec461c"
+    },
+    "/Game/TheIsle/Characters/Dinosaurs/Austroraptor/Textures/T_Austroraptor_M": {
+      "status": "unchanged",
+      "saved_size": [
+        2048,
+        2048
+      ],
+      "saved_sha256": "913bd8fed68f697cfda15aef29e54c84388257f307b090f55fb5294dfd3cd2eb",
+      "installed_bulk_bytes": 2793472,
+      "source_png_sha256": "45929ff133265a815560d98130166ed10e45a2f0bc8b2167a11b9aa869a477a7"
+    },
+    "/Game/TheIsle/Characters/Dinosaurs/Austroraptor/Textures/T_Austroraptor_RAC": {
+      "status": "unchanged",
+      "saved_size": [
+        2048,
+        2048
+      ],
+      "saved_sha256": "8bc1fd34541497df06be06558099bcef71888db0d9076e8f28caf9b447b72b4f",
+      "installed_bulk_bytes": 2793472,
+      "source_png_sha256": "80bd1ed3543fedf533a944b8ee9d130118004a1b42bfa8e7dfd106b9933c363f"
+    },
+    "/Game/TheIsle/Characters/Dinosaurs/Avaceratops/Textures/T_Avaceratops_Adult_Pattern_1": {
+      "status": "legacy",
+      "saved_size": [
+        2048,
+        2048
+      ],
+      "saved_sha256": "2cd2e5a3a0c7fb4ba1b50d4ca9715325ea7d474b25a5610636d06ecc89ef8998",
+      "installed_bulk_bytes": null,
+      "source_png_sha256": "a039781d9ad75be7811c06ceeb0ca1a37931b1e2f59a4a4c7f0ff8e34d83044e"
+    },
+    "/Game/TheIsle/Characters/Dinosaurs/Avaceratops/Textures/T_Avaceratops_Hatchling_Pattern": {
+      "status": "legacy",
+      "saved_size": [
+        2048,
+        2048
+      ],
+      "saved_sha256": "42f648f92a8b0c89e8c9c2565b4f216404c1f3592dbec89e2b2f05103fb4680e",
+      "installed_bulk_bytes": null,
+      "source_png_sha256": "000d1cdc9d436f837327af7f4aa9b0a583eeeb67c6fa68fdfe458a34644839e2"
+    },
+    "/Game/TheIsle/Characters/Dinosaurs/Avaceratops/Textures/T_Avaceratops_Juvenile_Pattern": {
+      "status": "legacy",
+      "saved_size": [
+        2048,
+        2048
+      ],
+      "saved_sha256": "8a803e04a16365f7c5fb74dd3c3dab043ea82ec6ab3ff89b93080b20de47f6e2",
+      "installed_bulk_bytes": null,
+      "source_png_sha256": "59afa08815a38f0f06c3054eec09cdf2fe5677914d3344e7f3872214325b8114"
+    },
+    "/Game/TheIsle/Characters/Dinosaurs/Avaceratops/Textures/T_Avaceratops_Mask_RAC": {
+      "status": "legacy",
+      "saved_size": [
+        4096,
+        4096
+      ],
+      "saved_sha256": "f98c210c12314a1cf8d4e4b7668a394d751a795bc24722db11970109cdb20437",
+      "installed_bulk_bytes": null,
+      "source_png_sha256": "c1c6ac086bc11a2fe343a11f35044e12a4eee0724d5907f26a7996bcead4d277"
+    },
+    "/Game/TheIsle/Characters/Dinosaurs/Avaceratops/Textures/T_Avaceratops_Mask_TMC": {
+      "status": "legacy",
+      "saved_size": [
+        2048,
+        2048
+      ],
+      "saved_sha256": "172e2cfcfe664c4927c4ee82980e3eb0c857d2de8156e60e5b8d72b55613b1e3",
+      "installed_bulk_bytes": null,
+      "source_png_sha256": "4c6a7828fe6512e8183070a1a19b6085807be8146de800343fc792240c3c6c9c"
+    },
+    "/Game/TheIsle/Characters/Dinosaurs/Avaceratops/Textures/T_Avaceratops_Normal": {
+      "status": "legacy",
+      "saved_size": [
+        4096,
+        4096
+      ],
+      "saved_sha256": "13a496fcb573cb96d12e77e99661a00270f13262a763e642c855a7a31eb1a179",
+      "installed_bulk_bytes": null,
+      "source_png_sha256": "532b21c3ae1550b90827a68b9368e248637d5de183bfeb046729674175a2eece"
+    },
+    "/Game/TheIsle/Characters/Dinosaurs/Baryonyx/Textures/T_Baryonyx_Adult_Pattern_1": {
+      "status": "unchanged",
+      "saved_size": [
+        2048,
+        2048
+      ],
+      "saved_sha256": "47eb957680f195ea0a5522e5d72b5f57b9b2589050337be9698cb125b7444c63",
+      "installed_bulk_bytes": 2793472,
+      "source_png_sha256": "7e82017c635150d2b8e7a29ca978a1a91652a1c24713d2a2fcc20edeb7c1109a"
+    },
+    "/Game/TheIsle/Characters/Dinosaurs/Baryonyx/Textures/T_Baryonyx_Adult_Pattern_2": {
+      "status": "legacy",
+      "saved_size": [
+        2048,
+        2048
+      ],
+      "saved_sha256": "82611cf38d99d2cd98d0c974cccc17b3ec53a0a4ea267ae63c6d89d49b2cf9b1",
+      "installed_bulk_bytes": null,
+      "source_png_sha256": "c32e67f2f19e654019e38c1c678e7d5edb96721bd78d63658f0697f330c8b397"
+    },
+    "/Game/TheIsle/Characters/Dinosaurs/Baryonyx/Textures/T_Baryonyx_Adult_Pattern_3": {
+      "status": "legacy",
+      "saved_size": [
+        2048,
+        2048
+      ],
+      "saved_sha256": "314fccaca0547fd8afeffa56cdbe609ca23aee15a258a491d39abd11df40b72e",
+      "installed_bulk_bytes": null,
+      "source_png_sha256": "18932f0a45a20108437040f33c9f6293099fa9d5ba3e79f204a0f330a6c5ec9e"
+    },
+    "/Game/TheIsle/Characters/Dinosaurs/Baryonyx/Textures/T_Baryonyx_Adult_Pattern_4_Royal": {
+      "status": "legacy",
+      "saved_size": [
+        2048,
+        2048
+      ],
+      "saved_sha256": "91deaa012acccce1fac9b4c7847d32c5dd99d3e9b3391e04b1de0c848b1d0bb1",
+      "installed_bulk_bytes": null,
+      "source_png_sha256": "a1c2c1f160a800c92aa8daead654a20a6026ef6f240862956636cbd5cd7fc089"
+    },
+    "/Game/TheIsle/Characters/Dinosaurs/Baryonyx/Textures/T_Baryonyx_Adult_Pattern_5_Brindle": {
+      "status": "legacy",
+      "saved_size": [
+        2048,
+        2048
+      ],
+      "saved_sha256": "014b898f92b7375a25220e2835cd55d09ae2ae155a4b07c6ce6d7bc6643f3519",
+      "installed_bulk_bytes": null,
+      "source_png_sha256": "f4a365895db11c5732754ba0f885efe0da2e618e335836c4180f2c9a4cdc3a34"
+    },
+    "/Game/TheIsle/Characters/Dinosaurs/Baryonyx/Textures/T_Baryonyx_Hatchling_Pattern": {
+      "status": "unchanged",
+      "saved_size": [
+        2048,
+        2048
+      ],
+      "saved_sha256": "6c3efa106eee8d10cc55f2f3802e0ac06db3d0b3f4483f99c17e10fa983b5e4b",
+      "installed_bulk_bytes": 2793472,
+      "source_png_sha256": "82a0f882f4d1556eebf2ea7fd547f3ce429acf273baa3506aefb8f62896a4bad"
+    },
+    "/Game/TheIsle/Characters/Dinosaurs/Baryonyx/Textures/T_Baryonyx_Juvenile_Pattern": {
+      "status": "unchanged",
+      "saved_size": [
+        2048,
+        2048
+      ],
+      "saved_sha256": "c913a0bff2c3d8e1661b277d8d7ebd1e9db668a206ab9e834034f0ada14b3632",
+      "installed_bulk_bytes": 2793472,
+      "source_png_sha256": "4dff24bddb56ee165db541f9ee1c68b82927ee464167d01d1e78acc3d213d027"
+    },
+    "/Game/TheIsle/Characters/Dinosaurs/Baryonyx/Textures/T_Baryonyx_Mask_RAC": {
+      "status": "unchanged",
+      "saved_size": [
+        2048,
+        2048
+      ],
+      "saved_sha256": "56cd6d2920c4c6b27613b7d5a1bccb91ca9d80d0b38b4b9d0aa4605ce43b6610",
+      "installed_bulk_bytes": 2793472,
+      "source_png_sha256": "e3eafa1f976ed1374bd7a0aaba1d2ea3c338037492ac130618772590e25bac4f"
+    },
+    "/Game/TheIsle/Characters/Dinosaurs/Baryonyx/Textures/T_Baryonyx_Mask_TMC": {
+      "status": "unchanged",
+      "saved_size": [
+        2048,
+        2048
+      ],
+      "saved_sha256": "fb1b608e8ae44fb67e918f512cfe492ab8982575d10196c459992d4b990a862c",
+      "installed_bulk_bytes": 2793472,
+      "source_png_sha256": "61309fb515d79b6d7341c64705ae48b5ec5811384754e86b47ec114c1776f6d6"
+    },
+    "/Game/TheIsle/Characters/Dinosaurs/Baryonyx/Textures/T_Baryonyx_N": {
+      "status": "smaller_package",
+      "saved_size": [
+        4096,
+        4096
+      ],
+      "saved_sha256": "3d8cfa92fe7fd5f6f72837639fede7a7117eb5d94f9a44367e49e19f36c580fd",
+      "installed_bulk_bytes": 5586944,
+      "source_png_sha256": "54f152f200f93257856049cc342c027d2b98ff0ea3f9925fc883a0b28d7d580f"
+    },
+    "/Game/TheIsle/Characters/Dinosaurs/Beipiaosaurus/Textures/Beipaosaurus_Adult_Normal": {
+      "status": "unchanged",
+      "saved_size": [
+        2048,
+        2048
+      ],
+      "saved_sha256": "02b598ad06b00b3f992fc3190de4976c9732b842fe1d1fee9b4e0b71164023c2",
+      "installed_bulk_bytes": 5586944,
+      "source_png_sha256": "1e8f3b427920cf92459f919ecbcb855cc0364d3a01b25c153b0a7a57bf92970f"
+    },
+    "/Game/TheIsle/Characters/Dinosaurs/Beipiaosaurus/Textures/T_Beipiaosaurus_Adult_RAC": {
+      "status": "unchanged",
+      "saved_size": [
+        2048,
+        2048
+      ],
+      "saved_sha256": "7fb6ad81ec8f469625dde40aec0be658a2dd410c049f88765991c0573cc5beb6",
+      "installed_bulk_bytes": 2793472,
+      "source_png_sha256": "5ce5309527a345366eddb617e051c16624f39d1d4fbf58e563ff7bb232070d98"
+    },
+    "/Game/TheIsle/Characters/Dinosaurs/Beipiaosaurus/Textures/T_Beipiaosaurus_M": {
+      "status": "unchanged",
+      "saved_size": [
+        2048,
+        2048
+      ],
+      "saved_sha256": "3c0257d89be5aa97dd16b3b65e47c31c166e71950b6ed6459eb95a73afe90895",
+      "installed_bulk_bytes": 2793472,
+      "source_png_sha256": "498d73d17f08b95aba44d777dd2ffbf17e81c5cb14726dcacad4bee63fd0b122"
+    },
+    "/Game/TheIsle/Characters/Dinosaurs/Beipiaosaurus/Textures/T_Beipiaosaurus_Pattern_Adult_1": {
+      "status": "unchanged",
+      "saved_size": [
+        2048,
+        2048
+      ],
+      "saved_sha256": "35e458b75e9b0a65a9715e00c9b316a94ad761d6711f447f591a7c9e53f20e06",
+      "installed_bulk_bytes": 2793472,
+      "source_png_sha256": "5d59d9fb60a8c0225b67a7944db1dbd773226c09f8de8e8713c2434d4c24bc24"
+    },
+    "/Game/TheIsle/Characters/Dinosaurs/Beipiaosaurus/Textures/T_Beipiaosaurus_Pattern_Adult_2": {
+      "status": "unchanged",
+      "saved_size": [
+        2048,
+        2048
+      ],
+      "saved_sha256": "35797ec6ee789bb7a8cc24e16e585e124cc642a4f77dfef67a530fdd5595ee09",
+      "installed_bulk_bytes": 2793472,
+      "source_png_sha256": "5ba25a89f6c2b51b9eeb77f9ddee7a051c24a8504b867098e2ed00cba5f33513"
+    },
+    "/Game/TheIsle/Characters/Dinosaurs/Beipiaosaurus/Textures/T_Beipiaosaurus_Pattern_Adult_3": {
+      "status": "unchanged",
+      "saved_size": [
+        2048,
+        2048
+      ],
+      "saved_sha256": "5794ba554cf8e33f0cf9392689cad99e73719235853237c9f3d62ed556ba104c",
+      "installed_bulk_bytes": 2793472,
+      "source_png_sha256": "af31b047ce5a0764b209c79f508b9c72b8d018a4309d3b889f96a357d195c344"
+    },
+    "/Game/TheIsle/Characters/Dinosaurs/Beipiaosaurus/Textures/T_Beipiaosaurus_Pattern_Hatchling": {
+      "status": "unchanged",
+      "saved_size": [
+        2048,
+        2048
+      ],
+      "saved_sha256": "cfdbeb2daf962c59d4e6b581d3742336ba291dcf46297acc789a5d1d4d1a60a2",
+      "installed_bulk_bytes": 2793472,
+      "source_png_sha256": "7a2868ce10d1b6e29789fdd057c9a6923c6a2a95b898a15374fd2ad376b8a618"
+    },
+    "/Game/TheIsle/Characters/Dinosaurs/Beipiaosaurus/Textures/T_Beipiaosaurus_Pattern_Juvie": {
+      "status": "unchanged",
+      "saved_size": [
+        2048,
+        2048
+      ],
+      "saved_sha256": "b2db2f17d3c5926e5092c17a46e0cd05429c8d023ab2b8d0e4f0d8140996133f",
+      "installed_bulk_bytes": 2793472,
+      "source_png_sha256": "12bad27c61cdfea073033e189fc3fe6ee12ab683acf6904c0778286604043bf3"
+    },
+    "/Game/TheIsle/Characters/Dinosaurs/Camarasaurus/Textures/T_Camarasaurus_Adult_Normal": {
+      "status": "legacy",
+      "saved_size": [
+        8192,
+        8192
+      ],
+      "saved_sha256": "a7b3cffca1caa5df652e92646ba56ae0ca1b6e84d5b348274c3a46aed21d3b58",
+      "installed_bulk_bytes": null,
+      "source_png_sha256": "d4401ec7927163948408a6622fa99ba22dd391a8cd71fb921698419a26329559"
+    },
+    "/Game/TheIsle/Characters/Dinosaurs/Camarasaurus/Textures/T_Camarasaurus_Adult_Pattern_1": {
+      "status": "legacy",
+      "saved_size": [
+        2048,
+        2048
+      ],
+      "saved_sha256": "37a765688a863160dcf6c3e221c0d77c7ab9729c295b879fa95307e373c6ad6e",
+      "installed_bulk_bytes": null,
+      "source_png_sha256": "777d4cb4b7294d4ea637a84f96c54ab0d7eae0790e173037c96c8d9bf988d384"
+    },
+    "/Game/TheIsle/Characters/Dinosaurs/Camarasaurus/Textures/T_Camarasaurus_Hatchling_Pattern": {
+      "status": "legacy",
+      "saved_size": [
+        2048,
+        2048
+      ],
+      "saved_sha256": "9c073842d6d0c4e504a548777f7b70c1278c2b8f630165e0ab925d4dc6ee4fe1",
+      "installed_bulk_bytes": null,
+      "source_png_sha256": "c7ef7500c54124ecbb0923aa3f905e3780da97c86620d7d6115521a3374ffc08"
+    },
+    "/Game/TheIsle/Characters/Dinosaurs/Camarasaurus/Textures/T_Camarasaurus_Juvenile_Pattern": {
+      "status": "legacy",
+      "saved_size": [
+        2048,
+        2048
+      ],
+      "saved_sha256": "d9c53219b70d41c035aeb81a406e48de7b373de928025a7326a55643998506dc",
+      "installed_bulk_bytes": null,
+      "source_png_sha256": "e3bf33b0f7076d4324a2754b0ccfd41e29625e8f5e583457eb5ee246bd83b267"
+    },
+    "/Game/TheIsle/Characters/Dinosaurs/Camarasaurus/Textures/T_Camarasaurus_Mask_RAC": {
+      "status": "legacy",
+      "saved_size": [
+        2048,
+        2048
+      ],
+      "saved_sha256": "1c3590c5d1559e7b2662551f5b7c924d146353bd78e17d76ff29de54b76c2e53",
+      "installed_bulk_bytes": null,
+      "source_png_sha256": "8efeced70a42bfa1e45330a64ca09e6f39e5b3d9b1fc0cb7285cce42614f8ddf"
+    },
+    "/Game/TheIsle/Characters/Dinosaurs/Camarasaurus/Textures/T_Camarasaurus_Mask_TMC": {
+      "status": "legacy",
+      "saved_size": [
+        512,
+        512
+      ],
+      "saved_sha256": "06e9120842b603b2bd103e5883b6bdadd0d65f04eb5f988ac236e5f3b53baa06",
+      "installed_bulk_bytes": null,
+      "source_png_sha256": "86037fae01a748bf6c2124e4ac229a783aa08d07107db3637f5d83788e74f769"
+    },
+    "/Game/TheIsle/Characters/Dinosaurs/Carnotaurus/Textures/T_Carno_Adult_Male_Pattern_1": {
+      "status": "unchanged",
+      "saved_size": [
+        2048,
+        2048
+      ],
+      "saved_sha256": "d3de529d19081fcb22efd5772a58f3486e83bfbfe556f8e5bfda72e9b9fa8f39",
+      "installed_bulk_bytes": 2793472,
+      "source_png_sha256": "559cd5008694485a6132cd6452e92ba7639a0689e9cf0ba29302d259813b7654"
+    },
+    "/Game/TheIsle/Characters/Dinosaurs/Carnotaurus/Textures/T_Carno_Adult_Mouth-Claws-Teeth": {
+      "status": "unchanged",
+      "saved_size": [
+        1024,
+        1024
+      ],
+      "saved_sha256": "6aca7bc80ca82c40d504d6b9073775a61f83f5ecf1e3b384a6cf8df357509256",
+      "installed_bulk_bytes": 1392640,
+      "source_png_sha256": "70d42250042534d3f89a9cf31119cd7d323d165cfb7714afcffcb502342ec367"
+    },
+    "/Game/TheIsle/Characters/Dinosaurs/Carnotaurus/Textures/T_Carno_Adult_Pattern_2": {
+      "status": "unchanged",
+      "saved_size": [
+        2048,
+        2048
+      ],
+      "saved_sha256": "3b6c17dd1fb66efa0ca17aee3b9e63b99fcadc771e12f649b7595af4a2430a51",
+      "installed_bulk_bytes": 2793472,
+      "source_png_sha256": "f849ab45ead03437fee30b41d265e2d6ca95e6b3a87e676a6b12f271354e7dd8"
+    },
+    "/Game/TheIsle/Characters/Dinosaurs/Carnotaurus/Textures/T_Carno_Default_New_N": {
+      "status": "smaller_package",
+      "saved_size": [
+        4096,
+        4096
+      ],
+      "saved_sha256": "b65045800ea2b1749704a7866305161224a0c4288e483466b0d4d333d789e6c0",
+      "installed_bulk_bytes": 5586944,
+      "source_png_sha256": "e2b93330be501d08e6f997a36f31a03f2d921f5abddcf637b3d789f35efe5f91"
+    },
+    "/Game/TheIsle/Characters/Dinosaurs/Carnotaurus/Textures/T_Carno_Default_New_RAC": {
+      "status": "unchanged",
+      "saved_size": [
+        2048,
+        2048
+      ],
+      "saved_sha256": "0e53f7b5445e44c566238451dc173b79e1928f6135410dc8cbd6eae35456968d",
+      "installed_bulk_bytes": 2793472,
+      "source_png_sha256": "a845fd11e40bb2af563ece68112a45ec8afc85c0314d5bf3a9652fa65bce0d2c"
+    },
+    "/Game/TheIsle/Characters/Dinosaurs/Carnotaurus/Textures/T_Carno_Hatchling_Pattern": {
+      "status": "unchanged",
+      "saved_size": [
+        2048,
+        2048
+      ],
+      "saved_sha256": "3ea17a2dcbcc41a4a84ae40c553019c7e128c438908c4369374d3c04e43c5b86",
+      "installed_bulk_bytes": 2793472,
+      "source_png_sha256": "710968230777a116f02d024a6bd6e85453d81ba03438fd892f1494221e44d192"
+    },
+    "/Game/TheIsle/Characters/Dinosaurs/Carnotaurus/Textures/T_Carno_Juvie_Pattern": {
+      "status": "unchanged",
+      "saved_size": [
+        2048,
+        2048
+      ],
+      "saved_sha256": "5d3d79acbf6b95a9234fadfcb1ecaf826999654177b1681bbfbd8808b6a686ea",
+      "installed_bulk_bytes": 2793472,
+      "source_png_sha256": "703e80afa914ffc42802dc0219f19e83c6192d494f782fcc2834672f994d76f1"
+    },
+    "/Game/TheIsle/Characters/Dinosaurs/Carnotaurus/Textures/T_Carnotaurus_Adult_Pattern4": {
+      "status": "unchanged",
+      "saved_size": [
+        2048,
+        2048
+      ],
+      "saved_sha256": "0db82e727597bc8cc6a5c99afd1682a697287b9cc03da864cd4279125a867a44",
+      "installed_bulk_bytes": 2793472,
+      "source_png_sha256": "6ffc1f2387f0cc589249e69c3e56a42e713bbfb354a1107a615874819591ec27"
+    },
+    "/Game/TheIsle/Characters/Dinosaurs/Carnotaurus/Textures/T_Carnotaurus_Adult_Pattern_3": {
+      "status": "unchanged",
+      "saved_size": [
+        2048,
+        2048
+      ],
+      "saved_sha256": "7007340c5a73ab0908c0b6cdd55e001ead50a21fb57bcd0ec3cdc63e07043db4",
+      "installed_bulk_bytes": 2793472,
+      "source_png_sha256": "29baad471cec0bf03e0d563e2e785820437db0effd12d23993d78d76290570ff"
+    },
+    "/Game/TheIsle/Characters/Dinosaurs/Ceratosaurus/Textures/T_Cerato_Adult_Mouth-Teeth-Claws": {
+      "status": "unchanged",
+      "saved_size": [
+        1024,
+        1024
+      ],
+      "saved_sha256": "c743da65685d770e9b32e560e113520eb6fc42c3ebc8867e3d819e1bc44037b3",
+      "installed_bulk_bytes": 1392640,
+      "source_png_sha256": "bef92d063f14a6901b09a8180e0ddbb894c56655d8d18515c2df62b2d9e6a1ee"
+    },
+    "/Game/TheIsle/Characters/Dinosaurs/Ceratosaurus/Textures/T_Cerato_Adult_N": {
+      "status": "smaller_package",
+      "saved_size": [
+        4096,
+        4096
+      ],
+      "saved_sha256": "537ae9798e06a0f6e799d53d597ce276cf7c1a07fbb6f6ed3e435f58dccf108a",
+      "installed_bulk_bytes": 5586944,
+      "source_png_sha256": "e1dac62298a8584db2bcf4df095b01b8f37380fb8bca1a2426d43a2684aa6b19"
+    },
+    "/Game/TheIsle/Characters/Dinosaurs/Ceratosaurus/Textures/T_Cerato_Adult_RAC": {
+      "status": "unchanged",
+      "saved_size": [
+        2048,
+        2048
+      ],
+      "saved_sha256": "2e4ea38a07e1baff1a39207235ed151e8615b75e5d3fb1e669c0d9baba3a7d07",
+      "installed_bulk_bytes": 2793472,
+      "source_png_sha256": "b55ae0cf3d49b76bb1effbdde68437128d15c40bbf8b77a790d3186764cfe40f"
+    },
+    "/Game/TheIsle/Characters/Dinosaurs/Ceratosaurus/Textures/T_Ceratosaurus_Adult_Pattern_1": {
+      "status": "unchanged",
+      "saved_size": [
+        2048,
+        2048
+      ],
+      "saved_sha256": "ed515683e5d38b4a6e2d487ddc3df1320c8a03a4cb4eaad87582ac8a768b3c70",
+      "installed_bulk_bytes": 2793472,
+      "source_png_sha256": "228c859eed243d678591d5f6a5581d5d87f2e1b29ef0b6d6866839b1bffd2cbd"
+    },
+    "/Game/TheIsle/Characters/Dinosaurs/Ceratosaurus/Textures/T_Ceratosaurus_Adult_Pattern_2": {
+      "status": "unchanged",
+      "saved_size": [
+        2048,
+        2048
+      ],
+      "saved_sha256": "1b9fc11e5d1ebb949f83efacebde573e33dfe22269ccec86e71805c594733059",
+      "installed_bulk_bytes": 2793472,
+      "source_png_sha256": "593480dabec30487a0a64d7d979bcf8315ea88430683228d236f90138e87dacb"
+    },
+    "/Game/TheIsle/Characters/Dinosaurs/Ceratosaurus/Textures/T_Ceratosaurus_Adult_Pattern_3": {
+      "status": "unchanged",
+      "saved_size": [
+        2048,
+        2048
+      ],
+      "saved_sha256": "e3ad529b833e72773edeff2c3655d14469e80b6d190c6c755f06dfc7f0b69b4e",
+      "installed_bulk_bytes": 2793472,
+      "source_png_sha256": "668808ce177af62bbcfc7662eaa1589066de906720ccd46b772aa73f98dabe87"
+    },
+    "/Game/TheIsle/Characters/Dinosaurs/Ceratosaurus/Textures/T_Ceratosaurus_Hatchling_Pattern": {
+      "status": "unchanged",
+      "saved_size": [
+        2048,
+        2048
+      ],
+      "saved_sha256": "3ac251a0d41726781cbe3d43644e3d074fa3fd9076340ee2e5d3452e27ee9221",
+      "installed_bulk_bytes": 2793472,
+      "source_png_sha256": "a73e626530ac324be6bd368e7b813516d74e2a8e0ff7b3d2f9a110f92aed9f1f"
+    },
+    "/Game/TheIsle/Characters/Dinosaurs/Ceratosaurus/Textures/T_Ceratosaurus_Juvenile_Pattern": {
+      "status": "unchanged",
+      "saved_size": [
+        2048,
+        2048
+      ],
+      "saved_sha256": "fcd6bf7142c4d54d976eb02eef55bd5db0a867ad2529093798346c0bb4c86dbe",
+      "installed_bulk_bytes": 2793472,
+      "source_png_sha256": "3ef5b86bf3503f7bdc41df18c60f2750d351f31157e37c91a7a2fe4602b44290"
+    },
+    "/Game/TheIsle/Characters/Dinosaurs/Compsognathus/Textures/T_Compsognathus_Adult_Pattern_M": {
+      "status": "unchanged",
+      "saved_size": [
+        2048,
+        2048
+      ],
+      "saved_sha256": "f28a371902d6b80aba807d4115c3db6eec371cc02e603821aaa4dfa640e20fba",
+      "installed_bulk_bytes": 2793472,
+      "source_png_sha256": "0dfca0b6b9e8f37198c1fae992517e56d8c8f7ac8aa2cf8aca55a91f6e31ce43"
+    },
+    "/Game/TheIsle/Characters/Dinosaurs/Compsognathus/Textures/T_Compsognathus_Detail_M": {
+      "status": "unchanged",
+      "saved_size": [
+        2048,
+        2048
+      ],
+      "saved_sha256": "92e6ead9622dffb15fa479853f6be4667e2438b8a4c31c5d5f563257c2740709",
+      "installed_bulk_bytes": 5586944,
+      "source_png_sha256": "99ab325d23deb84f0e7a263f4b73053f36cf15f88b2f03d56224ac3b258da038"
+    },
+    "/Game/TheIsle/Characters/Dinosaurs/Compsognathus/Textures/T_Compsognathus_N": {
+      "status": "unchanged",
+      "saved_size": [
+        2048,
+        2048
+      ],
+      "saved_sha256": "20c32e3511095853afd5d3a7ae878fb703ba131bebe002d3bcbf6bef2480a5f9",
+      "installed_bulk_bytes": 5586944,
+      "source_png_sha256": "1858ee0ab5baedaec7d4b06133677f53971d7ea77352970d68f3cd50c67a9782"
+    },
+    "/Game/TheIsle/Characters/Dinosaurs/Compsognathus/Textures/T_Compsognathus_RAC": {
+      "status": "unchanged",
+      "saved_size": [
+        2048,
+        2048
+      ],
+      "saved_sha256": "58696d102fcd982326ad652eaad6475104f610c1c0ffb1683744614bf3e2fd24",
+      "installed_bulk_bytes": 2793472,
+      "source_png_sha256": "495785a2dda82e6831d90c29e4c16644288765a80ffbcf8447d7bff6a396ac87"
+    },
+    "/Game/TheIsle/Characters/Dinosaurs/Deinosuchus/Textures/T_Deino_Adult_Pattern_2": {
+      "status": "unchanged",
+      "saved_size": [
+        2048,
+        2048
+      ],
+      "saved_sha256": "5b494e8597a9f0cc48274c8e16274cdcfc66b9a2634434fcbe1f57750be512d7",
+      "installed_bulk_bytes": 2793472,
+      "source_png_sha256": "9a6673194576d7a23b4716038e5ecc8ed905a432cb4a70cb8f8d85a6e5b40b02"
+    },
+    "/Game/TheIsle/Characters/Dinosaurs/Deinosuchus/Textures/T_Deino_Hatchling_Pattern": {
+      "status": "unchanged",
+      "saved_size": [
+        2048,
+        2048
+      ],
+      "saved_sha256": "654aa4c394569e56dd2d0cd10844037b0311ea2d9eee966cdf89ea4a2860ac12",
+      "installed_bulk_bytes": 2793472,
+      "source_png_sha256": "b15cd9b578c4b48039dff5a7710e990108aeccfe69903e1b2a08c9bde27a0ce8"
+    },
+    "/Game/TheIsle/Characters/Dinosaurs/Deinosuchus/Textures/T_Deinosuchus_Adult_Pattern_3": {
+      "status": "unchanged",
+      "saved_size": [
+        2048,
+        2048
+      ],
+      "saved_sha256": "0dbee11b60612466bb549e1932de24260d8234baaede265e06315af09298c161",
+      "installed_bulk_bytes": 2793472,
+      "source_png_sha256": "49f100dcc704ded6716b6d1de2ddad192835fda02b3c27c03ade715e49378c64"
+    },
+    "/Game/TheIsle/Characters/Dinosaurs/Deinosuchus/Textures/T_Deinosuchus_Adult_Pattern_M": {
+      "status": "unchanged",
+      "saved_size": [
+        2048,
+        2048
+      ],
+      "saved_sha256": "157750835a4f8d11780539da59b365c640239915f5a6265d4cd75fb85f56dc53",
+      "installed_bulk_bytes": 2793472,
+      "source_png_sha256": "e49c92fac8633c8042c07f4ce1f8dbfdf67ea79f942082de5600215af6f514cb"
+    },
+    "/Game/TheIsle/Characters/Dinosaurs/Deinosuchus/Textures/T_Deinosuchus_Detail_M": {
+      "status": "unchanged",
+      "saved_size": [
+        2048,
+        2048
+      ],
+      "saved_sha256": "cceedf7958dbf09625808f8d1b0e602331aa88bfeff85c66928acaa05c570ad6",
+      "installed_bulk_bytes": 5586944,
+      "source_png_sha256": "0b2d8fba2f8c09cedf81bf4e1f11a8d252f2f86f175476a9a7cdecc9f83c3aee"
+    },
+    "/Game/TheIsle/Characters/Dinosaurs/Deinosuchus/Textures/T_Deinosuchus_Juvie_Pattern": {
+      "status": "unchanged",
+      "saved_size": [
+        2048,
+        2048
+      ],
+      "saved_sha256": "e046cafa4046e3dd3fc791e15c4447fcfad5d8523ded3fffcf35185ca96817ee",
+      "installed_bulk_bytes": 2793472,
+      "source_png_sha256": "a0dc3667f6fdc4f5af9fdafd052f3f3abc4b63b603ead18ad5714b6ab752b3ea"
+    },
+    "/Game/TheIsle/Characters/Dinosaurs/Deinosuchus/Textures/T_Deinosuchus_N": {
+      "status": "unchanged",
+      "saved_size": [
+        2048,
+        2048
+      ],
+      "saved_sha256": "e83e7e9af439f48ca870a6ef13e812092014f12025ea158546ef4bae1056ce65",
+      "installed_bulk_bytes": 5586944,
+      "source_png_sha256": "4b5235d062314bf7cea1f7f16040cce688468c78789f949ccecbfb912324e661"
+    },
+    "/Game/TheIsle/Characters/Dinosaurs/Deinosuchus/Textures/T_Deinosuchus_RAC": {
+      "status": "unchanged",
+      "saved_size": [
+        2048,
+        2048
+      ],
+      "saved_sha256": "21faca3d5568df6fc8f18ba19c9eaaa625bf976107bf751eefc35e5db86d7a34",
+      "installed_bulk_bytes": 2793472,
+      "source_png_sha256": "1dc802bb7d3853f2652d8d5b495fe5bf56b1166dd0c14b8704aa4c6b2476e2ca"
+    },
+    "/Game/TheIsle/Characters/Dinosaurs/Diabloceratops/Textures/T_Diablo_Adult_Mouth-Claws": {
+      "status": "unchanged",
+      "saved_size": [
+        1024,
+        1024
+      ],
+      "saved_sha256": "47aa6f21aeed4985796326f04ec3f9bbbe1e94e99078a31aa54096e73d4ae9ca",
+      "installed_bulk_bytes": 1392640,
+      "source_png_sha256": "4771ef6bfd8b8ac77b2ca6b012de9df8cbea5d314ac4342f2169cc339dd0f070"
+    },
+    "/Game/TheIsle/Characters/Dinosaurs/Diabloceratops/Textures/T_Diablo_Adult_N": {
+      "status": "smaller_package",
+      "saved_size": [
+        4096,
+        4096
+      ],
+      "saved_sha256": "3079e5f619c7d77b4db3759c6bb029f4f4135178c1f55a2ca5ce4eddfdd84405",
+      "installed_bulk_bytes": 5586944,
+      "source_png_sha256": "12e16447665849da8d91e957f5dc0c7e0ead7f8ca93aeb9d6b0ed29edbf82c85"
+    },
+    "/Game/TheIsle/Characters/Dinosaurs/Diabloceratops/Textures/T_Diablo_RAC": {
+      "status": "smaller_package",
+      "saved_size": [
+        4096,
+        4096
+      ],
+      "saved_sha256": "c5e72af2cc651c41d5a43f547bc638ecbfbeba92aac0ad1f404f75299d8133ae",
+      "installed_bulk_bytes": 2793472,
+      "source_png_sha256": "8d21a301f4ff0c3eb62756028aa47cd96dacb9316ef207551e2de8413c00aebc"
+    },
+    "/Game/TheIsle/Characters/Dinosaurs/Diabloceratops/Textures/T_Diabloceratops_Adult_Pattern_1": {
+      "status": "unchanged",
+      "saved_size": [
+        2048,
+        2048
+      ],
+      "saved_sha256": "93661a4d5e4d517fce9e85a849e5c092c3fc4a03dcddc17538e101bca76238b8",
+      "installed_bulk_bytes": 2793472,
+      "source_png_sha256": "e8dfe79a1e3af5ce381c1857f59e76ada68d1621a701757608d2d90c748dfb7e"
+    },
+    "/Game/TheIsle/Characters/Dinosaurs/Diabloceratops/Textures/T_Diabloceratops_Adult_Pattern_2": {
+      "status": "unchanged",
+      "saved_size": [
+        2048,
+        2048
+      ],
+      "saved_sha256": "650ff4d2739938ff3d67f9ea253dc02cb551164943717c800ca0ae9a979d39aa",
+      "installed_bulk_bytes": 2793472,
+      "source_png_sha256": "49a3ffd8c20a985ccec757decc3811c838b1a0cb52bc9867abd4ca676e786b48"
+    },
+    "/Game/TheIsle/Characters/Dinosaurs/Diabloceratops/Textures/T_Diabloceratops_Adult_Pattern_3": {
+      "status": "unchanged",
+      "saved_size": [
+        2048,
+        2048
+      ],
+      "saved_sha256": "281b0f2fb32340c04fa788c7c3022ae5ed4587cc11fd8cb8a8ff0d41b8593a6f",
+      "installed_bulk_bytes": 2793472,
+      "source_png_sha256": "7b1b21a4981e78a4ae911b124473bf4ba8e4e12cffad32113bf0ffa4287b3816"
+    },
+    "/Game/TheIsle/Characters/Dinosaurs/Diabloceratops/Textures/T_Diabloceratops_Hatch_Pattern": {
+      "status": "unchanged",
+      "saved_size": [
+        2048,
+        2048
+      ],
+      "saved_sha256": "1a6697152128c74ee487ce082f5efd96dd9b2b622b9a8e97f22d4273af0ee038",
+      "installed_bulk_bytes": 2793472,
+      "source_png_sha256": "85ba9e5698d7569d2d5f2964cc97c3870e19784bc882298118d4bdf974ae27de"
+    },
+    "/Game/TheIsle/Characters/Dinosaurs/Diabloceratops/Textures/T_Diabloceratops_Juvie_Pattern": {
+      "status": "unchanged",
+      "saved_size": [
+        2048,
+        2048
+      ],
+      "saved_sha256": "3c3eb2d0e1fc4b1a3fff43da40484904dcefb3feef9463b92365ed836ea9a115",
+      "installed_bulk_bytes": 2793472,
+      "source_png_sha256": "6476a5e2f9b8e903054e0f3f0d5628969e7b78add234bc8bcaa3bcaf40f5cece"
+    },
+    "/Game/TheIsle/Characters/Dinosaurs/Dilophosaurus/Textures/T_Dilo_Base_N": {
+      "status": "unchanged",
+      "saved_size": [
+        2048,
+        2048
+      ],
+      "saved_sha256": "a3ec73a12dd0232e2cea5a99590c92001a6ac0520d0440bfe55126abf6fa2992",
+      "installed_bulk_bytes": 5586944,
+      "source_png_sha256": "728166027f7556da9be3a3ebc88ffe683f304ff9ae300662e10b26672fe7344f"
+    },
+    "/Game/TheIsle/Characters/Dinosaurs/Dilophosaurus/Textures/T_Dilo_Base_RAC": {
+      "status": "unchanged",
+      "saved_size": [
+        2048,
+        2048
+      ],
+      "saved_sha256": "bf4674a3df994cc463f171dca41b284951fde8d7f6c35a81adc910d365c68b96",
+      "installed_bulk_bytes": 2793472,
+      "source_png_sha256": "e88ba1c9f8c91060c394373a41098bf4ce52637764f03f1f10ebd9978f1811c8"
+    },
+    "/Game/TheIsle/Characters/Dinosaurs/Dilophosaurus/Textures/T_Dilophosaurus_Adult_Pattern_2": {
+      "status": "unchanged",
+      "saved_size": [
+        2048,
+        2048
+      ],
+      "saved_sha256": "534135cbdceefb3013d96c4a7b55d84be08fdb94eddfa7a3b3696e9f130c03f4",
+      "installed_bulk_bytes": 2793472,
+      "source_png_sha256": "7aaeae1b7f017d2d65e8f03ceefec61b2e5603c08baeb6f44ef3b9bfff8d8cd8"
+    },
+    "/Game/TheIsle/Characters/Dinosaurs/Dilophosaurus/Textures/T_Dilophosaurus_Adult_Pattern_3": {
+      "status": "unchanged",
+      "saved_size": [
+        2048,
+        2048
+      ],
+      "saved_sha256": "79682fec664c94884a699a3900dc4874f2f8a7fd661d55ae46aee4168f97a964",
+      "installed_bulk_bytes": 2793472,
+      "source_png_sha256": "d5bc0fb8e492eb3ea2a133ca8ddc1c03b4ea63e357c622727a2126d7cdce2f8d"
+    },
+    "/Game/TheIsle/Characters/Dinosaurs/Dilophosaurus/Textures/T_Dilophosaurus_Adult_Pattern_Default": {
+      "status": "unchanged",
+      "saved_size": [
+        2048,
+        2048
+      ],
+      "saved_sha256": "4c62be7310d4d51b9a63cc8d9329480ca80363f6eea7fb59678e7f0eb6b1f88e",
+      "installed_bulk_bytes": 2793472,
+      "source_png_sha256": "aec4e946887a96cf49150704b5dda453e43d2ce41b68e8ef4e87404939104e3a"
+    },
+    "/Game/TheIsle/Characters/Dinosaurs/Dilophosaurus/Textures/T_Dilophosaurus_Hatchling_Pattern": {
+      "status": "unchanged",
+      "saved_size": [
+        2048,
+        2048
+      ],
+      "saved_sha256": "5e806ac9eae037811b24e4ed8cd1ea3eac3d7126c3430278118a9bb4da23d1c3",
+      "installed_bulk_bytes": 2793472,
+      "source_png_sha256": "ae65fcb1da2df0f2e261473c577514bb6ec64808d8f412067fcaeff9d81e10ef"
+    },
+    "/Game/TheIsle/Characters/Dinosaurs/Dilophosaurus/Textures/T_Dilophosaurus_Juvenile_Pattern": {
+      "status": "unchanged",
+      "saved_size": [
+        2048,
+        2048
+      ],
+      "saved_sha256": "2d3344d799f4f908e07382aaaef435304b685fe9ec9e4a5bb9256b04b241bff0",
+      "installed_bulk_bytes": 2793472,
+      "source_png_sha256": "93f41a64549d4cb0b2bab71fe1857fd4f922e46a06f67238c2e94bb48e6f4c1e"
+    },
+    "/Game/TheIsle/Characters/Dinosaurs/Dilophosaurus/Textures/T_Dilophosaurus_M": {
+      "status": "unchanged",
+      "saved_size": [
+        1024,
+        1024
+      ],
+      "saved_sha256": "51363d1b71c362cb74b752de98e2f0dac08f5406da84ba7f60fd2db4e3e29f94",
+      "installed_bulk_bytes": 696320,
+      "source_png_sha256": "030c56f011315fe23c1b0e52afaa8ccdf579ec0b1eb632fff547d2c58f2f3197"
+    },
+    "/Game/TheIsle/Characters/Dinosaurs/Dryosaurus/Textures/T_Dryosaurus_Adult_Pattern_1": {
+      "status": "unchanged",
+      "saved_size": [
+        2048,
+        2048
+      ],
+      "saved_sha256": "a9b48200ba3a650189e21386a20b85d2a6c861bfcca91ec3963c7a5fe33db198",
+      "installed_bulk_bytes": 2793472,
+      "source_png_sha256": "be51df68f2315b18b34a29283bcb3299d32f1b624078501c9a0059bf213300b1"
+    },
+    "/Game/TheIsle/Characters/Dinosaurs/Dryosaurus/Textures/T_Dryosaurus_Adult_Pattern_2": {
+      "status": "unchanged",
+      "saved_size": [
+        2048,
+        2048
+      ],
+      "saved_sha256": "a3c654ca2b4ca8a8502f37707da2d2f8f00eb15e1f9084efcabeac77bcf62944",
+      "installed_bulk_bytes": 2793472,
+      "source_png_sha256": "f3a6d3c48a77139d540be18a6091dd29591bcead135cd673db99b6e84819fcd1"
+    },
+    "/Game/TheIsle/Characters/Dinosaurs/Dryosaurus/Textures/T_Dryosaurus_Adult_Pattern_3": {
+      "status": "unchanged",
+      "saved_size": [
+        2048,
+        2048
+      ],
+      "saved_sha256": "ce44ec6c8318f31ec4291bbc3ae223273e0089499dd46e6511f895cc06807452",
+      "installed_bulk_bytes": 2793472,
+      "source_png_sha256": "d6cadc6b64ce7fdf78af5f829e6a99aa77470c5d8480cd060e100fb3f5284647"
+    },
+    "/Game/TheIsle/Characters/Dinosaurs/Dryosaurus/Textures/T_Dryosaurus_Detail_M": {
+      "status": "unchanged",
+      "saved_size": [
+        2048,
+        2048
+      ],
+      "saved_sha256": "bdc003c3ace81be5b93a7b8fb02a8fb72661dac924d2bfe04721b80b4ed69627",
+      "installed_bulk_bytes": 5586944,
+      "source_png_sha256": "bf7033ea91d1d24d1c67f898c5baa7a66bca61aed3cef08f28a3da886195f62b"
+    },
+    "/Game/TheIsle/Characters/Dinosaurs/Dryosaurus/Textures/T_Dryosaurus_Hatchling_Pattern": {
+      "status": "unchanged",
+      "saved_size": [
+        2048,
+        2048
+      ],
+      "saved_sha256": "685ffa8403456f6d2a3213f50680129f8c18ecf4f2e7c4f118e77f8245cb3bae",
+      "installed_bulk_bytes": 2793472,
+      "source_png_sha256": "b5e3f976e12168f861531d812ca24ffe0b9bdbfaad10918727484839baece55e"
+    },
+    "/Game/TheIsle/Characters/Dinosaurs/Dryosaurus/Textures/T_Dryosaurus_N": {
+      "status": "unchanged",
+      "saved_size": [
+        2048,
+        2048
+      ],
+      "saved_sha256": "827882aedd9555ad119ae07a06a7796faa9cdb6769a853d90fe14d33fb6137d5",
+      "installed_bulk_bytes": 5586944,
+      "source_png_sha256": "e451e3141a0125d38ec5ba409647f85b4814e68f90ff3bb37239d6c6ca2ef799"
+    },
+    "/Game/TheIsle/Characters/Dinosaurs/Dryosaurus/Textures/T_Dryosaurus_RAC": {
+      "status": "unchanged",
+      "saved_size": [
+        2048,
+        2048
+      ],
+      "saved_sha256": "227b44d24b139534b7397920612e32e3bcebccdbca83e2180ca91f70f054a81c",
+      "installed_bulk_bytes": 2793472,
+      "source_png_sha256": "a520b951b0d1361d2babde26db40e2d1d4d01709de681bcd86e41d8d5880e048"
+    },
+    "/Game/TheIsle/Characters/Dinosaurs/Dryosaurus/Textures/T_Dyosaurus_Juvenile_Pattern": {
+      "status": "unchanged",
+      "saved_size": [
+        2048,
+        2048
+      ],
+      "saved_sha256": "c9215bb7194ba6da6a14b3dec920a70d669d1a0f2da82f33cb82eaa0e343f976",
+      "installed_bulk_bytes": 2793472,
+      "source_png_sha256": "8b075ed4d5cb978b0a49d839d74ed7edc72f4f10e2e9c5260b8a5149e3e25239"
+    },
+    "/Game/TheIsle/Characters/Dinosaurs/Gallimimus/Textures/T_Galli_Adult_Base_N": {
+      "status": "verified_2k",
+      "saved_size": [
+        4096,
+        4096
+      ],
+      "saved_sha256": "86845a214fb5436eadcdc379a212d9a950a2917e20ac66da785f5f5434ed9655",
+      "installed_bulk_bytes": 5586944,
+      "source_png_sha256": "eb7bbe606eb4ca8db24d45993511e7f9ca7f6eb346bb39ae98933d712e68fc85"
+    },
+    "/Game/TheIsle/Characters/Dinosaurs/Gallimimus/Textures/T_Galli_Adult_Base_RAC": {
+      "status": "smaller_package",
+      "saved_size": [
+        4096,
+        4096
+      ],
+      "saved_sha256": "77dda4d2692391c85e8f7405e7270719f95af0c6ce55cedccda4fb51b43c72cc",
+      "installed_bulk_bytes": 2793472,
+      "source_png_sha256": "89d8760e0cddd5a796b1fa4ec7d6af5205640fee34c8ab319f44d819263fc004"
+    },
+    "/Game/TheIsle/Characters/Dinosaurs/Gallimimus/Textures/T_Gallimimus_Adult_Pattern_1": {
+      "status": "unchanged",
+      "saved_size": [
+        2048,
+        2048
+      ],
+      "saved_sha256": "828d1c2af6a9fea4e5bb8b9b850689576af02701843de19f73c70cac516a2736",
+      "installed_bulk_bytes": 2793472,
+      "source_png_sha256": "5dcdebd16244957bc1a70c324b85ac055c1d53671373e653193e52efd1692aeb"
+    },
+    "/Game/TheIsle/Characters/Dinosaurs/Gallimimus/Textures/T_Gallimimus_Adult_Pattern_2": {
+      "status": "unchanged",
+      "saved_size": [
+        2048,
+        2048
+      ],
+      "saved_sha256": "02e26e72a28091c69a3a358b0b7d17cfacb590dbfc45ec6f2a2cbae69161f9e4",
+      "installed_bulk_bytes": 2793472,
+      "source_png_sha256": "3607a4bd13453ec9eeabc8c71992d4bf57d9b3cc72ea02c892ccec1b14dedfb1"
+    },
+    "/Game/TheIsle/Characters/Dinosaurs/Gallimimus/Textures/T_Gallimimus_Adult_Pattern_3": {
+      "status": "unchanged",
+      "saved_size": [
+        2048,
+        2048
+      ],
+      "saved_sha256": "0204b2b34e686ccb5d497525f5d220ea1fcf86459598e2d79ccf891190422a3b",
+      "installed_bulk_bytes": 2793472,
+      "source_png_sha256": "f49bd5e371d652eb828bf06e95c52cbc33ae16050879f9870d2e41c4609b95d9"
+    },
+    "/Game/TheIsle/Characters/Dinosaurs/Gallimimus/Textures/T_Gallimimus_Adult_TMC": {
+      "status": "unchanged",
+      "saved_size": [
+        512,
+        512
+      ],
+      "saved_sha256": "a986c6c7040a8c64067115935d49bcc20388be3c54e87d7a8574229c924b15ea",
+      "installed_bulk_bytes": 172032,
+      "source_png_sha256": "3260e451f0a508e3afbed9eee21bded20a8e13c21ae72ca705510657be918a99"
+    },
+    "/Game/TheIsle/Characters/Dinosaurs/Gallimimus/Textures/T_Gallimimus_Hatchling_Pattern": {
+      "status": "unchanged",
+      "saved_size": [
+        2048,
+        2048
+      ],
+      "saved_sha256": "15e034295fabe95d826f27acfdce5f14bbebdc5872e7aeb4c0d407b4f8cf3411",
+      "installed_bulk_bytes": 2793472,
+      "source_png_sha256": "e7a0abc6160750b0c8361c76030e887bdee264376b701e6c18f72be53d943063"
+    },
+    "/Game/TheIsle/Characters/Dinosaurs/Gallimimus/Textures/T_Gallimimus_Juvenile_Pattern": {
+      "status": "unchanged",
+      "saved_size": [
+        2048,
+        2048
+      ],
+      "saved_sha256": "7828cd5feb4367c12ce78b8d0d11e0d80dde79693c5b81517b88c49c4c895429",
+      "installed_bulk_bytes": 2793472,
+      "source_png_sha256": "18410b3d940e388c62920614c176f836c4a6b1cd0e133d72ac8ca5ee0ca73db0"
+    },
+    "/Game/TheIsle/Characters/Dinosaurs/Herrerasaurus/Textures/Herrera_Adult_Pattern": {
+      "status": "unchanged",
+      "saved_size": [
+        2048,
+        2048
+      ],
+      "saved_sha256": "a2617650bdffedb9c33bbd4f4bea47705e9e28a2b96c7545f11cf5796835620a",
+      "installed_bulk_bytes": 2793472,
+      "source_png_sha256": "883df34fa214446a11f1b71ec83ed14ea4e125fec11de2b038f5427472be1c83"
+    },
+    "/Game/TheIsle/Characters/Dinosaurs/Herrerasaurus/Textures/Herrera_Adult_Pattern_2": {
+      "status": "unchanged",
+      "saved_size": [
+        2048,
+        2048
+      ],
+      "saved_sha256": "94b82192b3bba638fab8616d872d9b00b62ce5ed538f4dcf1a8ff65a8db49fcf",
+      "installed_bulk_bytes": 2793472,
+      "source_png_sha256": "e2e0b3b5cab6e63d2f55bd83a816c5e79aea5d1c80a6fe3a368dd84d2a3b1cc8"
+    },
+    "/Game/TheIsle/Characters/Dinosaurs/Herrerasaurus/Textures/Herrera_Hatch_Pattern": {
+      "status": "unchanged",
+      "saved_size": [
+        2048,
+        2048
+      ],
+      "saved_sha256": "91518c1e0e27c6cb5f01f6f5c98845e0b41b81b66c1b66fa9c3c41551bc9921c",
+      "installed_bulk_bytes": 5586944,
+      "source_png_sha256": "e768b470fbcba6756cbe30e48cb78d9a2d408dc66496defd61aff1c7d7a72587"
+    },
+    "/Game/TheIsle/Characters/Dinosaurs/Herrerasaurus/Textures/Herrera_Juvie_Pattern": {
+      "status": "unchanged",
+      "saved_size": [
+        2048,
+        2048
+      ],
+      "saved_sha256": "813b62b6ad5f1dbf625c91ae213f026f192ebc1d1f94b50ac86f03f0e3d8881a",
+      "installed_bulk_bytes": 5586944,
+      "source_png_sha256": "b040e0f186eba232b09146be786db364dd7cbf042f4f58688aa4075d4b5a88a6"
+    },
+    "/Game/TheIsle/Characters/Dinosaurs/Herrerasaurus/Textures/T_Herrerasaurus_Adult_Pattern_3": {
+      "status": "unchanged",
+      "saved_size": [
+        2048,
+        2048
+      ],
+      "saved_sha256": "6ab7a5ecccbd5d01161843ca3ae88c6c3cf56135bfc7e91cf7eeb714bc20eb7a",
+      "installed_bulk_bytes": 2793472,
+      "source_png_sha256": "41d770a6b05f868218847375a54f3abd769affa5cd23767c2ba200b957212248"
+    },
+    "/Game/TheIsle/Characters/Dinosaurs/Herrerasaurus/Textures/T_Herrerasaurus_Adult_Pattern_4": {
+      "status": "unchanged",
+      "saved_size": [
+        2048,
+        2048
+      ],
+      "saved_sha256": "92fb8b68f4744114339cb92260c5b66af549231df428eaff1aece9683ac374ad",
+      "installed_bulk_bytes": 2793472,
+      "source_png_sha256": "73c1dcaf7921c6ae39ef68c7e4f41262c6c2a29c23460eebff47848a4bd33cc1"
+    },
+    "/Game/TheIsle/Characters/Dinosaurs/Herrerasaurus/Textures/T_Herrerasaurus_Adult_Pattern_5": {
+      "status": "unchanged",
+      "saved_size": [
+        2048,
+        2048
+      ],
+      "saved_sha256": "261dd87dabdb72af428f397d5003c81b0855cfd9397d81b31032cb7a57d2a5b1",
+      "installed_bulk_bytes": 2793472,
+      "source_png_sha256": "8a6fc94680e35660e96af87904a83918bcd567086951095dae5d38dec05e8ddc"
+    },
+    "/Game/TheIsle/Characters/Dinosaurs/Herrerasaurus/Textures/T_Herrerasaurus_M": {
+      "status": "unchanged",
+      "saved_size": [
+        2048,
+        2048
+      ],
+      "saved_sha256": "f48bb73e4fb5d342beff5215979266b494abbf5ebe5732be17ffbe32d7f9c909",
+      "installed_bulk_bytes": 5586944,
+      "source_png_sha256": "b47837b6419623606a296dd696672b96c33c3c4ed96dec1aae48ea9fff5d6d08"
+    },
+    "/Game/TheIsle/Characters/Dinosaurs/Herrerasaurus/Textures/T_Herrerasaurus_N": {
+      "status": "unchanged",
+      "saved_size": [
+        2048,
+        2048
+      ],
+      "saved_sha256": "e78f90a1385dae23113073452398b750116ed79fe4c1bae80129933c12636eba",
+      "installed_bulk_bytes": 5586944,
+      "source_png_sha256": "0704e16823e176b9e590613067171edb3d065baf4df27c0f04922f848039a1ae"
+    },
+    "/Game/TheIsle/Characters/Dinosaurs/Herrerasaurus/Textures/T_Herrerasaurus_RAC": {
+      "status": "unchanged",
+      "saved_size": [
+        2048,
+        2048
+      ],
+      "saved_sha256": "d25133a2e77770142b2291cb4ba6b28670ccc58df559c5df0815f6b7be1cf535",
+      "installed_bulk_bytes": 2793472,
+      "source_png_sha256": "b9c3084f296b97073891c96340c9e4d61bc7b4c140d23af3a6c06904eedf39a9"
+    },
+    "/Game/TheIsle/Characters/Dinosaurs/Hypsilophodon/Textures/T_Hypsilophodon_Adult_Pattern_1_Male": {
+      "status": "unchanged",
+      "saved_size": [
+        2048,
+        2048
+      ],
+      "saved_sha256": "55ff9e600ea1fd6182e20f31ca275fe27f1428083c435204a8fc6ef4addb7c6c",
+      "installed_bulk_bytes": 2793472,
+      "source_png_sha256": "91139849734f1d7e9a7d5fc6665957385b209b2b6da25cc84d4ed5264d4e25d7"
+    },
+    "/Game/TheIsle/Characters/Dinosaurs/Hypsilophodon/Textures/T_Hypsilophodon_Adult_Pattern_2_Male": {
+      "status": "unchanged",
+      "saved_size": [
+        2048,
+        2048
+      ],
+      "saved_sha256": "109d79465b747f565969824df8b3def35062ad39febdfbd3c1a1642b817a65b4",
+      "installed_bulk_bytes": 2793472,
+      "source_png_sha256": "0efe237caf36458d4ce7ec7280fe56c278d910d6e5f06f903681afc2a4067a1c"
+    },
+    "/Game/TheIsle/Characters/Dinosaurs/Hypsilophodon/Textures/T_Hypsilophodon_Adult_Pattern_3_Male": {
+      "status": "unchanged",
+      "saved_size": [
+        2048,
+        2048
+      ],
+      "saved_sha256": "d951b31569aeff80132c78a9ddda72691a157cd70f9abf60e1d79e119943fe0b",
+      "installed_bulk_bytes": 2793472,
+      "source_png_sha256": "fd4cd14084e24b4e8b54c0a72deb5a5062421f766a15b6e4bfb1d7f91c50f2d5"
+    },
+    "/Game/TheIsle/Characters/Dinosaurs/Hypsilophodon/Textures/T_Hypsilophodon_Hatchling_Pattern": {
+      "status": "unchanged",
+      "saved_size": [
+        2048,
+        2048
+      ],
+      "saved_sha256": "5fe17fee700f8f407d1e6b9ee252f7a7388da806114f20d55b9ad3b2deb1f775",
+      "installed_bulk_bytes": 2793472,
+      "source_png_sha256": "c00b51eacc738a9d0caab553165838669047cfeca3e0d29d1bc35f91a0e2e021"
+    },
+    "/Game/TheIsle/Characters/Dinosaurs/Hypsilophodon/Textures/T_Hypsilophodon_Juvenile_Pattern": {
+      "status": "unchanged",
+      "saved_size": [
+        2048,
+        2048
+      ],
+      "saved_sha256": "4cc5f0368bf808f9fb5445ce09562b17598872ccf833513ba6e1fac64a2160c8",
+      "installed_bulk_bytes": 2793472,
+      "source_png_sha256": "a4c3be8e12aec2bf0d24078db74a8326b15c1899f5c3b481abdfb74fabaa90bc"
+    },
+    "/Game/TheIsle/Characters/Dinosaurs/Hypsilophodon/Textures/T_Hypsilophodon_M": {
+      "status": "unchanged",
+      "saved_size": [
+        2048,
+        2048
+      ],
+      "saved_sha256": "990c04ff2c0b957288772671131d1909206ae2bf639f174f884b561e23e7a0bc",
+      "installed_bulk_bytes": 2793472,
+      "source_png_sha256": "6ffbd6ac136847c3b274dcccc5e7e67729ed67f84363c77fac7c5e07279b5796"
+    },
+    "/Game/TheIsle/Characters/Dinosaurs/Hypsilophodon/Textures/T_Hypsilophodon_N": {
+      "status": "unchanged",
+      "saved_size": [
+        2048,
+        2048
+      ],
+      "saved_sha256": "e4c53148944266e4fd4356bf37c6bd9be7cbb640c08ac9c6e80b8fd3a4f14d4b",
+      "installed_bulk_bytes": 5586944,
+      "source_png_sha256": "84a753306ba91d706ed2c3eca7080acd38b579a2cfd764de08b9650068f07aad"
+    },
+    "/Game/TheIsle/Characters/Dinosaurs/Hypsilophodon/Textures/T_Hypsilophodon_RAC": {
+      "status": "unchanged",
+      "saved_size": [
+        2048,
+        2048
+      ],
+      "saved_sha256": "5dc60db90adae2c10a6b8fff93d2fd220fdda76eee8a307760ec10b090c0f2ad",
+      "installed_bulk_bytes": 2793472,
+      "source_png_sha256": "c4c53630fb0d974ca3a2d5327ffddca1939364010f326c92f6e45a0768ab395e"
+    },
+    "/Game/TheIsle/Characters/Dinosaurs/Kentrosaurus/Textures/T_Kentrosaurus_Adult_Mask_TMC": {
+      "status": "unchanged",
+      "saved_size": [
+        1024,
+        1024
+      ],
+      "saved_sha256": "d8b2fd97e7e81885a5803a93170c795cba00d8f664addd6fcdae0290b15b907d",
+      "installed_bulk_bytes": 696320,
+      "source_png_sha256": "b4af5c69ccbcb448b466f6f9b9e58dbea5ff2aee4adb5af4de6a707a765e5bf8"
+    },
+    "/Game/TheIsle/Characters/Dinosaurs/Kentrosaurus/Textures/T_Kentrosaurus_Adult_Pattern_1": {
+      "status": "unchanged",
+      "saved_size": [
+        2048,
+        2048
+      ],
+      "saved_sha256": "b79ae7cfd0be525a44a1ce4ac824a1fc73485e0d2a28ab79c6eb91fc5eb928b4",
+      "installed_bulk_bytes": 2793472,
+      "source_png_sha256": "7c7e539a7290055c0416238d7dd0869ab5be571de41fcdf76c2e52cacaa62d04"
+    },
+    "/Game/TheIsle/Characters/Dinosaurs/Kentrosaurus/Textures/T_Kentrosaurus_Adult_Pattern_2": {
+      "status": "unchanged",
+      "saved_size": [
+        2048,
+        2048
+      ],
+      "saved_sha256": "8b656b288bf9d877f5c54385ae64fe50d82f0d068d018c0cf36d5ed9b69e615d",
+      "installed_bulk_bytes": 2793472,
+      "source_png_sha256": "ccb9175da30f538bc053c252656d6860be483f8d24bc176f6cb234b205f14ef5"
+    },
+    "/Game/TheIsle/Characters/Dinosaurs/Kentrosaurus/Textures/T_Kentrosaurus_Adult_Pattern_3": {
+      "status": "unchanged",
+      "saved_size": [
+        2048,
+        2048
+      ],
+      "saved_sha256": "67e11e6a4449db675ff9a6d573d2ae3c0d3f6d6c7934a2b803fb1fc8dbae68cf",
+      "installed_bulk_bytes": 2793472,
+      "source_png_sha256": "5fa091bd97045369106253c59ca0402db1a4fbd3fab23aa0e8a134c6a1a2caad"
+    },
+    "/Game/TheIsle/Characters/Dinosaurs/Kentrosaurus/Textures/T_Kentrosaurus_Hatchling_Pattern": {
+      "status": "unchanged",
+      "saved_size": [
+        2048,
+        2048
+      ],
+      "saved_sha256": "3612a40621dbe096af551bb3af218226b8bdfdda44d6478a07e80c7594f03546",
+      "installed_bulk_bytes": 2793472,
+      "source_png_sha256": "410e9be0898926afcc07ca426b6c99ef8209a8d373ed92952058b02a8359247c"
+    },
+    "/Game/TheIsle/Characters/Dinosaurs/Kentrosaurus/Textures/T_Kentrosaurus_Juvie_Pattern": {
+      "status": "unchanged",
+      "saved_size": [
+        2048,
+        2048
+      ],
+      "saved_sha256": "173f891f7afc743a1caebbb6ee82f4acb3e46ca27ee3feed48479d578b147433",
+      "installed_bulk_bytes": 2793472,
+      "source_png_sha256": "5bbebda4703194fc3a017fc408df59f48337fc038abf7833b415961648419267"
+    },
+    "/Game/TheIsle/Characters/Dinosaurs/Kentrosaurus/Textures/T_Kentrosaurus_Mask_RAC": {
+      "status": "smaller_package",
+      "saved_size": [
+        4096,
+        4096
+      ],
+      "saved_sha256": "75eaf58ca9a59283292e32493fa698f9c75a63310840d4a849c32f72726c7153",
+      "installed_bulk_bytes": 2793472,
+      "source_png_sha256": "5b7b467a34e49dea1147f6a5fe77c44398f03632a565c90bf01111a688322d4a"
+    },
+    "/Game/TheIsle/Characters/Dinosaurs/Kentrosaurus/Textures/T_Kentrosaurus_Normal": {
+      "status": "smaller_package",
+      "saved_size": [
+        4096,
+        4096
+      ],
+      "saved_sha256": "1ceada1261c9f3f494f5156c2ace93c1ca8792f51e425ac476af7878b110e0a9",
+      "installed_bulk_bytes": 5586944,
+      "source_png_sha256": "8e865c9fdcb837834265cec03b2eced3dbfcbe65cbaa9c73d5969762abd001a1"
+    },
+    "/Game/TheIsle/Characters/Dinosaurs/Maiasaura/Textures/T_Maiasaura_M": {
+      "status": "unchanged",
+      "saved_size": [
+        2048,
+        2048
+      ],
+      "saved_sha256": "3a74bf774f64b55c11dac63f8a27d52187efe228d050126eb94cded96ac017c7",
+      "installed_bulk_bytes": 2793472,
+      "source_png_sha256": "0ad82934a959c3ea67caae503e906cdf5c3fbb791bd00ffeb03ab3d55b4c876f"
+    },
+    "/Game/TheIsle/Characters/Dinosaurs/Maiasaura/Textures/T_Maiasaura_N": {
+      "status": "smaller_package",
+      "saved_size": [
+        4096,
+        4096
+      ],
+      "saved_sha256": "1f67d2b0f56942e8feba09c7416a43bbe1701ed0816ce7d3e89219996736e19e",
+      "installed_bulk_bytes": 5586944,
+      "source_png_sha256": "b95b821a0f703f0157987f297e401dfdcf72cb0d7d3ee066706886c5939b387f"
+    },
+    "/Game/TheIsle/Characters/Dinosaurs/Maiasaura/Textures/T_Maiasaura_Pattern_Adult_1": {
+      "status": "unchanged",
+      "saved_size": [
+        2048,
+        2048
+      ],
+      "saved_sha256": "cfd716cbb66e77d052df279c7857172e1f2b81bc5edc1254436ab57a1532e4e6",
+      "installed_bulk_bytes": 2793472,
+      "source_png_sha256": "e951da5c2028d87d11903c8acfb087570e90ce65d43956a61cdb2efa305ad697"
+    },
+    "/Game/TheIsle/Characters/Dinosaurs/Maiasaura/Textures/T_Maiasaura_Pattern_Adult_2": {
+      "status": "unchanged",
+      "saved_size": [
+        2048,
+        2048
+      ],
+      "saved_sha256": "4c19ed1c527842aaa78c74c8a0bbf1b119afe3fdd1ca34ff1760df94d386d679",
+      "installed_bulk_bytes": 2793472,
+      "source_png_sha256": "d6130c0dbc499c11e2683b3b44fb132bffa119849f51dc051f3778f546613c40"
+    },
+    "/Game/TheIsle/Characters/Dinosaurs/Maiasaura/Textures/T_Maiasaura_Pattern_Adult_3": {
+      "status": "unchanged",
+      "saved_size": [
+        2048,
+        2048
+      ],
+      "saved_sha256": "028e9f670784627622a176de8792e0cef2df5c9a4244ea7b99963424f376ed7a",
+      "installed_bulk_bytes": 2793472,
+      "source_png_sha256": "15f70303867b4623b493f986ec2d181e2bfcb6a9ebbd0a8ca9e9b5e9e5f364fc"
+    },
+    "/Game/TheIsle/Characters/Dinosaurs/Maiasaura/Textures/T_Maiasaura_Pattern_Hatchling": {
+      "status": "unchanged",
+      "saved_size": [
+        2048,
+        2048
+      ],
+      "saved_sha256": "9d76e9fc4cc09c26623f00d23a65f2053144178556cd7facbca5ec5c13ff13b4",
+      "installed_bulk_bytes": 2793472,
+      "source_png_sha256": "edb05d6152337d00de538e42f8076aee155b6f52d75f0f5d691500e850a75cf7"
+    },
+    "/Game/TheIsle/Characters/Dinosaurs/Maiasaura/Textures/T_Maiasaura_Pattern_Juvie": {
+      "status": "unchanged",
+      "saved_size": [
+        2048,
+        2048
+      ],
+      "saved_sha256": "74637fa6c37a5c92bdba8c353facdb2bf1cb26356d42af90639dbbfe1ba45ae8",
+      "installed_bulk_bytes": 2793472,
+      "source_png_sha256": "4b7ade3ee876c6c767591299c3b3c194f55eac2a3816f9bdd2e14d7bece3f4b5"
+    },
+    "/Game/TheIsle/Characters/Dinosaurs/Maiasaura/Textures/T_Maiasaura_RAC": {
+      "status": "smaller_package",
+      "saved_size": [
+        4096,
+        4096
+      ],
+      "saved_sha256": "4f9c6f8c8b5ae554bdc94f914ecdbe94f72d1a49e76532f97cb623902bd1091f",
+      "installed_bulk_bytes": 2793472,
+      "source_png_sha256": "fa322b3a8f9f3f7e4c8788a25f15cea942e2c07569120450fadab5c372a8ab69"
+    },
+    "/Game/TheIsle/Characters/Dinosaurs/Omniraptor/Textures/T_Omniraptor_Adult_Pattern_1": {
+      "status": "unchanged",
+      "saved_size": [
+        2048,
+        2048
+      ],
+      "saved_sha256": "46ef6fffd7373a30aacc71e3cbde0ceed0f4b24eb0d2f93d6077b5c99f723523",
+      "installed_bulk_bytes": 2793472,
+      "source_png_sha256": "273730192da766338dcfadd73db4448b93e2c76ff5d748598f9efc4fdfe9be5b"
+    },
+    "/Game/TheIsle/Characters/Dinosaurs/Omniraptor/Textures/T_Omniraptor_Adult_Pattern_2": {
+      "status": "unchanged",
+      "saved_size": [
+        2048,
+        2048
+      ],
+      "saved_sha256": "98f3814df0a7cd0b4c39338a9aedf776cd473a278fcacd34d48ac22331efd223",
+      "installed_bulk_bytes": 2793472,
+      "source_png_sha256": "95fd3958674e5ccc265bba8d7c1eb5ca66db45063137364a141a46df3b282d89"
+    },
+    "/Game/TheIsle/Characters/Dinosaurs/Omniraptor/Textures/T_Omniraptor_Adult_Pattern_3": {
+      "status": "unchanged",
+      "saved_size": [
+        2048,
+        2048
+      ],
+      "saved_sha256": "564e2d1cc1a9a624539e6b672157d53f0948287a1ddb7cf7f665b399220b6c98",
+      "installed_bulk_bytes": 2793472,
+      "source_png_sha256": "a077f863bf2af701fd94f3f8f41beb9d5251724922b90195d96dfa243fe7c29f"
+    },
+    "/Game/TheIsle/Characters/Dinosaurs/Omniraptor/Textures/T_Omniraptor_Adult_Pattern_4": {
+      "status": "unchanged",
+      "saved_size": [
+        2048,
+        2048
+      ],
+      "saved_sha256": "7d323cfc5fa5420b41c26e1b2833bac66017cb62f10c7a92db4798975f507451",
+      "installed_bulk_bytes": 2793472,
+      "source_png_sha256": "a182b9dcca3dacbde87aedfae943bea1bd6896602197ecb3be04dfd841e4f0dd"
+    },
+    "/Game/TheIsle/Characters/Dinosaurs/Omniraptor/Textures/T_Omniraptor_Adult_Pattern_Desert": {
+      "status": "unchanged",
+      "saved_size": [
+        2048,
+        2048
+      ],
+      "saved_sha256": "69df41200ddf5cfc7aa32fc2ad82731b3d88382cd3f9feba8dfbc2429fe6879c",
+      "installed_bulk_bytes": 2793472,
+      "source_png_sha256": "5b67b98b783f2376a93a97df9a0b99445e16d5eb982817fe326d99f798faaa9f"
+    },
+    "/Game/TheIsle/Characters/Dinosaurs/Omniraptor/Textures/T_Omniraptor_Adult_Pattern_M": {
+      "status": "unchanged",
+      "saved_size": [
+        2048,
+        2048
+      ],
+      "saved_sha256": "46ef6fffd7373a30aacc71e3cbde0ceed0f4b24eb0d2f93d6077b5c99f723523",
+      "installed_bulk_bytes": 2793472,
+      "source_png_sha256": "273730192da766338dcfadd73db4448b93e2c76ff5d748598f9efc4fdfe9be5b"
+    },
+    "/Game/TheIsle/Characters/Dinosaurs/Omniraptor/Textures/T_Omniraptor_Adult_Pattern_Python": {
+      "status": "unchanged",
+      "saved_size": [
+        2048,
+        2048
+      ],
+      "saved_sha256": "77c614232b79c1579ad0d7553c39d4f567beae2f00c69317881f600dd4bf8181",
+      "installed_bulk_bytes": 2793472,
+      "source_png_sha256": "2bfe841617070f5f48150ee94dcf6fbdaa90d74febdfce83d43c1b8a81b0e04a"
+    },
+    "/Game/TheIsle/Characters/Dinosaurs/Omniraptor/Textures/T_Omniraptor_Detail_M": {
+      "status": "unchanged",
+      "saved_size": [
+        1024,
+        1024
+      ],
+      "saved_sha256": "5c9746a0b3ee543762bef45d3daa75857484fc84b223729f7c7aa3e88b244eaa",
+      "installed_bulk_bytes": 1392640,
+      "source_png_sha256": "bebf1a8bac989889ab743b249ed91d2ecfa31d73f949069b346908c504ebbbb2"
+    },
+    "/Game/TheIsle/Characters/Dinosaurs/Omniraptor/Textures/T_Omniraptor_Hatchling_Pattern": {
+      "status": "unchanged",
+      "saved_size": [
+        2048,
+        2048
+      ],
+      "saved_sha256": "67832ad2eaa080933aa4d3fa0639f5bfb4cae01bed68cce57e99e592c5cc30c6",
+      "installed_bulk_bytes": 2793472,
+      "source_png_sha256": "e1800b35330a18f5c229e9616ba4af730278e2aaf5e1007905d63b0929c8a673"
+    },
+    "/Game/TheIsle/Characters/Dinosaurs/Omniraptor/Textures/T_Omniraptor_Juvenile_Pattern": {
+      "status": "unchanged",
+      "saved_size": [
+        2048,
+        2048
+      ],
+      "saved_sha256": "cbb758ff0537a8a6146c3c3de780e58c512cc2518bdca3520875ecc53c614574",
+      "installed_bulk_bytes": 2793472,
+      "source_png_sha256": "5fb704dc5c45bc85fa1eb612009984168e665523539807d561d8ba1069b478c5"
+    },
+    "/Game/TheIsle/Characters/Dinosaurs/Omniraptor/Textures/T_Omniraptor_N": {
+      "status": "unchanged",
+      "saved_size": [
+        2048,
+        2048
+      ],
+      "saved_sha256": "e41da9de6522e75fb16e1ae2379bbb13bbb9546c6bedcc848b6a7cd413dcc53a",
+      "installed_bulk_bytes": 5586944,
+      "source_png_sha256": "c1a2d9e16e724a119bff470792322699bfc465dd49e5f5709d58c381606ddc2c"
+    },
+    "/Game/TheIsle/Characters/Dinosaurs/Omniraptor/Textures/T_Omniraptor_RAC": {
+      "status": "unchanged",
+      "saved_size": [
+        2048,
+        2048
+      ],
+      "saved_sha256": "1ee339a4889bc500fc8e2b7c00e7c0f9432765ea7461a2bae5415492f3c8d6ad",
+      "installed_bulk_bytes": 2793472,
+      "source_png_sha256": "4123321170cef12eb619e476b5b6aebe64383f8257d88a3b81b5149d83be4524"
+    },
+    "/Game/TheIsle/Characters/Dinosaurs/Oviraptor/Textures/T_Oviraptor_Adult_Body_Normals": {
+      "status": "previous_refresh",
+      "saved_size": [
+        2048,
+        2048
+      ],
+      "saved_sha256": "9fbfe70b53051c0b9d0922ccca2b7102110970186160ed8d452461f219b3920a",
+      "installed_bulk_bytes": 5586944
+    },
+    "/Game/TheIsle/Characters/Dinosaurs/Oviraptor/Textures/T_Oviraptor_Adult_Pattern_1": {
+      "status": "previous_refresh",
+      "saved_size": [
+        2048,
+        2048
+      ],
+      "saved_sha256": "794d94aaad8bf36b4ee6237583acd2ae10231cb0d30a4de1479b7b6329c7caff",
+      "installed_bulk_bytes": 2793472
+    },
+    "/Game/TheIsle/Characters/Dinosaurs/Oviraptor/Textures/T_Oviraptor_Adult_Pattern_2": {
+      "status": "previous_refresh",
+      "saved_size": [
+        2048,
+        2048
+      ],
+      "saved_sha256": "e1044c2cfc75e3a073b158211ebb931f84e51f875c7f0028633a1e044c68fc92",
+      "installed_bulk_bytes": 2793472
+    },
+    "/Game/TheIsle/Characters/Dinosaurs/Oviraptor/Textures/T_Oviraptor_Adult_Pattern_3": {
+      "status": "previous_refresh",
+      "saved_size": [
+        2048,
+        2048
+      ],
+      "saved_sha256": "5feca0aa01421bb501dcfd5e3c2492560773bf359350209ce6904cd808245752",
+      "installed_bulk_bytes": 2793472
+    },
+    "/Game/TheIsle/Characters/Dinosaurs/Oviraptor/Textures/T_Oviraptor_Hatchling_Pattern": {
+      "status": "previous_refresh",
+      "saved_size": [
+        2048,
+        2048
+      ],
+      "saved_sha256": "3689d6cebc92907f2c81190cb33eb74219415882b9373e85d638187649a2e0d1",
+      "installed_bulk_bytes": 2793472
+    },
+    "/Game/TheIsle/Characters/Dinosaurs/Oviraptor/Textures/T_Oviraptor_Juvenile_Pattern": {
+      "status": "previous_refresh",
+      "saved_size": [
+        2048,
+        2048
+      ],
+      "saved_sha256": "0e0e277ddee65f08880e7ac66ba6242b7f3dd6258348ceca16ef6eba9e4ebfb9",
+      "installed_bulk_bytes": 2793472
+    },
+    "/Game/TheIsle/Characters/Dinosaurs/Oviraptor/Textures/T_Oviraptor_Mask_RAC": {
+      "status": "previous_refresh",
+      "saved_size": [
+        2048,
+        2048
+      ],
+      "saved_sha256": "b42ba8256ab3a585bdbbe6276c27adc8d7056cdcceed160826233cd03579460e",
+      "installed_bulk_bytes": 2793472
+    },
+    "/Game/TheIsle/Characters/Dinosaurs/Oviraptor/Textures/T_Oviraptor_Mask_TMC": {
+      "status": "previous_refresh",
+      "saved_size": [
+        1024,
+        1024
+      ],
+      "saved_sha256": "a1670c8fb4dfad618b7f296b1f096fe49f67c84ce0b8f23da065b6c8488ee8a1",
+      "installed_bulk_bytes": 696320
+    },
+    "/Game/TheIsle/Characters/Dinosaurs/Pachycephalosaurus/Textures/T_Pachy_Default_New_N": {
+      "status": "smaller_package",
+      "saved_size": [
+        4096,
+        4096
+      ],
+      "saved_sha256": "5c1b07422bd3aed7375425a62ebf7c2755844c025e6ff17b04da8a9002ea622a",
+      "installed_bulk_bytes": 5586944,
+      "source_png_sha256": "26c85c5164d913945b62fe8c9ae88cb3b0cdee8b631c4adb472bed824d40afaf"
+    },
+    "/Game/TheIsle/Characters/Dinosaurs/Pachycephalosaurus/Textures/T_Pachy_Default_New_RAC": {
+      "status": "smaller_package",
+      "saved_size": [
+        4096,
+        4096
+      ],
+      "saved_sha256": "ef6f5ff3803cdf86bc38485c50ad56e974d55d578645780e2bd34622e55b9e57",
+      "installed_bulk_bytes": 2793472,
+      "source_png_sha256": "0dee24046c0e4c0027d121e87ba06085b9b1b82ace6e3f43bdcf5fc1cd0ffb0d"
+    },
+    "/Game/TheIsle/Characters/Dinosaurs/Pachycephalosaurus/Textures/T_Pachycephalosaurus_Adult_Pattern_1": {
+      "status": "unchanged",
+      "saved_size": [
+        2048,
+        2048
+      ],
+      "saved_sha256": "58d3b196a65c9a8e1a395aaadf07809d74bb496040a5d69f26df7af83b69b2d9",
+      "installed_bulk_bytes": 2793472,
+      "source_png_sha256": "17e6ff2fc79c19acac451a8f8d8f32e40679395a921c0f6e46894147b81d5470"
+    },
+    "/Game/TheIsle/Characters/Dinosaurs/Pachycephalosaurus/Textures/T_Pachycephalosaurus_Adult_Pattern_2": {
+      "status": "unchanged",
+      "saved_size": [
+        2048,
+        2048
+      ],
+      "saved_sha256": "a9771f21cf257e7de040fe767e100b3fab1d3486dab3e02b814f8d25321061bd",
+      "installed_bulk_bytes": 2793472,
+      "source_png_sha256": "a5811a15a73c24b64af1e0d90968306c59fb5632e7a14e26a5d36d5a615776e7"
+    },
+    "/Game/TheIsle/Characters/Dinosaurs/Pachycephalosaurus/Textures/T_Pachycephalosaurus_Adult_Pattern_3": {
+      "status": "unchanged",
+      "saved_size": [
+        2048,
+        2048
+      ],
+      "saved_sha256": "8cb330f49260846fa2ef6354184d6e7c6b3c26edaf1c6df4213eff8d90a81399",
+      "installed_bulk_bytes": 2793472,
+      "source_png_sha256": "2d2a6fa20b3fe6e446acb16b6fded862a33a674012d83cca4540aa1db0d808db"
+    },
+    "/Game/TheIsle/Characters/Dinosaurs/Pachycephalosaurus/Textures/T_Pachycephalosaurus_Adult_Pattern_Ram_Male": {
+      "status": "unchanged",
+      "saved_size": [
+        2048,
+        2048
+      ],
+      "saved_sha256": "fe7646e86dc373a93b57c0966a50b2ef6e9467cd91908efa2c670c14842d6f1f",
+      "installed_bulk_bytes": 2793472,
+      "source_png_sha256": "3ee35a20a165075ec92966d92f6a3e9fd927db9d9384c3b310ee35d006bdfdea"
+    },
+    "/Game/TheIsle/Characters/Dinosaurs/Pachycephalosaurus/Textures/T_Pachycephalosaurus_Adult_Pattern_TSL": {
+      "status": "unchanged",
+      "saved_size": [
+        2048,
+        2048
+      ],
+      "saved_sha256": "b2e838ebd2fe1d4dfc1ec4a1845fca4fe021bb47ffd91550fbd1d5238ca6adbe",
+      "installed_bulk_bytes": 2793472,
+      "source_png_sha256": "0cd65f4ad3cb3f51c176a14f7546e2a8b1602dcc91e91bc58ab794b1290856d8"
+    },
+    "/Game/TheIsle/Characters/Dinosaurs/Pachycephalosaurus/Textures/T_Pachycephalosaurus_Hatchling_Pattern": {
+      "status": "unchanged",
+      "saved_size": [
+        2048,
+        2048
+      ],
+      "saved_sha256": "ada2be008b0964b3d736e9e4c9b5973454208fb7ab01c497f46c78efb3765430",
+      "installed_bulk_bytes": 2793472,
+      "source_png_sha256": "f9d9d4d24fa6b9bcc2359ac9cda0b11ef1948f860f5a6eb2721620d8ecc5f446"
+    },
+    "/Game/TheIsle/Characters/Dinosaurs/Pachycephalosaurus/Textures/T_Pachycephalosaurus_Juvenile_Pattern": {
+      "status": "unchanged",
+      "saved_size": [
+        2048,
+        2048
+      ],
+      "saved_sha256": "9980a5939241c9d4e238c9dbf57f625d2e35143d6fe5e99c9ab13ffe674ec184",
+      "installed_bulk_bytes": 2793472,
+      "source_png_sha256": "8b86834251140a93d6feea2a6cc7c38e6b0e409d774aea52e70388c9dd2047d6"
+    },
+    "/Game/TheIsle/Characters/Dinosaurs/Pachycephalosaurus/Textures/T_Pachycephalosaurus_Mask_TMC": {
+      "status": "unchanged",
+      "saved_size": [
+        2048,
+        2048
+      ],
+      "saved_sha256": "5213fe2f85bd1a5e6e0e8504e16de18688bf3c8dece8ed296f68876e28ae0c0b",
+      "installed_bulk_bytes": 5586944,
+      "source_png_sha256": "17ed097cd99275be7a9c087d545a76edf0f598fc5995c563074464dbca6c7252"
+    },
+    "/Game/TheIsle/Characters/Dinosaurs/Parasaurolophus/Textures/T_Parasaurolophus_Adult_Pattern_M": {
+      "status": "unchanged",
+      "saved_size": [
+        2048,
+        2048
+      ],
+      "saved_sha256": "d95a8a2d5933b9f13c8c57635aa3eb2d42809fa5b38ce5724354611d15440a12",
+      "installed_bulk_bytes": 2793472,
+      "source_png_sha256": "d7020966c22f1894094c3dbd3cd1ababf76e4ad77548cba0441f1e910bbd13d2"
+    },
+    "/Game/TheIsle/Characters/Dinosaurs/Pteranodon/Textures/T_Pteranodon_Adult_Pattern_1": {
+      "status": "unchanged",
+      "saved_size": [
+        2048,
+        2048
+      ],
+      "saved_sha256": "803c41367767eb63669822241933b564c357ea0b6648a022b6443b62cc3acae4",
+      "installed_bulk_bytes": 2793472,
+      "source_png_sha256": "6b900dbd42ca54ca88d621b2b1b5cd561763ffc51b7501f4e1ee60b34a49b151"
+    },
+    "/Game/TheIsle/Characters/Dinosaurs/Pteranodon/Textures/T_Pteranodon_Adult_Pattern_2": {
+      "status": "unchanged",
+      "saved_size": [
+        2048,
+        2048
+      ],
+      "saved_sha256": "4e85a0f941e13f256aeabe9d01cc334a75181d968a61e73b17228bec704c07c2",
+      "installed_bulk_bytes": 2793472,
+      "source_png_sha256": "d03bbcacb6ce148c0ae0d2c685881dc5f7533334234091cb544c3fbd54e65cf1"
+    },
+    "/Game/TheIsle/Characters/Dinosaurs/Pteranodon/Textures/T_Pteranodon_Adult_Pattern_3": {
+      "status": "unchanged",
+      "saved_size": [
+        2048,
+        2048
+      ],
+      "saved_sha256": "282ff9468d2c1132741d21d4d0ccae711f76186283cd6b3be900eb96c60f6a69",
+      "installed_bulk_bytes": 2793472,
+      "source_png_sha256": "caa80f5503a0d6afdf9a97c6a88debba2fff3988b590317fc15ce97ddf16e591"
+    },
+    "/Game/TheIsle/Characters/Dinosaurs/Pteranodon/Textures/T_Pteranodon_Detail_M": {
+      "status": "unchanged",
+      "saved_size": [
+        2048,
+        2048
+      ],
+      "saved_sha256": "660295a63f4285dbfbcfa05dd950d06e82c74688291e83745d76a8740d34b447",
+      "installed_bulk_bytes": 2793472,
+      "source_png_sha256": "29eb67bf5cb701399e9678226b12579ab0d3af43bd8ebc4e9b1f61422d6b7dd0"
+    },
+    "/Game/TheIsle/Characters/Dinosaurs/Pteranodon/Textures/T_Pteranodon_Hatcling_Pattern": {
+      "status": "unchanged",
+      "saved_size": [
+        2048,
+        2048
+      ],
+      "saved_sha256": "f7e4af628206fe4c021f9e15099a24a79e144814c2890eb89c878bd65629c77d",
+      "installed_bulk_bytes": 2793472,
+      "source_png_sha256": "7873bb7f80c5e2b3519cc4c0ce26f4e01d5b87b00a10a29be74c517ace726345"
+    },
+    "/Game/TheIsle/Characters/Dinosaurs/Pteranodon/Textures/T_Pteranodon_Juvenile_Pattern": {
+      "status": "unchanged",
+      "saved_size": [
+        2048,
+        2048
+      ],
+      "saved_sha256": "61591ac7f9643267b5caa789e72a1a3568ed643ab6bf4cd223ce087ddb7153df",
+      "installed_bulk_bytes": 2793472,
+      "source_png_sha256": "2a78d00d5305c92c16b75d3a7d225049d6105bb5131e506adf8d5d1d86eff63d"
+    },
+    "/Game/TheIsle/Characters/Dinosaurs/Pteranodon/Textures/T_Pteranodon_N": {
+      "status": "unchanged",
+      "saved_size": [
+        2048,
+        2048
+      ],
+      "saved_sha256": "39b21d81210167798c703876c45a08621a7f0301975832f538609a0847aabd28",
+      "installed_bulk_bytes": 5586944,
+      "source_png_sha256": "7465fbf0229c889e14033879bf5ede856cf03e667430ff7f0ca524ea12141d2d"
+    },
+    "/Game/TheIsle/Characters/Dinosaurs/Pteranodon/Textures/T_Pteranodon_RAC": {
+      "status": "unchanged",
+      "saved_size": [
+        2048,
+        2048
+      ],
+      "saved_sha256": "869d21f1f2ae5ecb355fb01a63e08c60af93226efff6aabef123fc51f27e3b6b",
+      "installed_bulk_bytes": 2793472,
+      "source_png_sha256": "58695a6ea005e9301a60f4be892a44626df1ed7952d27e89e6a40f7396f10a4d"
+    },
+    "/Game/TheIsle/Characters/Dinosaurs/Pterodactylus/Textures/T_Pterodactlyus_Mask_RAC": {
+      "status": "unchanged",
+      "saved_size": [
+        2048,
+        2048
+      ],
+      "saved_sha256": "8081d0c44b4d6d5eaee776d6f6891628c0207faaf40e6c03dadf81b60ea8f43d",
+      "installed_bulk_bytes": 2793472,
+      "source_png_sha256": "23baf446a1f8e841c8eb9cc8dbe1841a9471e8c5fef6539cf3019171cd91a946"
+    },
+    "/Game/TheIsle/Characters/Dinosaurs/Pterodactylus/Textures/T_Pterodactylus_N": {
+      "status": "unchanged",
+      "saved_size": [
+        1024,
+        1024
+      ],
+      "saved_sha256": "eeeb5967e2d4249cd1051b8c1e7f807a300e9d370999e3b6c40478fc1226fc97",
+      "installed_bulk_bytes": 1392640,
+      "source_png_sha256": "1973a8e7cbfa0d3be332b9596a8bd82ea808773114006009b7be5d0032bfd46e"
+    },
+    "/Game/TheIsle/Characters/Dinosaurs/Pterodactylus/Textures/T_Pterodactylus_Pattern_Adult": {
+      "status": "unchanged",
+      "saved_size": [
+        2048,
+        2048
+      ],
+      "saved_sha256": "06424ebd0634a1d9805d09b17fdfa9e3a5fbf1df0f3d77ca5fb979f9aeddf99f",
+      "installed_bulk_bytes": 2793472,
+      "source_png_sha256": "cccdbd2994fb3d72079894853d2168c96aa8b5896eb04435338717862122bb5d"
+    },
+    "/Game/TheIsle/Characters/Dinosaurs/Pterodactylus/Textures/T_Pterodactylus_Teeth-Mouth-Claws": {
+      "status": "unchanged",
+      "saved_size": [
+        1024,
+        1024
+      ],
+      "saved_sha256": "923a5f5c4cbfd77d7551e600b834337f0ef10ce629add309af989333fe942ee0",
+      "installed_bulk_bytes": 696320,
+      "source_png_sha256": "8509dab1a48b3e3b385643371acd7e4ba8cab73df04a9c1f846e66fd558e0a02"
+    },
+    "/Game/TheIsle/Characters/Dinosaurs/Stegosaurus/Textures/T_Stegosaurus_Adult_Pattern_1": {
+      "status": "unchanged",
+      "saved_size": [
+        2048,
+        2048
+      ],
+      "saved_sha256": "6a20a38657c731e8855afc09371c0945364f310abadb38ff3d8edfb417fb941c",
+      "installed_bulk_bytes": 2793472,
+      "source_png_sha256": "f24f6f4e4e9b36c4b4bfbed9b181aa82e5ba4b3886a296765c14e77c7c4af334"
+    },
+    "/Game/TheIsle/Characters/Dinosaurs/Stegosaurus/Textures/T_Stegosaurus_Adult_Pattern_2": {
+      "status": "unchanged",
+      "saved_size": [
+        2048,
+        2048
+      ],
+      "saved_sha256": "bdec27f4ecd821876ae5825581875fee22c9796dc97568a71f4b11b5cb1676b8",
+      "installed_bulk_bytes": 2793472,
+      "source_png_sha256": "5c37c2b43cdc975037a6f15d0265b04e84f2a434da5858d2d24683dc2c6a6445"
+    },
+    "/Game/TheIsle/Characters/Dinosaurs/Stegosaurus/Textures/T_Stegosaurus_Adult_Pattern_3": {
+      "status": "unchanged",
+      "saved_size": [
+        2048,
+        2048
+      ],
+      "saved_sha256": "8dee58280f086377d1aa0dd53e27426cab6d6bc06d02f11148e9a8bff7bf562b",
+      "installed_bulk_bytes": 2793472,
+      "source_png_sha256": "1df51fba586fa83b9fe63f3dcc057029329a6e419ba197960323674b0f756ade"
+    },
+    "/Game/TheIsle/Characters/Dinosaurs/Stegosaurus/Textures/T_Stegosaurus_Adult_Pattern_White-Tipped": {
+      "status": "unchanged",
+      "saved_size": [
+        2048,
+        2048
+      ],
+      "saved_sha256": "5589f8ee52aabdb00a8ed8ea9e642e0db00081ca8909bc1dc6c1f3c3a638014e",
+      "installed_bulk_bytes": 2793472,
+      "source_png_sha256": "39c4f426fc7ac1e5b44714c6dbae2cf99105a0a7e3ba547ff49b7b12b941ab7d"
+    },
+    "/Game/TheIsle/Characters/Dinosaurs/Stegosaurus/Textures/T_Stegosaurus_Detail_M": {
+      "status": "unchanged",
+      "saved_size": [
+        1024,
+        1024
+      ],
+      "saved_sha256": "d5d09d1231302885fe09c91e76c38041f1fb4f475a9b707f9de3748e5959e172",
+      "installed_bulk_bytes": 696320,
+      "source_png_sha256": "26f1d824b37b30f1945693ab3d4a31adb69faa9f750e4a1a5516b25fe8e29eb4"
+    },
+    "/Game/TheIsle/Characters/Dinosaurs/Stegosaurus/Textures/T_Stegosaurus_Hatchling_Pattern": {
+      "status": "unchanged",
+      "saved_size": [
+        2048,
+        2048
+      ],
+      "saved_sha256": "07cc02bba722cade18dd607586ab013ff959b64afbbec04c671ad9f4815ccba0",
+      "installed_bulk_bytes": 2793472,
+      "source_png_sha256": "0866a0361df8d7e721f09697710d723bcbd0eeee21ae0efc62222bcf6707dcfd"
+    },
+    "/Game/TheIsle/Characters/Dinosaurs/Stegosaurus/Textures/T_Stegosaurus_Juvenile_Pattern": {
+      "status": "unchanged",
+      "saved_size": [
+        2048,
+        2048
+      ],
+      "saved_sha256": "7166a761e8bea67ba8c53db66a2dc738ff6b3bd2fd331142764353ce14a88952",
+      "installed_bulk_bytes": 2793472,
+      "source_png_sha256": "044a653d972f2f4b64a4d000ba1c199656af96153db532f96dde730d692023f1"
+    },
+    "/Game/TheIsle/Characters/Dinosaurs/Stegosaurus/Textures/T_Stegosaurus_N": {
+      "status": "smaller_package",
+      "saved_size": [
+        4096,
+        4096
+      ],
+      "saved_sha256": "579e178842bd0b29a7fa5d5cdeb76c1a7e5b2492f5e13f501f63fd5ca5ba7c8e",
+      "installed_bulk_bytes": 5586944,
+      "source_png_sha256": "9271ffce3677684379b018f9a28b401497eaaa6d548872e74f154d88b5ba0fca"
+    },
+    "/Game/TheIsle/Characters/Dinosaurs/Stegosaurus/Textures/T_Stegosaurus_RAC": {
+      "status": "smaller_package",
+      "saved_size": [
+        4096,
+        4096
+      ],
+      "saved_sha256": "fb8c6924da185e412880d3528d8537b422f160148b8fe05758f79ef4d2d15a21",
+      "installed_bulk_bytes": 2793472,
+      "source_png_sha256": "79bbddce5f85e3194bd491beb21e8c8deb38010679421ca7c33d91be4e044236"
+    },
+    "/Game/TheIsle/Characters/Dinosaurs/Tenontosaurus/Textures/T_Tenontosaurus_Adult_Pattern_1": {
+      "status": "unchanged",
+      "saved_size": [
+        2048,
+        2048
+      ],
+      "saved_sha256": "5c6f90a1166d58aa6f9d45e3c4d337eac441f05e96a2d115664d0ad73e522412",
+      "installed_bulk_bytes": 2793472,
+      "source_png_sha256": "03c88a18f9999f10251af5f8d7ca749a4be08e2ce9031a0246623c1c73984fae"
+    },
+    "/Game/TheIsle/Characters/Dinosaurs/Tenontosaurus/Textures/T_Tenontosaurus_Adult_Pattern_2": {
+      "status": "unchanged",
+      "saved_size": [
+        2048,
+        2048
+      ],
+      "saved_sha256": "5fb2b7991af72ded35d9c0bfb892c06074b4e3c4112cc6540fea8b940d5f7001",
+      "installed_bulk_bytes": 2793472,
+      "source_png_sha256": "27ca541c04fa6b89f04d3ecaa02745d7234ded4ff0a65c041291b99d1056f704"
+    },
+    "/Game/TheIsle/Characters/Dinosaurs/Tenontosaurus/Textures/T_Tenontosaurus_Adult_Pattern_3": {
+      "status": "unchanged",
+      "saved_size": [
+        2048,
+        2048
+      ],
+      "saved_sha256": "d39b48aab6e241ff4656a36729f54e197beeccc895d4425a39981108aa9050c5",
+      "installed_bulk_bytes": 2793472,
+      "source_png_sha256": "4b62283243e7b7814ddcf70f3858dfab835ae77daa9b80ad80d96b4cef82c523"
+    },
+    "/Game/TheIsle/Characters/Dinosaurs/Tenontosaurus/Textures/T_Tenontosaurus_Detail_M": {
+      "status": "unchanged",
+      "saved_size": [
+        2048,
+        2048
+      ],
+      "saved_sha256": "8e38cf227cb61e9e19e6d8a90bf6661e01a4efa674869c282e635c73f4ddef16",
+      "installed_bulk_bytes": 2793472,
+      "source_png_sha256": "b5907256323660f2ece3f07ed6cd08a3dedda74d7a6af121e558faeb6a6e7550"
+    },
+    "/Game/TheIsle/Characters/Dinosaurs/Tenontosaurus/Textures/T_Tenontosaurus_Hatchling_Pattern": {
+      "status": "unchanged",
+      "saved_size": [
+        2048,
+        2048
+      ],
+      "saved_sha256": "643be0a80c949448118321a3b0670c9abdcf7a53e5f7c9b118eb9904dc6678e8",
+      "installed_bulk_bytes": 2793472,
+      "source_png_sha256": "e5b754b89ab8e5c185c78364fad8d3db59dc4d740d749d2b33b745950a19e851"
+    },
+    "/Game/TheIsle/Characters/Dinosaurs/Tenontosaurus/Textures/T_Tenontosaurus_Juvenile_Pattern": {
+      "status": "unchanged",
+      "saved_size": [
+        2048,
+        2048
+      ],
+      "saved_sha256": "8b5bd5aeedb23c7629e26c7207cd07a1a9044c6fbac6727a560118a6d578b333",
+      "installed_bulk_bytes": 2793472,
+      "source_png_sha256": "7620ba316ac5e6a786fb20342ff19b2b5263ab5fe23e95253d8a95332ab44b8b"
+    },
+    "/Game/TheIsle/Characters/Dinosaurs/Tenontosaurus/Textures/T_Tenontosaurus_N": {
+      "status": "smaller_package",
+      "saved_size": [
+        4096,
+        4096
+      ],
+      "saved_sha256": "c7aafb12865c1530fb8733c456d291c77cb5bcfbac95225c360d353494d8fc8c",
+      "installed_bulk_bytes": 5586944,
+      "source_png_sha256": "c1185664fe4c5beee8b171859aae5bf6a6ab85d1cc40fa2b9b2b0d48d53b88f2"
+    },
+    "/Game/TheIsle/Characters/Dinosaurs/Tenontosaurus/Textures/T_Tenontosaurus_RAC": {
+      "status": "smaller_package",
+      "saved_size": [
+        4096,
+        4096
+      ],
+      "saved_sha256": "7a4939a90674b9524f916b67281fdf0f624053337864eead8f0fba0062f7bc70",
+      "installed_bulk_bytes": 2793472,
+      "source_png_sha256": "7600f8cf2ce018b324937e63ae3ac00e40592f4eca5f568d840f5379cdc8bc3b"
+    },
+    "/Game/TheIsle/Characters/Dinosaurs/Triceratops/Textures/T_Triceratops_Adult_Pattern_1": {
+      "status": "unchanged",
+      "saved_size": [
+        2048,
+        2048
+      ],
+      "saved_sha256": "2e5904f1a4387453f5f03893af60dfd733d38de7e413d0c7842208eea47aa38b",
+      "installed_bulk_bytes": 2793472,
+      "source_png_sha256": "08b8b36c660aa5becec423cdded338e10660b66f9079f624b80ebed53a360695"
+    },
+    "/Game/TheIsle/Characters/Dinosaurs/Triceratops/Textures/T_Triceratops_Adult_Pattern_2": {
+      "status": "unchanged",
+      "saved_size": [
+        2048,
+        2048
+      ],
+      "saved_sha256": "afb0c056e24d7b1989eaac38ee2a7465842e885af0b62bbaa28a7b12a96b8cd5",
+      "installed_bulk_bytes": 2793472,
+      "source_png_sha256": "ed774ed37bdf0341c1b2cef7bdd7648d3b94c071fefbbc8d8512c7eeebf8dead"
+    },
+    "/Game/TheIsle/Characters/Dinosaurs/Triceratops/Textures/T_Triceratops_Adult_Pattern_3": {
+      "status": "unchanged",
+      "saved_size": [
+        2048,
+        2048
+      ],
+      "saved_sha256": "c4b701fda355bbae55e399b3354df23b889d93573af40bb140abeffe398a1cf0",
+      "installed_bulk_bytes": 2793472,
+      "source_png_sha256": "3e558d60940ec5e2a04ba763e1d2838263bc26e22ff50fa70ba472774df4de37"
+    },
+    "/Game/TheIsle/Characters/Dinosaurs/Triceratops/Textures/T_Triceratops_Adult_Pattern_4": {
+      "status": "unchanged",
+      "saved_size": [
+        2048,
+        2048
+      ],
+      "saved_sha256": "bb4205ff64ad94f03aa62f4701d6f6120c99236c9bb5dcab09a1d94a57f3f1fe",
+      "installed_bulk_bytes": 2793472,
+      "source_png_sha256": "6385312bf850e94ae144e3c404b939253ae096c892f5bb05153a962c06921eac"
+    },
+    "/Game/TheIsle/Characters/Dinosaurs/Triceratops/Textures/T_Triceratops_Adult_Pattern_5": {
+      "status": "unchanged",
+      "saved_size": [
+        1024,
+        1024
+      ],
+      "saved_sha256": "f4f648f69c968070f64d64dcbdb6c1bf4e85d28c1f45b0d35e3ce8cfe239a62d",
+      "installed_bulk_bytes": 696320,
+      "source_png_sha256": "bc13ff16a675466b3d21ac26025c092075a864ba6899443adeecf126508067c0"
+    },
+    "/Game/TheIsle/Characters/Dinosaurs/Triceratops/Textures/T_Triceratops_Adult_Pattern_6": {
+      "status": "unchanged",
+      "saved_size": [
+        2048,
+        2048
+      ],
+      "saved_sha256": "452ace79bfa2908d041f5f4caf6896d6e7279d350ee84595df2804d1b85d822f",
+      "installed_bulk_bytes": 2793472,
+      "source_png_sha256": "e15d90685d3320d7e03c32c09e5471825de851e5ffbdf622b7c4e5e49bcc6cd1"
+    },
+    "/Game/TheIsle/Characters/Dinosaurs/Triceratops/Textures/T_Triceratops_Detail_M": {
+      "status": "unchanged",
+      "saved_size": [
+        1024,
+        1024
+      ],
+      "saved_sha256": "e4269d067e68d1ca7b8ad94fbdca774abb9c8837baebc49e78c15a37c358e14a",
+      "installed_bulk_bytes": 1392640,
+      "source_png_sha256": "bb426987d24eb02d893ba4c8e9c82243305204a6a61021a58fa18c7805b80a17"
+    },
+    "/Game/TheIsle/Characters/Dinosaurs/Triceratops/Textures/T_Triceratops_Hatchling_Pattern": {
+      "status": "unchanged",
+      "saved_size": [
+        2048,
+        2048
+      ],
+      "saved_sha256": "ec3647fc5e4a8ad89836365177861aa241545e12a10aba25f32f031876758264",
+      "installed_bulk_bytes": 2793472,
+      "source_png_sha256": "5562306f4699c4b576583f650054f6c9f6c51c6b3e0f5920aa85dbb50510e6bd"
+    },
+    "/Game/TheIsle/Characters/Dinosaurs/Triceratops/Textures/T_Triceratops_Juvenile_Pattern": {
+      "status": "unchanged",
+      "saved_size": [
+        2048,
+        2048
+      ],
+      "saved_sha256": "4fe9f676a5969751fde8c641d1b83a15ea5f4c9303b57e5612c8f0456df090b2",
+      "installed_bulk_bytes": 2793472,
+      "source_png_sha256": "712f7f5869b8f33ed654f8e4f1da45324e342f12b0f18b49098e806cf4fcca8f"
+    },
+    "/Game/TheIsle/Characters/Dinosaurs/Triceratops/Textures/T_Triceratops_N": {
+      "status": "verified_2k",
+      "saved_size": [
+        4096,
+        4096
+      ],
+      "saved_sha256": "7cf6ea64dfc488eefa6e35f58f28ecccbf8f1c8b4b29807bebdf590072f06bd3",
+      "installed_bulk_bytes": 5586944,
+      "source_png_sha256": "5ebd19963f2036b4a89ab9bfc27e632f8c4dbfc4af422e4a798c1f22ca398e0c"
+    },
+    "/Game/TheIsle/Characters/Dinosaurs/Triceratops/Textures/T_Triceratops_RAC": {
+      "status": "smaller_package",
+      "saved_size": [
+        4096,
+        4096
+      ],
+      "saved_sha256": "a6e38094b8bd6b77aacbf735485ab54f2cd979b6677df13df88e512bd6644588",
+      "installed_bulk_bytes": 2793472,
+      "source_png_sha256": "abc1bdc55a9be831ca1a9ce6a6e57864fca855ae6c7e3cbeaf34193e40d79412"
+    },
+    "/Game/TheIsle/Characters/Dinosaurs/Troodon/Textures/T_Troodon_Adult_Pattern_1": {
+      "status": "unchanged",
+      "saved_size": [
+        2048,
+        2048
+      ],
+      "saved_sha256": "2925c2f2d887ba6e4b2af27ec5beac786eaa0a203e33852b70f1e19767d7ca11",
+      "installed_bulk_bytes": 2793472,
+      "source_png_sha256": "94d3cd347b7f23fb93bb0a4112190e27fce5ae9f0369c73b047d57fce1de7ab0"
+    },
+    "/Game/TheIsle/Characters/Dinosaurs/Troodon/Textures/T_Troodon_Adult_Pattern_2": {
+      "status": "unchanged",
+      "saved_size": [
+        2048,
+        2048
+      ],
+      "saved_sha256": "3a21b74d066196e265825049a4de17f56e041dbbf8a209db4207f08bbfa2fb61",
+      "installed_bulk_bytes": 2793472,
+      "source_png_sha256": "3b228a4bce712febeb88827fe5b2c828a4eb3a94e94b20cabd4f95102f134293"
+    },
+    "/Game/TheIsle/Characters/Dinosaurs/Troodon/Textures/T_Troodon_Adult_Pattern_3": {
+      "status": "unchanged",
+      "saved_size": [
+        2048,
+        2048
+      ],
+      "saved_sha256": "83cfb5cc50f460e32012b1b08c0c8e4c72dc59940949b0eaf5ea26926d7ca507",
+      "installed_bulk_bytes": 2793472,
+      "source_png_sha256": "7e2355da431b898076b7b57d14d648fbabfb87c3cb3f9938a472f1f7f6f8a0bb"
+    },
+    "/Game/TheIsle/Characters/Dinosaurs/Troodon/Textures/T_Troodon_Detail_M": {
+      "status": "unchanged",
+      "saved_size": [
+        2048,
+        2048
+      ],
+      "saved_sha256": "9d1a7170455c3b5ca5bd41b358c6530aeaa4276a1a116b468f4f178d21ea94c1",
+      "installed_bulk_bytes": 2793472,
+      "source_png_sha256": "2cf65dc7c38b78566a4ab2450437152dd964a87ec272bbd13dd51d76cc44831e"
+    },
+    "/Game/TheIsle/Characters/Dinosaurs/Troodon/Textures/T_Troodon_Hatchling_Pattern": {
+      "status": "unchanged",
+      "saved_size": [
+        2048,
+        2048
+      ],
+      "saved_sha256": "6ccf0301b75de978bf589a942663cd7cf54402c126af04a23cd41b040db22b9e",
+      "installed_bulk_bytes": 2793472,
+      "source_png_sha256": "faafeabcf186f36a43e796cad07d5933ec7a5586f04aeb4a707905d6bcbab4ac"
+    },
+    "/Game/TheIsle/Characters/Dinosaurs/Troodon/Textures/T_Troodon_Juvenile_Pattern": {
+      "status": "unchanged",
+      "saved_size": [
+        2048,
+        2048
+      ],
+      "saved_sha256": "34da00b75248b545658f6802a99dd4244c0d2ba401be46a4249fc7a38de10823",
+      "installed_bulk_bytes": 2793472,
+      "source_png_sha256": "aab3e79ead4839ecd7314a43c7747b468ce3a1013bd13d6603ac4c62ee216738"
+    },
+    "/Game/TheIsle/Characters/Dinosaurs/Troodon/Textures/T_Troodon_N": {
+      "status": "unchanged",
+      "saved_size": [
+        2048,
+        2048
+      ],
+      "saved_sha256": "37a3dd652b3c060a00052a93a68ea03460513842177afae34e97b8c406a2c702",
+      "installed_bulk_bytes": 5586944,
+      "source_png_sha256": "796852363c669109f1d195a50c2d75c50a82b166bcc57b2c37f2c443c476806d"
+    },
+    "/Game/TheIsle/Characters/Dinosaurs/Troodon/Textures/T_Troodon_RAC": {
+      "status": "unchanged",
+      "saved_size": [
+        2048,
+        2048
+      ],
+      "saved_sha256": "695711c15fadd57cecdf8385642894a88eb52e08fde0449394a6f2d8d5189659",
+      "installed_bulk_bytes": 2793472,
+      "source_png_sha256": "280c37267a38cf5edee7e174c7490dc091128bbe71244e1f105d9bf1cc069f5e"
+    },
+    "/Game/TheIsle/Characters/Dinosaurs/Tyrannosaurus/Textures/T_Tyrannosaurus_Adult_Pattern_1": {
+      "status": "unchanged",
+      "saved_size": [
+        2048,
+        2048
+      ],
+      "saved_sha256": "ffce50d6af83dae71f93a1e18e8371f77cd03e42e95ce8651ab0aa98232dfa13",
+      "installed_bulk_bytes": 2793472,
+      "source_png_sha256": "55eb29ef4646a937f674fd647a8443c9fd8279d82e61a0fe459bee275bd938a2"
+    },
+    "/Game/TheIsle/Characters/Dinosaurs/Tyrannosaurus/Textures/T_Tyrannosaurus_Adult_Pattern_2": {
+      "status": "unchanged",
+      "saved_size": [
+        2048,
+        2048
+      ],
+      "saved_sha256": "4ea21dd31e4414a1b5670da8301c12988c97a7eacc80f28c3c2038d8a94dfc92",
+      "installed_bulk_bytes": 2793472,
+      "source_png_sha256": "a55798a10bbaa1de5f91e4f68b711123762e293a4f0152748eeab1a31091d262"
+    },
+    "/Game/TheIsle/Characters/Dinosaurs/Tyrannosaurus/Textures/T_Tyrannosaurus_Adult_Pattern_3": {
+      "status": "unchanged",
+      "saved_size": [
+        2048,
+        2048
+      ],
+      "saved_sha256": "76a6c6123b77a53ee02b36b3cf568d822afc4cedd081631ae45ff833eadff317",
+      "installed_bulk_bytes": 2793472,
+      "source_png_sha256": "aa5e644959ead0890c9c42916d0d249c8610865fd8945a6b1b09ce15c2d40161"
+    },
+    "/Game/TheIsle/Characters/Dinosaurs/Tyrannosaurus/Textures/T_Tyrannosaurus_Adult_Pattern_4__Grizzly_V1__3_": {
+      "status": "unchanged",
+      "saved_size": [
+        2048,
+        2048
+      ],
+      "saved_sha256": "2ddf20c77beb2d575ef50c69b0951f289fe2559b8a7e5e2764ac8a31081cc5c0",
+      "installed_bulk_bytes": 2793472,
+      "source_png_sha256": "dfc48b579ca43ed58cfa2ca421c7d5cc539e04d5d1bec02c0eb7c319ec5b2008"
+    },
+    "/Game/TheIsle/Characters/Dinosaurs/Tyrannosaurus/Textures/T_Tyrannosaurus_Adult_Pattern_Simple": {
+      "status": "unchanged",
+      "saved_size": [
+        2048,
+        2048
+      ],
+      "saved_sha256": "4690048ae0e7e7ad84ae2bd3900b2c911d893fb951724b415756278c5ef858f8",
+      "installed_bulk_bytes": 2793472,
+      "source_png_sha256": "a5829978a6e97ebcbe960baf5d35b0f6208a3275f7aad1624402f797828b4420"
+    },
+    "/Game/TheIsle/Characters/Dinosaurs/Tyrannosaurus/Textures/T_Tyrannosaurus_Hatchling_Pattern": {
+      "status": "unchanged",
+      "saved_size": [
+        2048,
+        2048
+      ],
+      "saved_sha256": "938c6bcb9dda30c3de2e024ccac076ff5145c44873d098f1e401f5a9451149c3",
+      "installed_bulk_bytes": 2793472,
+      "source_png_sha256": "f2d040b30085ea302f665bc9a5cfdbb4d80eb78b26a95d211dfc8c7db7114fae"
+    },
+    "/Game/TheIsle/Characters/Dinosaurs/Tyrannosaurus/Textures/T_Tyrannosaurus_Juvie_Pattern": {
+      "status": "unchanged",
+      "saved_size": [
+        2048,
+        2048
+      ],
+      "saved_sha256": "7d96fe80d6b37fab49a5fce0ad7468887cbe36ffc5241ee1fbd988e812c7006d",
+      "installed_bulk_bytes": 2793472,
+      "source_png_sha256": "d4f0f112b35c428a1d5020b817f1faea06018d9b5731ad17bc8a5aa0e0f6bd20"
+    },
+    "/Game/TheIsle/Characters/Dinosaurs/Tyrannosaurus/Textures/T_Tyrannosaurus_Mask_TMC": {
+      "status": "unchanged",
+      "saved_size": [
+        2048,
+        2048
+      ],
+      "saved_sha256": "69212252c87a11edd69d704e716a5ea06d1d91731941397e95e771c350dc026f",
+      "installed_bulk_bytes": 2793472,
+      "source_png_sha256": "ec917ed908d351b82f69765e77f5b62b922f97a6e622ada4bddc51f933ded506"
+    },
+    "/Game/TheIsle/Characters/Dinosaurs/Tyrannosaurus/Textures/T_Tyrannosaurus_N": {
+      "status": "verified_2k",
+      "saved_size": [
+        4096,
+        4096
+      ],
+      "saved_sha256": "2c88dac2261f3e1063b5a0b026021127d23b1c0f3f41bae1f9d3a1027abfdf51",
+      "installed_bulk_bytes": 5586944,
+      "source_png_sha256": "edac284ca48ffaa27c69d09ba98dabc3b854ee8e40c6e9cfeda31b5718020568"
+    },
+    "/Game/TheIsle/Characters/Dinosaurs/Tyrannosaurus/Textures/T_Tyrannosaurus_RAC": {
+      "status": "smaller_package",
+      "saved_size": [
+        4096,
+        4096
+      ],
+      "saved_sha256": "126fd7c839fb48632d1fa3bba08b31e93333f341df37dd12450a81eac9c198f6",
+      "installed_bulk_bytes": 2793472,
+      "source_png_sha256": "4563f7953757ad99d35b97baf0020851e364c11278577907b11b8165be843b24"
+    },
+    "/Game/TheIsle/Characters/Dinosaurs/Tyrannosaurus/Textures/Tyrannosaurus_Grizzly_Juvenile_Test2": {
+      "status": "unchanged",
+      "saved_size": [
+        2048,
+        2048
+      ],
+      "saved_sha256": "7e66747fbf2ae2c95634902ddb51d0929922c1c7baccbdf7a5aa25c7f85c3e23",
+      "installed_bulk_bytes": 5586944,
+      "source_png_sha256": "9aa904d4c45a23019fac2b411b459fc2820daf8be004011b7ac2aa392bc9d5a8"
+    },
+    "/Game/TheIsle/MaterialLibrary/Utility/Textures/Character/Eye/T_AnimalEyes_Iris_1": {
+      "status": "unchanged",
+      "saved_size": [
+        1024,
+        1024
+      ],
+      "saved_sha256": "a629fc8fe307ed1729e089dc0bfe57c83502459b8dd65d65b44f066a475c4584",
+      "installed_bulk_bytes": 696320,
+      "source_png_sha256": "e5a9fa2bca85c23ff8faee8ffc3345c297ec87e86b040a2650368b573bd4f4c0"
+    },
+    "/Game/TheIsle/MaterialLibrary/Utility/Textures/Character/Eye/T_AnimalEyes_Iris_2": {
+      "status": "unchanged",
+      "saved_size": [
+        1024,
+        1024
+      ],
+      "saved_sha256": "bf0e01882f46a907d65b533f0a916fe6c6a9ae3052f6bdbfc2e341e64010eb14",
+      "installed_bulk_bytes": 696320,
+      "source_png_sha256": "547d9c9b7bb3bea8ef902e7c2cc4ad9bdedaffa120eb366d0d57e3fb6b895231"
+    },
+    "/Game/TheIsle/MaterialLibrary/Utility/Textures/Character/Eye/T_AnimalEyes_Pupil_1": {
+      "status": "unchanged",
+      "saved_size": [
+        2048,
+        2048
+      ],
+      "saved_sha256": "b65e22a53a195587dbabd406c998d044d5e40f59e9351aad11bbfb144c236cb9",
+      "installed_bulk_bytes": 3218316,
+      "source_png_sha256": "4f839659086df434fc82be75e608ecc21e109f30d823a8b518c21be01b9b6853"
+    },
+    "/Game/TheIsle/MaterialLibrary/Utility/Textures/Character/Eye/T_AnimalEyes_Pupil_2": {
+      "status": "unchanged",
+      "saved_size": [
+        2048,
+        2048
+      ],
+      "saved_sha256": "383f51ee2db7985332126b96f726735147c31578dd76d2f708b85c404b5bd754",
+      "installed_bulk_bytes": 3218316,
+      "source_png_sha256": "6598cc56871705f35be41cbb5d247307f8fc9db2c2b5de48f7b6266272db32b5"
+    },
+    "/Game/TheIsle/MaterialLibrary/Utility/Textures/Character/Eye/T_AnimalEyes_Pupil_3": {
+      "status": "unchanged",
+      "saved_size": [
+        2048,
+        2048
+      ],
+      "saved_sha256": "1cc52d417b800199cd2cc154526fbef943c0c9bcf96d3abe43fbcf558d05b777",
+      "installed_bulk_bytes": 3218316,
+      "source_png_sha256": "09fc45e26ca17268cea68756f2657b5442358aefd6604479ffbd33293d41becc"
+    },
+    "/Game/TheIsle/MaterialLibrary/Utility/Textures/Character/Eye/T_EyeBase_2_D": {
+      "status": "unchanged",
+      "saved_size": [
+        256,
+        256
+      ],
+      "saved_sha256": "4809cde15c6dc8fcca32013f32603e7c141b9bbd60a3f20d588641d07ca67db0",
+      "installed_bulk_bytes": 40960,
+      "source_png_sha256": "d9c5b14a8f2360d9ed2046c8cb6b1723b2843c1a796d7741f59953938e09a726"
+    },
+    "/Game/TheIsle/MaterialLibrary/Utility/Textures/Character/Eye/T_Eye_Sclera_D": {
+      "status": "unchanged",
+      "saved_size": [
+        512,
+        512
+      ],
+      "saved_sha256": "d837b03d03c225981ea9dbf2b66e57e3eaf73e23bc5327438ce089d1460ba818",
+      "installed_bulk_bytes": 172032,
+      "source_png_sha256": "dac4e3251c527097e27e3403b9c1c28294eb8b69bc803e517e6e8557a32a5d1a"
+    },
+    "/Game/TheIsle/MaterialLibrary/Utility/Textures/Character/Skin/T_DinoSkinDetail_1_N": {
+      "status": "unchanged",
+      "saved_size": [
+        512,
+        512
+      ],
+      "saved_sha256": "cf947638a76c7429249d94860a023240d6f8ad28c0cce442f5ad22cb7c8454f1",
+      "installed_bulk_bytes": 344064,
+      "source_png_sha256": "c38c9ac44cf44d4a90de9fba1aaeba7d1549db55f8b172be0a84ee8ccd6e12d0"
+    },
+    "/Game/TheIsle/MaterialLibrary/Utility/Textures/Character/Skin/T_DinoSkinDetail_4_N": {
+      "status": "unchanged",
+      "saved_size": [
+        512,
+        512
+      ],
+      "saved_sha256": "9787cf7987b483190698c9cfbd01d959c5c474df6fa051d5a2600fca954add86",
+      "installed_bulk_bytes": 344064,
+      "source_png_sha256": "adfe00aa2d9c85fb9096e4109ba3473fc708685bbd2a749670b04507f12c70e2"
+    },
+    "/Game/TheIsle/MaterialLibrary/Utility/Textures/Character/Skin/T_DinoSkinDetail_5_N": {
+      "status": "unchanged",
+      "saved_size": [
+        512,
+        512
+      ],
+      "saved_sha256": "5f954a0cd39f6bf4762083e0ff6c12bf6607582cf263cc91df1bcae7442b61db",
+      "installed_bulk_bytes": 344064,
+      "source_png_sha256": "5d8f87462161028084438088722dbaca772bf01a9d4dedacefaa81bb2c4f32b3"
+    },
+    "/Game/TheIsle/MaterialLibrary/Utility/Textures/Character/Skin/T_SkinNoise_M": {
+      "status": "unchanged",
+      "saved_size": [
+        1024,
+        1024
+      ],
+      "saved_sha256": "e4537482940bb54a08f3ac72bfe93fca1469681b425256661b6c80f1cfaee14d",
+      "installed_bulk_bytes": 696320,
+      "source_png_sha256": "73fa6362562fc3b0b063e7c1918988a5e42114362ed71f375fd4dc2e880b9372"
+    },
+    "/Game/TheIsle/MaterialLibrary/Utility/Textures/Universal/T_VFX_Noise_M": {
+      "status": "unchanged",
+      "saved_size": [
+        2048,
+        2048
+      ],
+      "saved_sha256": "80a023e2960f246812321c5456d302b52a957cb7acbb4219947f2cc186c73d92",
+      "installed_bulk_bytes": 2793472,
+      "source_png_sha256": "b938fb97a0e83d46250ca0ff78a81297466fcdbc600a939eb04853b27d8ead43"
+    },
+    "/Game/TheIsle_Old/Characters/Dinosaurs/Base/T_DinoDetail4A_N": {
+      "status": "unchanged",
+      "saved_size": [
+        1024,
+        1024
+      ],
+      "saved_sha256": "b126541b7b5af548b5b814f5afa6fb33f75ef9ea99130845d306a482078bc183",
+      "installed_bulk_bytes": 1392640,
+      "source_png_sha256": "7c6018acf3b4c378cefdb94997897cec9bb8302b80c7697d604079079f3cb8da"
+    },
+    "/Game/TheIsle_Old/Characters/Dinosaurs/Base/T_DinoDetail4_N": {
+      "status": "unchanged",
+      "saved_size": [
+        1024,
+        1024
+      ],
+      "saved_sha256": "3be80ae1446b7be5e7356719fd3b541804b99251d7ee1609c73197d79a8d32f0",
+      "installed_bulk_bytes": 1392640,
+      "source_png_sha256": "b5a9fc09c29b1cf053ba134ed9a4391c3853c38f98582f25485fa49a4fa21735"
+    },
+    "/Game/TheIsle_Old/Characters/Dinosaurs/Psittaco/Materials/T_Psittaco_Base_M3": {
+      "status": "unchanged",
+      "saved_size": [
+        2048,
+        2048
+      ],
+      "saved_sha256": "efa6ccdd08b16419ca052cb52b535685e07f83b4b2fa6b78ff44d0cdc072b5f9",
+      "installed_bulk_bytes": 2793472,
+      "source_png_sha256": "f337a962f7d455d28bcd94bf8fc5cfeab05e5734d02a25a334bf96126c1a404b"
+    },
+    "/Game/TheIsle_Old/Characters/Dinosaurs/Psittaco/Textures/T_Psittaco_Base_N": {
+      "status": "smaller_package",
+      "saved_size": [
+        4096,
+        4096
+      ],
+      "saved_sha256": "232116974f62072253ab1e0727475feab2308cdc9c7caf19e8e0dcba519a0460",
+      "installed_bulk_bytes": 5586944,
+      "source_png_sha256": "37b73ac887c5feb29629c8822006a43e59c336fbef8b32048992dab8940c3129"
+    },
+    "/Game/TheIsle_Old/Characters/Dinosaurs/Psittaco/Textures/T_Psittaco_Base_RAC": {
+      "status": "smaller_package",
+      "saved_size": [
+        4096,
+        4096
+      ],
+      "saved_sha256": "0d910ee9aedd0cb73364445c9377073448f082929f9e2ba3fa59f775690ce821",
+      "installed_bulk_bytes": 2793472,
+      "source_png_sha256": "2e028a68055aa533af3d4172102db3a3089e935ab7313f6c40d92659e554dc15"
+    },
+    "/Game/TheIsle_Old/Characters/Dinosaurs/Psittaco/Textures/T_Psittaco_Coastal_BC": {
+      "status": "unchanged",
+      "saved_size": [
+        1024,
+        1024
+      ],
+      "saved_sha256": "2d207ebd174caf36acf922399ad54d86202793a0de1827b2770bd6545b0886eb",
+      "installed_bulk_bytes": 696320,
+      "source_png_sha256": "5bd175e8d34606135bdfce98f7421c9a0da415c4db1d60ab74dfb6e0138b52e7"
+    },
+    "/Game/TheIsle_Old/Characters/Dinosaurs/Psittaco/Textures/T_Psittaco_Coon_BC": {
+      "status": "unchanged",
+      "saved_size": [
+        1024,
+        1024
+      ],
+      "saved_sha256": "474436be9411bd974e40d37f3c60dcc682d7a0a7a347e93b514e8d3b334d5d93",
+      "installed_bulk_bytes": 696320,
+      "source_png_sha256": "5a3d94fe02f0dbfe69667ecf9300aad15f84fc4bbee451fae5f0ff9937886103"
+    },
+    "/Game/TheIsle_Old/Characters/Dinosaurs/Psittaco/Textures/T_Psittaco_Male_BC": {
+      "status": "unchanged",
+      "saved_size": [
+        1024,
+        1024
+      ],
+      "saved_sha256": "1d885986679432d18c2853d7aef10ac13fbf8bd9820bba99e859fa1cfe500cdd",
+      "installed_bulk_bytes": 696320,
+      "source_png_sha256": "31ac2f03d55e0b69f728a95b39a2c7c21bee698002b9814e700c108b2501ae15"
+    },
+    "/Game/TheIsle/Characters/Dinosaurs/Oviraptor/Textures/Gradients/Palette1/T_Oviraptor_palette1_BlueLayer": {
+      "status": "previous_refresh",
+      "saved_size": [
+        64,
+        16
+      ],
+      "saved_sha256": "f110db36e6790559765e47f5cc50a1666577fa0b53bf2a59ce57fc7dfaa6229c",
+      "installed_bulk_bytes": null
+    },
+    "/Game/TheIsle/Characters/Dinosaurs/Oviraptor/Textures/Gradients/Palette1/T_Oviraptor_palette1_CyanLayer": {
+      "status": "previous_refresh",
+      "saved_size": [
+        64,
+        16
+      ],
+      "saved_sha256": "6214916c57df99bb1d74b7c42000a400690df8235b1ef7e1d924a7a8adbd75dd",
+      "installed_bulk_bytes": null
+    },
+    "/Game/TheIsle/Characters/Dinosaurs/Oviraptor/Textures/Gradients/Palette1/T_Oviraptor_palette1_GreenLayer": {
+      "status": "previous_refresh",
+      "saved_size": [
+        64,
+        16
+      ],
+      "saved_sha256": "ad9ec17fe19bb50f899a3f62b0e1a93b96df26eed3db2e29637efeca67f90985",
+      "installed_bulk_bytes": null
+    },
+    "/Game/TheIsle/Characters/Dinosaurs/Oviraptor/Textures/Gradients/Palette1/T_Oviraptor_palette1_MagentaLayer": {
+      "status": "previous_refresh",
+      "saved_size": [
+        64,
+        16
+      ],
+      "saved_sha256": "424bd94a319cc06bc3ca0a23b263597c3ea25bf3c0c075171a3d7947227c48c7",
+      "installed_bulk_bytes": null
+    },
+    "/Game/TheIsle/Characters/Dinosaurs/Oviraptor/Textures/Gradients/Palette1/T_Oviraptor_palette1_RedLayer": {
+      "status": "previous_refresh",
+      "saved_size": [
+        64,
+        16
+      ],
+      "saved_sha256": "f20fd1c8a19bd67cc3bb73ae664a31466c24623600b0b35bbb4dd4404ae6259b",
+      "installed_bulk_bytes": null
+    },
+    "/Game/TheIsle/Characters/Dinosaurs/Oviraptor/Textures/Gradients/Palette2/T_Oviraptor_palette2_BlueLayer": {
+      "status": "previous_refresh",
+      "saved_size": [
+        64,
+        16
+      ],
+      "saved_sha256": "a40f6725c96797af88d9f1b3295df387dcc88e57f2a5d88024bf139b915bdafa",
+      "installed_bulk_bytes": null
+    },
+    "/Game/TheIsle/Characters/Dinosaurs/Oviraptor/Textures/Gradients/Palette2/T_Oviraptor_palette2_CyanLayer": {
+      "status": "previous_refresh",
+      "saved_size": [
+        64,
+        16
+      ],
+      "saved_sha256": "1c5093a252c4212dd798c0cf80ca8f07de2a43bfecb0e593450cb5ff4aca9856",
+      "installed_bulk_bytes": null
+    },
+    "/Game/TheIsle/Characters/Dinosaurs/Oviraptor/Textures/Gradients/Palette2/T_Oviraptor_palette2_GreenLayer": {
+      "status": "previous_refresh",
+      "saved_size": [
+        64,
+        16
+      ],
+      "saved_sha256": "6cac1b5e81e4eec281055733c533065179e094fae5b524fa6462e187ec77c5fb",
+      "installed_bulk_bytes": null
+    },
+    "/Game/TheIsle/Characters/Dinosaurs/Oviraptor/Textures/Gradients/Palette2/T_Oviraptor_palette2_MagentaLayer": {
+      "status": "previous_refresh",
+      "saved_size": [
+        64,
+        16
+      ],
+      "saved_sha256": "58d494dfc5cfc6fe9eebbd84705cb74e661b56506db5220e47bd8920a34022a6",
+      "installed_bulk_bytes": null
+    },
+    "/Game/TheIsle/Characters/Dinosaurs/Oviraptor/Textures/Gradients/Palette2/T_Oviraptor_palette2_RedLayer": {
+      "status": "previous_refresh",
+      "saved_size": [
+        64,
+        16
+      ],
+      "saved_sha256": "f396a820b7905a8fe6e7a6e239fbd3ef093b4bb336ce05f1a6d2b94ca8ec73ea",
+      "installed_bulk_bytes": null
+    },
+    "/Game/TheIsle/Characters/Dinosaurs/Oviraptor/Textures/Gradients/Palette3/T_Oviraptor_palette3_BlueLayer": {
+      "status": "previous_refresh",
+      "saved_size": [
+        64,
+        16
+      ],
+      "saved_sha256": "5ffab7f8ad1cdd8a3d3c5a8da8bb6be1e1e2f462ae690ed42784fc788fcf7f27",
+      "installed_bulk_bytes": null
+    },
+    "/Game/TheIsle/Characters/Dinosaurs/Oviraptor/Textures/Gradients/Palette3/T_Oviraptor_palette3_ClawsColor": {
+      "status": "previous_refresh",
+      "saved_size": [
+        64,
+        16
+      ],
+      "saved_sha256": "3431b1ddbade6f8fbf66313dcf6aff99500b35b9e1230e04adbde8a1a2042038",
+      "installed_bulk_bytes": null
+    },
+    "/Game/TheIsle/Characters/Dinosaurs/Oviraptor/Textures/Gradients/Palette3/T_Oviraptor_palette3_CyanLayer": {
+      "status": "previous_refresh",
+      "saved_size": [
+        64,
+        16
+      ],
+      "saved_sha256": "37e9279feba1170e43a844c72e010943fdb284c09a91aca4362463e212f1da27",
+      "installed_bulk_bytes": null
+    },
+    "/Game/TheIsle/Characters/Dinosaurs/Oviraptor/Textures/Gradients/Palette3/T_Oviraptor_palette3_GreenLayer": {
+      "status": "previous_refresh",
+      "saved_size": [
+        64,
+        16
+      ],
+      "saved_sha256": "b818022896f61e8166436d4f775fe4054a752400eddd52d97f1b7cd6b3bbeb15",
+      "installed_bulk_bytes": null
+    },
+    "/Game/TheIsle/Characters/Dinosaurs/Oviraptor/Textures/Gradients/Palette3/T_Oviraptor_palette3_MagentaLayer": {
+      "status": "previous_refresh",
+      "saved_size": [
+        64,
+        16
+      ],
+      "saved_sha256": "cee62cb1b8c2ccb5ec95413f497f9dcbde658ce34ea3b5c072b97f3867028e7b",
+      "installed_bulk_bytes": null
+    },
+    "/Game/TheIsle/Characters/Dinosaurs/Oviraptor/Textures/Gradients/Palette3/T_Oviraptor_palette3_RedLayer": {
+      "status": "previous_refresh",
+      "saved_size": [
+        64,
+        16
+      ],
+      "saved_sha256": "43577df5016d8563b896dee26fd574bf8165cebe085d0b187fd9f010d89304e0",
+      "installed_bulk_bytes": null
+    },
+    "/Game/TheIsle/Characters/Dinosaurs/Oviraptor/Textures/T_Oviraptor_Mask_VFX": {
+      "status": "previous_refresh",
+      "saved_size": [
+        1024,
+        1024
+      ],
+      "saved_sha256": "d1ba0be1d7ef2fd69f1b81dce13d88b5620f904b6db3df3e989d577d2afc8046",
+      "installed_bulk_bytes": 696320
+    }
+  },
+  "normal_maps": {
+    "/Game/TheIsle/Characters/Dinosaurs/Gallimimus/Textures/T_Galli_Adult_Base_N": {
+      "file": "studio/editor/texture-changes/data/89205d977574abf7409c1d4c63f5efdb4a0f6437815867b1b7ed03558744280c.bin",
+      "sha256": "89205d977574abf7409c1d4c63f5efdb4a0f6437815867b1b7ed03558744280c",
+      "size": [
+        2048,
+        2048
+      ],
+      "srgb": false,
+      "encoding": "BC5",
+      "verified_build": 26990233,
+      "verified_bytes": 4194304,
+      "source_level": 1
+    },
+    "/Game/TheIsle/Characters/Dinosaurs/Triceratops/Textures/T_Triceratops_N": {
+      "file": "studio/editor/texture-changes/data/d064a9a1506e01dba33d1c8e6cb178ee050e597297b96b496efab5808302fe16.bin",
+      "sha256": "d064a9a1506e01dba33d1c8e6cb178ee050e597297b96b496efab5808302fe16",
+      "size": [
+        2048,
+        2048
+      ],
+      "srgb": false,
+      "encoding": "BC5",
+      "verified_build": 26990233,
+      "verified_bytes": 4194304,
+      "source_level": 1
+    },
+    "/Game/TheIsle/Characters/Dinosaurs/Tyrannosaurus/Textures/T_Tyrannosaurus_N": {
+      "file": "studio/editor/texture-changes/data/cca100f78133f260e6d4d664ee035c39216d205dbb2911322e6c939498723b53.bin",
+      "sha256": "cca100f78133f260e6d4d664ee035c39216d205dbb2911322e6c939498723b53",
+      "size": [
+        2048,
+        2048
+      ],
+      "srgb": false,
+      "encoding": "BC5",
+      "verified_build": 26990233,
+      "verified_bytes": 4194304,
+      "source_level": 1
+    }
+  },
+  "distance_maps": {
+    "/Game/TheIsle/Characters/Dinosaurs/Carnotaurus/Textures/T_Carno_Default_New_N": {
+      "file": "studio/editor/texture-changes/data/7c878c4b5b27d9b0c5aec91b83976fb8a00febcdd4bc2823179e79908b8df759.bin",
+      "sha256": "7c878c4b5b27d9b0c5aec91b83976fb8a00febcdd4bc2823179e79908b8df759",
+      "size": [
+        1024,
+        1024
+      ],
+      "srgb": false,
+      "encoding": "BC5",
+      "verified_build": 26990233,
+      "verified_bytes": 1048576,
+      "source_level": 2
+    },
+    "/Game/TheIsle/Characters/Dinosaurs/Ceratosaurus/Textures/T_Cerato_Adult_N": {
+      "file": "studio/editor/texture-changes/data/e51d3d227c50a82ee3448be173099d22cc15399e157951e05589ea29baedc6c0.bin",
+      "sha256": "e51d3d227c50a82ee3448be173099d22cc15399e157951e05589ea29baedc6c0",
+      "size": [
+        1024,
+        1024
+      ],
+      "srgb": false,
+      "encoding": "BC5",
+      "verified_build": 26990233,
+      "verified_bytes": 1048576,
+      "source_level": 2
+    },
+    "/Game/TheIsle/Characters/Dinosaurs/Gallimimus/Textures/T_Galli_Adult_Base_N": {
+      "file": "studio/editor/texture-changes/data/74c01fa4a2dcb186fb84ddfa3bf98d6954d36fe718055194b8a6c399a77c270c.bin",
+      "sha256": "74c01fa4a2dcb186fb84ddfa3bf98d6954d36fe718055194b8a6c399a77c270c",
+      "size": [
+        1024,
+        1024
+      ],
+      "srgb": false,
+      "encoding": "BC5",
+      "verified_build": 26990233,
+      "verified_bytes": 1048576,
+      "source_level": 2
+    },
+    "/Game/TheIsle/Characters/Dinosaurs/Gallimimus/Textures/T_Galli_Adult_Base_RAC": {
+      "file": "studio/editor/texture-changes/data/6ab9c0eb6ddc08ba48f845ff509d61c50258f7ee64b39f145490602c93b6a452.bin",
+      "sha256": "6ab9c0eb6ddc08ba48f845ff509d61c50258f7ee64b39f145490602c93b6a452",
+      "size": [
+        1024,
+        1024
+      ],
+      "srgb": false,
+      "encoding": "DXT1",
+      "verified_build": 26990233,
+      "verified_bytes": 524288,
+      "source_level": 2
+    },
+    "/Game/TheIsle/Characters/Dinosaurs/Triceratops/Textures/T_Triceratops_N": {
+      "file": "studio/editor/texture-changes/data/7a08638005653c9caf4184b7924f39a56665c0bf1b742ba4acb03ec1e0664887.bin",
+      "sha256": "7a08638005653c9caf4184b7924f39a56665c0bf1b742ba4acb03ec1e0664887",
+      "size": [
+        1024,
+        1024
+      ],
+      "srgb": false,
+      "encoding": "BC5",
+      "verified_build": 26990233,
+      "verified_bytes": 1048576,
+      "source_level": 2
+    },
+    "/Game/TheIsle/Characters/Dinosaurs/Triceratops/Textures/T_Triceratops_RAC": {
+      "file": "studio/editor/texture-changes/data/96c2df26e9ae09edaee9b6cd7051662267867a576371550d59c3d4af8753eaaa.bin",
+      "sha256": "96c2df26e9ae09edaee9b6cd7051662267867a576371550d59c3d4af8753eaaa",
+      "size": [
+        1024,
+        1024
+      ],
+      "srgb": false,
+      "encoding": "DXT1",
+      "verified_build": 26990233,
+      "verified_bytes": 524288,
+      "source_level": 2
+    },
+    "/Game/TheIsle/Characters/Dinosaurs/Tyrannosaurus/Textures/T_Tyrannosaurus_N": {
+      "file": "studio/editor/texture-changes/data/1dd2775bb23e37d4e5738cf8a2f4df4f1e246ca7a53839406fac6ba93149c4db.bin",
+      "sha256": "1dd2775bb23e37d4e5738cf8a2f4df4f1e246ca7a53839406fac6ba93149c4db",
+      "size": [
+        1024,
+        1024
+      ],
+      "srgb": false,
+      "encoding": "BC5",
+      "verified_build": 26990233,
+      "verified_bytes": 1048576,
+      "source_level": 2
+    },
+    "/Game/TheIsle/Characters/Dinosaurs/Tyrannosaurus/Textures/T_Tyrannosaurus_RAC": {
+      "file": "studio/editor/texture-changes/data/f643083f915dcec173138d6d9782bfebdb37d6b97d372fb424a8bb6f8f96708f.bin",
+      "sha256": "f643083f915dcec173138d6d9782bfebdb37d6b97d372fb424a8bb6f8f96708f",
+      "size": [
+        1024,
+        1024
+      ],
+      "srgb": false,
+      "encoding": "DXT1",
+      "verified_build": 26990233,
+      "verified_bytes": 524288,
+      "source_level": 2
+    }
+  },
+  "far_maps": {
+    "/Game/TheIsle/Characters/Dinosaurs/Allosaurus/Textures/T_Allosaurus_N": {
+      "file": "studio/editor/texture-changes/data/652e022bc5e21fd9a3bb47c991ff91162e49c33d61f8f84b3b6ac47c67e83007.bin",
+      "sha256": "652e022bc5e21fd9a3bb47c991ff91162e49c33d61f8f84b3b6ac47c67e83007",
+      "encoding": "BC5",
+      "matched_blocks": 22,
+      "retained_sizes": [
+        2048,
+        1024,
+        512,
+        256,
+        128,
+        64,
+        32,
+        16,
+        8,
+        4,
+        2,
+        1
+      ],
+      "levels": [
+        {
+          "width": 64,
+          "offset": 998,
+          "length": 4096
+        },
+        {
+          "width": 32,
+          "offset": 5110,
+          "length": 1024
+        },
+        {
+          "width": 16,
+          "offset": 6150,
+          "length": 256
+        },
+        {
+          "width": 8,
+          "offset": 6422,
+          "length": 64
+        },
+        {
+          "width": 4,
+          "offset": 6502,
+          "length": 16
+        },
+        {
+          "width": 2,
+          "offset": 6534,
+          "length": 16
+        },
+        {
+          "width": 1,
+          "offset": 6566,
+          "length": 16
+        }
+      ],
+      "installed_header_id": "14a2dbaed566acf2f28ef6c77e41c899fa2afee2"
+    },
+    "/Game/TheIsle/Characters/Dinosaurs/Allosaurus/Textures/T_Allosaurus_RAC": {
+      "file": "studio/editor/texture-changes/data/84f87b704847fed99a124c407b2e4f359ce7fcfef4cdd2c1b92f0cab173c232c.bin",
+      "sha256": "84f87b704847fed99a124c407b2e4f359ce7fcfef4cdd2c1b92f0cab173c232c",
+      "encoding": "DXT1",
+      "matched_blocks": 11,
+      "retained_sizes": [
+        2048,
+        1024,
+        512,
+        256,
+        128,
+        64,
+        32,
+        16,
+        8,
+        4,
+        2,
+        1
+      ],
+      "levels": [
+        {
+          "width": 64,
+          "offset": 999,
+          "length": 2048
+        },
+        {
+          "width": 32,
+          "offset": 3063,
+          "length": 512
+        },
+        {
+          "width": 16,
+          "offset": 3591,
+          "length": 128
+        },
+        {
+          "width": 8,
+          "offset": 3735,
+          "length": 32
+        },
+        {
+          "width": 4,
+          "offset": 3783,
+          "length": 8
+        },
+        {
+          "width": 2,
+          "offset": 3807,
+          "length": 8
+        },
+        {
+          "width": 1,
+          "offset": 3831,
+          "length": 8
+        }
+      ],
+      "installed_header_id": "fc92236cede7d84d1f44e0d925ba87ef1eb8b743"
+    },
+    "/Game/TheIsle/Characters/Dinosaurs/Austroraptor/Textures/T_Austroraptor_Adult_N": {
+      "file": "studio/editor/texture-changes/data/69e9c2082cb41307f152f94b0bccb03dbb8a904ae3f1b802a25c99e94a3b31a1.bin",
+      "sha256": "69e9c2082cb41307f152f94b0bccb03dbb8a904ae3f1b802a25c99e94a3b31a1",
+      "encoding": "BC5",
+      "matched_blocks": 22,
+      "retained_sizes": [
+        2048,
+        1024,
+        512,
+        256,
+        128,
+        64,
+        32,
+        16,
+        8,
+        4,
+        2,
+        1
+      ],
+      "levels": [
+        {
+          "width": 64,
+          "offset": 1014,
+          "length": 4096
+        },
+        {
+          "width": 32,
+          "offset": 5126,
+          "length": 1024
+        },
+        {
+          "width": 16,
+          "offset": 6166,
+          "length": 256
+        },
+        {
+          "width": 8,
+          "offset": 6438,
+          "length": 64
+        },
+        {
+          "width": 4,
+          "offset": 6518,
+          "length": 16
+        },
+        {
+          "width": 2,
+          "offset": 6550,
+          "length": 16
+        },
+        {
+          "width": 1,
+          "offset": 6582,
+          "length": 16
+        }
+      ],
+      "installed_header_id": "65d5e05205661125d85aaeb6259cb713a1b3a4e4"
+    },
+    "/Game/TheIsle/Characters/Dinosaurs/Baryonyx/Textures/T_Baryonyx_N": {
+      "file": "studio/editor/texture-changes/data/bdd0b2d2c6d013135548136a32ff003f05de226f8ef09b85600d8949bead9e56.bin",
+      "sha256": "bdd0b2d2c6d013135548136a32ff003f05de226f8ef09b85600d8949bead9e56",
+      "encoding": "BC5",
+      "matched_blocks": 22,
+      "retained_sizes": [
+        2048,
+        1024,
+        512,
+        256,
+        128,
+        64,
+        32,
+        16,
+        8,
+        4,
+        2,
+        1
+      ],
+      "levels": [
+        {
+          "width": 64,
+          "offset": 990,
+          "length": 4096
+        },
+        {
+          "width": 32,
+          "offset": 5102,
+          "length": 1024
+        },
+        {
+          "width": 16,
+          "offset": 6142,
+          "length": 256
+        },
+        {
+          "width": 8,
+          "offset": 6414,
+          "length": 64
+        },
+        {
+          "width": 4,
+          "offset": 6494,
+          "length": 16
+        },
+        {
+          "width": 2,
+          "offset": 6526,
+          "length": 16
+        },
+        {
+          "width": 1,
+          "offset": 6558,
+          "length": 16
+        }
+      ],
+      "installed_header_id": "6c03ffcc3e25cc238e4d0f1d236c086db0d6bc57"
+    },
+    "/Game/TheIsle/Characters/Dinosaurs/Carnotaurus/Textures/T_Carno_Default_New_N": {
+      "file": "studio/editor/texture-changes/data/121616b4f4895ec40e5c3063fad4f965f8406ce06782e3d050c5492f3e26c22b.bin",
+      "sha256": "121616b4f4895ec40e5c3063fad4f965f8406ce06782e3d050c5492f3e26c22b",
+      "encoding": "BC5",
+      "matched_blocks": 22,
+      "retained_sizes": [
+        2048,
+        1024,
+        512,
+        256,
+        128,
+        64,
+        32,
+        16,
+        8,
+        4,
+        2,
+        1
+      ],
+      "levels": [
+        {
+          "width": 64,
+          "offset": 1006,
+          "length": 4096
+        },
+        {
+          "width": 32,
+          "offset": 5118,
+          "length": 1024
+        },
+        {
+          "width": 16,
+          "offset": 6158,
+          "length": 256
+        },
+        {
+          "width": 8,
+          "offset": 6430,
+          "length": 64
+        },
+        {
+          "width": 4,
+          "offset": 6510,
+          "length": 16
+        },
+        {
+          "width": 2,
+          "offset": 6542,
+          "length": 16
+        },
+        {
+          "width": 1,
+          "offset": 6574,
+          "length": 16
+        }
+      ],
+      "installed_header_id": "ed8dbcfa0b4386b995aaf0a33ce915f54ef42088"
+    },
+    "/Game/TheIsle/Characters/Dinosaurs/Ceratosaurus/Textures/T_Cerato_Adult_N": {
+      "file": "studio/editor/texture-changes/data/ef8f568723db5c6b2ff176f139d0a74e7e98cca9366a5bfe0bc97b41ee253e8a.bin",
+      "sha256": "ef8f568723db5c6b2ff176f139d0a74e7e98cca9366a5bfe0bc97b41ee253e8a",
+      "encoding": "BC5",
+      "matched_blocks": 22,
+      "retained_sizes": [
+        2048,
+        1024,
+        512,
+        256,
+        128,
+        64,
+        32,
+        16,
+        8,
+        4,
+        2,
+        1
+      ],
+      "levels": [
+        {
+          "width": 64,
+          "offset": 998,
+          "length": 4096
+        },
+        {
+          "width": 32,
+          "offset": 5110,
+          "length": 1024
+        },
+        {
+          "width": 16,
+          "offset": 6150,
+          "length": 256
+        },
+        {
+          "width": 8,
+          "offset": 6422,
+          "length": 64
+        },
+        {
+          "width": 4,
+          "offset": 6502,
+          "length": 16
+        },
+        {
+          "width": 2,
+          "offset": 6534,
+          "length": 16
+        },
+        {
+          "width": 1,
+          "offset": 6566,
+          "length": 16
+        }
+      ],
+      "installed_header_id": "4549b6db2da460ada3fd255a1322aa082cccfa6d"
+    },
+    "/Game/TheIsle/Characters/Dinosaurs/Diabloceratops/Textures/T_Diablo_Adult_N": {
+      "file": "studio/editor/texture-changes/data/831c786ddd33fe00f41db3c74c5c8317ea324f97307e7830c812e25ba30abee8.bin",
+      "sha256": "831c786ddd33fe00f41db3c74c5c8317ea324f97307e7830c812e25ba30abee8",
+      "encoding": "BC5",
+      "matched_blocks": 22,
+      "retained_sizes": [
+        2048,
+        1024,
+        512,
+        256,
+        128,
+        64,
+        32,
+        16,
+        8,
+        4,
+        2,
+        1
+      ],
+      "levels": [
+        {
+          "width": 64,
+          "offset": 1006,
+          "length": 4096
+        },
+        {
+          "width": 32,
+          "offset": 5118,
+          "length": 1024
+        },
+        {
+          "width": 16,
+          "offset": 6158,
+          "length": 256
+        },
+        {
+          "width": 8,
+          "offset": 6430,
+          "length": 64
+        },
+        {
+          "width": 4,
+          "offset": 6510,
+          "length": 16
+        },
+        {
+          "width": 2,
+          "offset": 6542,
+          "length": 16
+        },
+        {
+          "width": 1,
+          "offset": 6574,
+          "length": 16
+        }
+      ],
+      "installed_header_id": "636121dc8349239c0eb0dce933f36fa49a9d8c0c"
+    },
+    "/Game/TheIsle/Characters/Dinosaurs/Diabloceratops/Textures/T_Diablo_RAC": {
+      "file": "studio/editor/texture-changes/data/fc09205b00849279a7079beb4f8fdade7ba7de38bb80e9ed91a6d56cf8bbc98c.bin",
+      "sha256": "fc09205b00849279a7079beb4f8fdade7ba7de38bb80e9ed91a6d56cf8bbc98c",
+      "encoding": "DXT1",
+      "matched_blocks": 11,
+      "retained_sizes": [
+        2048,
+        1024,
+        512,
+        256,
+        128,
+        64,
+        32,
+        16,
+        8,
+        4,
+        2,
+        1
+      ],
+      "levels": [
+        {
+          "width": 64,
+          "offset": 999,
+          "length": 2048
+        },
+        {
+          "width": 32,
+          "offset": 3063,
+          "length": 512
+        },
+        {
+          "width": 16,
+          "offset": 3591,
+          "length": 128
+        },
+        {
+          "width": 8,
+          "offset": 3735,
+          "length": 32
+        },
+        {
+          "width": 4,
+          "offset": 3783,
+          "length": 8
+        },
+        {
+          "width": 2,
+          "offset": 3807,
+          "length": 8
+        },
+        {
+          "width": 1,
+          "offset": 3831,
+          "length": 8
+        }
+      ],
+      "installed_header_id": "030ccfff110fda47a598faa4377c18aceb5402a3"
+    },
+    "/Game/TheIsle/Characters/Dinosaurs/Gallimimus/Textures/T_Galli_Adult_Base_N": {
+      "file": "studio/editor/texture-changes/data/e7feeb372e2e15e89e3610072b41abd138680f21779df4c3dc5b1b6a61a7713f.bin",
+      "sha256": "e7feeb372e2e15e89e3610072b41abd138680f21779df4c3dc5b1b6a61a7713f",
+      "encoding": "BC5",
+      "matched_blocks": 22,
+      "retained_sizes": [
+        2048,
+        1024,
+        512,
+        256,
+        128,
+        64,
+        32,
+        16,
+        8,
+        4,
+        2,
+        1
+      ],
+      "levels": [
+        {
+          "width": 64,
+          "offset": 1006,
+          "length": 4096
+        },
+        {
+          "width": 32,
+          "offset": 5118,
+          "length": 1024
+        },
+        {
+          "width": 16,
+          "offset": 6158,
+          "length": 256
+        },
+        {
+          "width": 8,
+          "offset": 6430,
+          "length": 64
+        },
+        {
+          "width": 4,
+          "offset": 6510,
+          "length": 16
+        },
+        {
+          "width": 2,
+          "offset": 6542,
+          "length": 16
+        },
+        {
+          "width": 1,
+          "offset": 6574,
+          "length": 16
+        }
+      ],
+      "installed_header_id": "d058bf65ceffc62ff784820c1a549f667c80bda6"
+    },
+    "/Game/TheIsle/Characters/Dinosaurs/Gallimimus/Textures/T_Galli_Adult_Base_RAC": {
+      "file": "studio/editor/texture-changes/data/edb549b5c8d2a1a145555a8954c383898e6b3b19462672756d5040e8f30ae7a5.bin",
+      "sha256": "edb549b5c8d2a1a145555a8954c383898e6b3b19462672756d5040e8f30ae7a5",
+      "encoding": "DXT1",
+      "matched_blocks": 11,
+      "retained_sizes": [
+        2048,
+        1024,
+        512,
+        256,
+        128,
+        64,
+        32,
+        16,
+        8,
+        4,
+        2,
+        1
+      ],
+      "levels": [
+        {
+          "width": 64,
+          "offset": 1015,
+          "length": 2048
+        },
+        {
+          "width": 32,
+          "offset": 3079,
+          "length": 512
+        },
+        {
+          "width": 16,
+          "offset": 3607,
+          "length": 128
+        },
+        {
+          "width": 8,
+          "offset": 3751,
+          "length": 32
+        },
+        {
+          "width": 4,
+          "offset": 3799,
+          "length": 8
+        },
+        {
+          "width": 2,
+          "offset": 3823,
+          "length": 8
+        },
+        {
+          "width": 1,
+          "offset": 3847,
+          "length": 8
+        }
+      ],
+      "installed_header_id": "4f5a396b80ad8d83092ebf4380c7b59f533203a7"
+    },
+    "/Game/TheIsle/Characters/Dinosaurs/Kentrosaurus/Textures/T_Kentrosaurus_Mask_RAC": {
+      "file": "studio/editor/texture-changes/data/1f08e911b33c2113f0781a19e5a69f8012bb397002a2d912c1e9f4bc4629e58f.bin",
+      "sha256": "1f08e911b33c2113f0781a19e5a69f8012bb397002a2d912c1e9f4bc4629e58f",
+      "encoding": "DXT1",
+      "matched_blocks": 11,
+      "retained_sizes": [
+        2048,
+        1024,
+        512,
+        256,
+        128,
+        64,
+        32,
+        16,
+        8,
+        4,
+        2,
+        1
+      ],
+      "levels": [
+        {
+          "width": 64,
+          "offset": 1015,
+          "length": 2048
+        },
+        {
+          "width": 32,
+          "offset": 3079,
+          "length": 512
+        },
+        {
+          "width": 16,
+          "offset": 3607,
+          "length": 128
+        },
+        {
+          "width": 8,
+          "offset": 3751,
+          "length": 32
+        },
+        {
+          "width": 4,
+          "offset": 3799,
+          "length": 8
+        },
+        {
+          "width": 2,
+          "offset": 3823,
+          "length": 8
+        },
+        {
+          "width": 1,
+          "offset": 3847,
+          "length": 8
+        }
+      ],
+      "installed_header_id": "a54059fddc6a2d4b954791d6321c3836e27a649f"
+    },
+    "/Game/TheIsle/Characters/Dinosaurs/Kentrosaurus/Textures/T_Kentrosaurus_Normal": {
+      "file": "studio/editor/texture-changes/data/9f8de8e790f213913d06dc564b95cd85766324d35f1347fea362b4ed2189e2c0.bin",
+      "sha256": "9f8de8e790f213913d06dc564b95cd85766324d35f1347fea362b4ed2189e2c0",
+      "encoding": "BC5",
+      "matched_blocks": 22,
+      "retained_sizes": [
+        2048,
+        1024,
+        512,
+        256,
+        128,
+        64,
+        32,
+        16,
+        8,
+        4,
+        2,
+        1
+      ],
+      "levels": [
+        {
+          "width": 64,
+          "offset": 1014,
+          "length": 4096
+        },
+        {
+          "width": 32,
+          "offset": 5126,
+          "length": 1024
+        },
+        {
+          "width": 16,
+          "offset": 6166,
+          "length": 256
+        },
+        {
+          "width": 8,
+          "offset": 6438,
+          "length": 64
+        },
+        {
+          "width": 4,
+          "offset": 6518,
+          "length": 16
+        },
+        {
+          "width": 2,
+          "offset": 6550,
+          "length": 16
+        },
+        {
+          "width": 1,
+          "offset": 6582,
+          "length": 16
+        }
+      ],
+      "installed_header_id": "abc21fea96690f6a7e0c6a76d810ea5f709d9f6c"
+    },
+    "/Game/TheIsle/Characters/Dinosaurs/Maiasaura/Textures/T_Maiasaura_N": {
+      "file": "studio/editor/texture-changes/data/35f99d634553ffe7a725e2aa0e5900f5b57f9f210e941e7b55e21ee22a09e25a.bin",
+      "sha256": "35f99d634553ffe7a725e2aa0e5900f5b57f9f210e941e7b55e21ee22a09e25a",
+      "encoding": "BC5",
+      "matched_blocks": 22,
+      "retained_sizes": [
+        2048,
+        1024,
+        512,
+        256,
+        128,
+        64,
+        32,
+        16,
+        8,
+        4,
+        2,
+        1
+      ],
+      "levels": [
+        {
+          "width": 64,
+          "offset": 990,
+          "length": 4096
+        },
+        {
+          "width": 32,
+          "offset": 5102,
+          "length": 1024
+        },
+        {
+          "width": 16,
+          "offset": 6142,
+          "length": 256
+        },
+        {
+          "width": 8,
+          "offset": 6414,
+          "length": 64
+        },
+        {
+          "width": 4,
+          "offset": 6494,
+          "length": 16
+        },
+        {
+          "width": 2,
+          "offset": 6526,
+          "length": 16
+        },
+        {
+          "width": 1,
+          "offset": 6558,
+          "length": 16
+        }
+      ],
+      "installed_header_id": "ae40aabcb68af1743d984630409e962c536d5199"
+    },
+    "/Game/TheIsle/Characters/Dinosaurs/Maiasaura/Textures/T_Maiasaura_RAC": {
+      "file": "studio/editor/texture-changes/data/fd5a37b437e6995184dc4a8279758bbdcce8e198b54572d163cbbe0c3c18c770.bin",
+      "sha256": "fd5a37b437e6995184dc4a8279758bbdcce8e198b54572d163cbbe0c3c18c770",
+      "encoding": "DXT1",
+      "matched_blocks": 11,
+      "retained_sizes": [
+        2048,
+        1024,
+        512,
+        256,
+        128,
+        64,
+        32,
+        16,
+        8,
+        4,
+        2,
+        1
+      ],
+      "levels": [
+        {
+          "width": 64,
+          "offset": 999,
+          "length": 2048
+        },
+        {
+          "width": 32,
+          "offset": 3063,
+          "length": 512
+        },
+        {
+          "width": 16,
+          "offset": 3591,
+          "length": 128
+        },
+        {
+          "width": 8,
+          "offset": 3735,
+          "length": 32
+        },
+        {
+          "width": 4,
+          "offset": 3783,
+          "length": 8
+        },
+        {
+          "width": 2,
+          "offset": 3807,
+          "length": 8
+        },
+        {
+          "width": 1,
+          "offset": 3831,
+          "length": 8
+        }
+      ],
+      "installed_header_id": "80465153b254bf5d3f7f6b939d30200bbf7a99d2"
+    },
+    "/Game/TheIsle/Characters/Dinosaurs/Pachycephalosaurus/Textures/T_Pachy_Default_New_N": {
+      "file": "studio/editor/texture-changes/data/0a0544d9dcdd3c824652ac22f51a12244d5b738b2b186db048efeae3bcfef128.bin",
+      "sha256": "0a0544d9dcdd3c824652ac22f51a12244d5b738b2b186db048efeae3bcfef128",
+      "encoding": "BC5",
+      "matched_blocks": 22,
+      "retained_sizes": [
+        2048,
+        1024,
+        512,
+        256,
+        128,
+        64,
+        32,
+        16,
+        8,
+        4,
+        2,
+        1
+      ],
+      "levels": [
+        {
+          "width": 64,
+          "offset": 1014,
+          "length": 4096
+        },
+        {
+          "width": 32,
+          "offset": 5126,
+          "length": 1024
+        },
+        {
+          "width": 16,
+          "offset": 6166,
+          "length": 256
+        },
+        {
+          "width": 8,
+          "offset": 6438,
+          "length": 64
+        },
+        {
+          "width": 4,
+          "offset": 6518,
+          "length": 16
+        },
+        {
+          "width": 2,
+          "offset": 6550,
+          "length": 16
+        },
+        {
+          "width": 1,
+          "offset": 6582,
+          "length": 16
+        }
+      ],
+      "installed_header_id": "f1c560b85e261e0a8001036c0ee013c73b2c4de2"
+    },
+    "/Game/TheIsle/Characters/Dinosaurs/Pachycephalosaurus/Textures/T_Pachy_Default_New_RAC": {
+      "file": "studio/editor/texture-changes/data/53b8633ae3fedab782199f5c98e5c542229442738f11aeab622a693ca9c1e9d0.bin",
+      "sha256": "53b8633ae3fedab782199f5c98e5c542229442738f11aeab622a693ca9c1e9d0",
+      "encoding": "DXT1",
+      "matched_blocks": 11,
+      "retained_sizes": [
+        2048,
+        1024,
+        512,
+        256,
+        128,
+        64,
+        32,
+        16,
+        8,
+        4,
+        2,
+        1
+      ],
+      "levels": [
+        {
+          "width": 64,
+          "offset": 1023,
+          "length": 2048
+        },
+        {
+          "width": 32,
+          "offset": 3087,
+          "length": 512
+        },
+        {
+          "width": 16,
+          "offset": 3615,
+          "length": 128
+        },
+        {
+          "width": 8,
+          "offset": 3759,
+          "length": 32
+        },
+        {
+          "width": 4,
+          "offset": 3807,
+          "length": 8
+        },
+        {
+          "width": 2,
+          "offset": 3831,
+          "length": 8
+        },
+        {
+          "width": 1,
+          "offset": 3855,
+          "length": 8
+        }
+      ],
+      "installed_header_id": "ec86c1518b38179e24bf61a44e55e85142cf9550"
+    },
+    "/Game/TheIsle/Characters/Dinosaurs/Stegosaurus/Textures/T_Stegosaurus_N": {
+      "file": "studio/editor/texture-changes/data/8d4423f17c1e006aa3578200b9d340a1fb4b0b3bbef00c44285cb0b84684f5c5.bin",
+      "sha256": "8d4423f17c1e006aa3578200b9d340a1fb4b0b3bbef00c44285cb0b84684f5c5",
+      "encoding": "BC5",
+      "matched_blocks": 22,
+      "retained_sizes": [
+        2048,
+        1024,
+        512,
+        256,
+        128,
+        64,
+        32,
+        16,
+        8,
+        4,
+        2,
+        1
+      ],
+      "levels": [
+        {
+          "width": 64,
+          "offset": 998,
+          "length": 4096
+        },
+        {
+          "width": 32,
+          "offset": 5110,
+          "length": 1024
+        },
+        {
+          "width": 16,
+          "offset": 6150,
+          "length": 256
+        },
+        {
+          "width": 8,
+          "offset": 6422,
+          "length": 64
+        },
+        {
+          "width": 4,
+          "offset": 6502,
+          "length": 16
+        },
+        {
+          "width": 2,
+          "offset": 6534,
+          "length": 16
+        },
+        {
+          "width": 1,
+          "offset": 6566,
+          "length": 16
+        }
+      ],
+      "installed_header_id": "29dcc98da061d28d413d7a2c8b073bcd1d5b32ed"
+    },
+    "/Game/TheIsle/Characters/Dinosaurs/Stegosaurus/Textures/T_Stegosaurus_RAC": {
+      "file": "studio/editor/texture-changes/data/daf5229b5b0f5698ee6d026b790a6d2dc5f1c73b91a7317315a880e41120daa7.bin",
+      "sha256": "daf5229b5b0f5698ee6d026b790a6d2dc5f1c73b91a7317315a880e41120daa7",
+      "encoding": "DXT1",
+      "matched_blocks": 11,
+      "retained_sizes": [
+        2048,
+        1024,
+        512,
+        256,
+        128,
+        64,
+        32,
+        16,
+        8,
+        4,
+        2,
+        1
+      ],
+      "levels": [
+        {
+          "width": 64,
+          "offset": 1007,
+          "length": 2048
+        },
+        {
+          "width": 32,
+          "offset": 3071,
+          "length": 512
+        },
+        {
+          "width": 16,
+          "offset": 3599,
+          "length": 128
+        },
+        {
+          "width": 8,
+          "offset": 3743,
+          "length": 32
+        },
+        {
+          "width": 4,
+          "offset": 3791,
+          "length": 8
+        },
+        {
+          "width": 2,
+          "offset": 3815,
+          "length": 8
+        },
+        {
+          "width": 1,
+          "offset": 3839,
+          "length": 8
+        }
+      ],
+      "installed_header_id": "150deb7b9e1d1034e2de8c9d2e36dc0085fc0a0d"
+    },
+    "/Game/TheIsle/Characters/Dinosaurs/Tenontosaurus/Textures/T_Tenontosaurus_N": {
+      "file": "studio/editor/texture-changes/data/9156e7262f52d125563ce9c3584e52a4c17df3894bbd4f1a0114ed9d271bd0d8.bin",
+      "sha256": "9156e7262f52d125563ce9c3584e52a4c17df3894bbd4f1a0114ed9d271bd0d8",
+      "encoding": "BC5",
+      "matched_blocks": 22,
+      "retained_sizes": [
+        2048,
+        1024,
+        512,
+        256,
+        128,
+        64,
+        32,
+        16,
+        8,
+        4,
+        2,
+        1
+      ],
+      "levels": [
+        {
+          "width": 64,
+          "offset": 1006,
+          "length": 4096
+        },
+        {
+          "width": 32,
+          "offset": 5118,
+          "length": 1024
+        },
+        {
+          "width": 16,
+          "offset": 6158,
+          "length": 256
+        },
+        {
+          "width": 8,
+          "offset": 6430,
+          "length": 64
+        },
+        {
+          "width": 4,
+          "offset": 6510,
+          "length": 16
+        },
+        {
+          "width": 2,
+          "offset": 6542,
+          "length": 16
+        },
+        {
+          "width": 1,
+          "offset": 6574,
+          "length": 16
+        }
+      ],
+      "installed_header_id": "a581c6bf677e2f8cba98c2d2f9c7d16ca4e1ecd8"
+    },
+    "/Game/TheIsle/Characters/Dinosaurs/Tenontosaurus/Textures/T_Tenontosaurus_RAC": {
+      "file": "studio/editor/texture-changes/data/25022944f1bea1d91d9c3ca01f462df1aaa4cd28b62bf9446500566d28973d91.bin",
+      "sha256": "25022944f1bea1d91d9c3ca01f462df1aaa4cd28b62bf9446500566d28973d91",
+      "encoding": "DXT1",
+      "matched_blocks": 11,
+      "retained_sizes": [
+        2048,
+        1024,
+        512,
+        256,
+        128,
+        64,
+        32,
+        16,
+        8,
+        4,
+        2,
+        1
+      ],
+      "levels": [
+        {
+          "width": 64,
+          "offset": 1007,
+          "length": 2048
+        },
+        {
+          "width": 32,
+          "offset": 3071,
+          "length": 512
+        },
+        {
+          "width": 16,
+          "offset": 3599,
+          "length": 128
+        },
+        {
+          "width": 8,
+          "offset": 3743,
+          "length": 32
+        },
+        {
+          "width": 4,
+          "offset": 3791,
+          "length": 8
+        },
+        {
+          "width": 2,
+          "offset": 3815,
+          "length": 8
+        },
+        {
+          "width": 1,
+          "offset": 3839,
+          "length": 8
+        }
+      ],
+      "installed_header_id": "4ece5abbadb1799e0b0b0889706bb9833ed6b00e"
+    },
+    "/Game/TheIsle/Characters/Dinosaurs/Triceratops/Textures/T_Triceratops_N": {
+      "file": "studio/editor/texture-changes/data/385737b406126c9dfd53d5c62ad2202c7574eb6167f22e8a63b1e85e0e9f3a0a.bin",
+      "sha256": "385737b406126c9dfd53d5c62ad2202c7574eb6167f22e8a63b1e85e0e9f3a0a",
+      "encoding": "BC5",
+      "matched_blocks": 22,
+      "retained_sizes": [
+        2048,
+        1024,
+        512,
+        256,
+        128,
+        64,
+        32,
+        16,
+        8,
+        4,
+        2,
+        1
+      ],
+      "levels": [
+        {
+          "width": 64,
+          "offset": 998,
+          "length": 4096
+        },
+        {
+          "width": 32,
+          "offset": 5110,
+          "length": 1024
+        },
+        {
+          "width": 16,
+          "offset": 6150,
+          "length": 256
+        },
+        {
+          "width": 8,
+          "offset": 6422,
+          "length": 64
+        },
+        {
+          "width": 4,
+          "offset": 6502,
+          "length": 16
+        },
+        {
+          "width": 2,
+          "offset": 6534,
+          "length": 16
+        },
+        {
+          "width": 1,
+          "offset": 6566,
+          "length": 16
+        }
+      ],
+      "installed_header_id": "c5312e39c148f4d8f4c9c62056c33f28b94a73fb"
+    },
+    "/Game/TheIsle/Characters/Dinosaurs/Triceratops/Textures/T_Triceratops_RAC": {
+      "file": "studio/editor/texture-changes/data/063668dfe9c864542ff3d61d0ae9d8050abff1fc34b903b77848222882fc9484.bin",
+      "sha256": "063668dfe9c864542ff3d61d0ae9d8050abff1fc34b903b77848222882fc9484",
+      "encoding": "DXT1",
+      "matched_blocks": 11,
+      "retained_sizes": [
+        2048,
+        1024,
+        512,
+        256,
+        128,
+        64,
+        32,
+        16,
+        8,
+        4,
+        2,
+        1
+      ],
+      "levels": [
+        {
+          "width": 64,
+          "offset": 1007,
+          "length": 2048
+        },
+        {
+          "width": 32,
+          "offset": 3071,
+          "length": 512
+        },
+        {
+          "width": 16,
+          "offset": 3599,
+          "length": 128
+        },
+        {
+          "width": 8,
+          "offset": 3743,
+          "length": 32
+        },
+        {
+          "width": 4,
+          "offset": 3791,
+          "length": 8
+        },
+        {
+          "width": 2,
+          "offset": 3815,
+          "length": 8
+        },
+        {
+          "width": 1,
+          "offset": 3839,
+          "length": 8
+        }
+      ],
+      "installed_header_id": "9386b38c292a48b009cfcb5192252bafd9a2d06d"
+    },
+    "/Game/TheIsle/Characters/Dinosaurs/Tyrannosaurus/Textures/T_Tyrannosaurus_N": {
+      "file": "studio/editor/texture-changes/data/a9e59d43757376a05464f9faa1cd53fce130ad5517823f76a74cc75ad554d16a.bin",
+      "sha256": "a9e59d43757376a05464f9faa1cd53fce130ad5517823f76a74cc75ad554d16a",
+      "encoding": "BC5",
+      "matched_blocks": 22,
+      "retained_sizes": [
+        2048,
+        1024,
+        512,
+        256,
+        128,
+        64,
+        32,
+        16,
+        8,
+        4,
+        2,
+        1
+      ],
+      "levels": [
+        {
+          "width": 64,
+          "offset": 1006,
+          "length": 4096
+        },
+        {
+          "width": 32,
+          "offset": 5118,
+          "length": 1024
+        },
+        {
+          "width": 16,
+          "offset": 6158,
+          "length": 256
+        },
+        {
+          "width": 8,
+          "offset": 6430,
+          "length": 64
+        },
+        {
+          "width": 4,
+          "offset": 6510,
+          "length": 16
+        },
+        {
+          "width": 2,
+          "offset": 6542,
+          "length": 16
+        },
+        {
+          "width": 1,
+          "offset": 6574,
+          "length": 16
+        }
+      ],
+      "installed_header_id": "022c3787673d06d5583670def46226adaf70880f"
+    },
+    "/Game/TheIsle/Characters/Dinosaurs/Tyrannosaurus/Textures/T_Tyrannosaurus_RAC": {
+      "file": "studio/editor/texture-changes/data/b5e6354db332871b0329cd9cab18d0493f63682ed68f680cb236c550f403d81d.bin",
+      "sha256": "b5e6354db332871b0329cd9cab18d0493f63682ed68f680cb236c550f403d81d",
+      "encoding": "DXT1",
+      "matched_blocks": 11,
+      "retained_sizes": [
+        2048,
+        1024,
+        512,
+        256,
+        128,
+        64,
+        32,
+        16,
+        8,
+        4,
+        2,
+        1
+      ],
+      "levels": [
+        {
+          "width": 64,
+          "offset": 1007,
+          "length": 2048
+        },
+        {
+          "width": 32,
+          "offset": 3071,
+          "length": 512
+        },
+        {
+          "width": 16,
+          "offset": 3599,
+          "length": 128
+        },
+        {
+          "width": 8,
+          "offset": 3743,
+          "length": 32
+        },
+        {
+          "width": 4,
+          "offset": 3791,
+          "length": 8
+        },
+        {
+          "width": 2,
+          "offset": 3815,
+          "length": 8
+        },
+        {
+          "width": 1,
+          "offset": 3839,
+          "length": 8
+        }
+      ],
+      "installed_header_id": "cdd736d72cef5182820ed0fee991b0d4e6178c3a"
+    },
+    "/Game/TheIsle_Old/Characters/Dinosaurs/Psittaco/Textures/T_Psittaco_Base_N": {
+      "file": "studio/editor/texture-changes/data/6040dd79d4907b5e4dbb4decd8e9cc04287f3e90ed22d8a5abbc1f6c19cd67bf.bin",
+      "sha256": "6040dd79d4907b5e4dbb4decd8e9cc04287f3e90ed22d8a5abbc1f6c19cd67bf",
+      "encoding": "BC5",
+      "matched_blocks": 22,
+      "retained_sizes": [
+        2048,
+        1024,
+        512,
+        256,
+        128,
+        64,
+        32,
+        16,
+        8,
+        4,
+        2,
+        1
+      ],
+      "levels": [
+        {
+          "width": 64,
+          "offset": 1006,
+          "length": 4096
+        },
+        {
+          "width": 32,
+          "offset": 5118,
+          "length": 1024
+        },
+        {
+          "width": 16,
+          "offset": 6158,
+          "length": 256
+        },
+        {
+          "width": 8,
+          "offset": 6430,
+          "length": 64
+        },
+        {
+          "width": 4,
+          "offset": 6510,
+          "length": 16
+        },
+        {
+          "width": 2,
+          "offset": 6542,
+          "length": 16
+        },
+        {
+          "width": 1,
+          "offset": 6574,
+          "length": 16
+        }
+      ],
+      "installed_header_id": "849ed494aafa512e71c57049d58e82ea3784b579"
+    },
+    "/Game/TheIsle_Old/Characters/Dinosaurs/Psittaco/Textures/T_Psittaco_Base_RAC": {
+      "file": "studio/editor/texture-changes/data/cd64449bc84fc3399eacfe80a2c66df81a8d8a86f0f33aea62915b64df1feef9.bin",
+      "sha256": "cd64449bc84fc3399eacfe80a2c66df81a8d8a86f0f33aea62915b64df1feef9",
+      "encoding": "DXT1",
+      "matched_blocks": 11,
+      "retained_sizes": [
+        2048,
+        1024,
+        512,
+        256,
+        128,
+        64,
+        32,
+        16,
+        8,
+        4,
+        2,
+        1
+      ],
+      "levels": [
+        {
+          "width": 64,
+          "offset": 1007,
+          "length": 2048
+        },
+        {
+          "width": 32,
+          "offset": 3071,
+          "length": 512
+        },
+        {
+          "width": 16,
+          "offset": 3599,
+          "length": 128
+        },
+        {
+          "width": 8,
+          "offset": 3743,
+          "length": 32
+        },
+        {
+          "width": 4,
+          "offset": 3791,
+          "length": 8
+        },
+        {
+          "width": 2,
+          "offset": 3815,
+          "length": 8
+        },
+        {
+          "width": 1,
+          "offset": 3839,
+          "length": 8
+        }
+      ],
+      "installed_header_id": "7fa5fe4c59fb635391268c684127a891808120b5"
+    }
+  },
+  "patterns": {
+    "Allosaurus": {
+      "stem": "Allosaurus_Spotted_Test1",
+      "package": "TheIsle/Characters/Dinosaurs/Allosaurus/Textures/Allosaurus_Spotted_Test1",
+      "slot": 4,
+      "installed_bulk_id": "f2f9d7ceca76481ba0c86b9ca0ba2845b9b0c69e",
+      "installed_bytes": 5586944,
+      "copies": 2,
+      "matches_old_payload": false,
+      "test_name": true
+    },
+    "Carnotaurus": {
+      "stem": "Carnotaurus_SimpleSkin_Test",
+      "package": "TheIsle/Characters/Dinosaurs/Carnotaurus/Textures/Carnotaurus_SimpleSkin_Test",
+      "slot": 4,
+      "installed_bulk_id": "57cdb3e5ad0a0bd2fe1566e6b43e04f2cddc5e1e",
+      "installed_bytes": 5586944,
+      "copies": 2,
+      "matches_old_payload": false,
+      "test_name": true
+    },
+    "Diabloceratops": {
+      "stem": "T_Diabloceratops_Adult_Pattern_4",
+      "package": "TheIsle/Characters/Dinosaurs/Diabloceratops/Textures/T_Diabloceratops_Adult_Pattern_4",
+      "slot": 3,
+      "installed_bulk_id": "e7b5c7f3b0427ace23754cc0c8e5471d31a4aa6f",
+      "installed_bytes": 5586944,
+      "copies": 2,
+      "matches_old_payload": false,
+      "test_name": false
+    },
+    "Gallimimus": {
+      "stem": "Gallimimus_Simple_Test2",
+      "package": "TheIsle/Characters/Dinosaurs/Gallimimus/Textures/Gallimimus_Simple_Test2",
+      "slot": 3,
+      "installed_bulk_id": "8b9a3eb79234b79a9a8980805596f27510de6eaf",
+      "installed_bytes": 2793472,
+      "copies": 2,
+      "matches_old_payload": false,
+      "test_name": true
+    },
+    "Maiasaura": {
+      "stem": "T_Maiasaurua_Pattern_Simple",
+      "package": "TheIsle/Characters/Dinosaurs/Maiasaura/Textures/T_Maiasaurua_Pattern_Simple",
+      "slot": 3,
+      "installed_bulk_id": "80ec29e001cea836a926a6e835b0b89a63b99468",
+      "installed_bytes": 2793472,
+      "copies": 2,
+      "matches_old_payload": false,
+      "test_name": false
+    },
+    "Tenontosaurus": {
+      "stem": "Tenontosaurus_Simple_Test_1",
+      "package": "TheIsle/Characters/Dinosaurs/Tenontosaurus/Textures/Tenontosaurus_Simple_Test_1",
+      "slot": 3,
+      "installed_bulk_id": "55bd28f7a5e38ef449d2c125d8b802a6eb9806aa",
+      "installed_bytes": 5586944,
+      "copies": 2,
+      "matches_old_payload": false,
+      "test_name": true
+    }
+  },
+  "added": [
+    "../../../TheIsle/Content/TheIsle/Characters/Dinosaurs/_Shared/Spawnables/Nest/Textures/T_Egg_Yolk_D.uasset",
+    "../../../TheIsle/Content/TheIsle/Characters/Dinosaurs/_Shared/Spawnables/Nest/Textures/T_Egg_Yolk_N.uasset",
+    "../../../TheIsle/Content/TheIsle/Characters/Dinosaurs/Allosaurus/Textures/Allosaurus_Spotted_Test1.uasset",
+    "../../../TheIsle/Content/TheIsle/Characters/Dinosaurs/Allosaurus/Textures/Gradients/Palette3/T_Allosaurus_palette3_BlueLayer.uasset",
+    "../../../TheIsle/Content/TheIsle/Characters/Dinosaurs/Allosaurus/Textures/Gradients/Palette3/T_Allosaurus_palette3_CyanLayer.uasset",
+    "../../../TheIsle/Content/TheIsle/Characters/Dinosaurs/Allosaurus/Textures/Gradients/Palette3/T_Allosaurus_palette3_GreenLayer.uasset",
+    "../../../TheIsle/Content/TheIsle/Characters/Dinosaurs/Allosaurus/Textures/Gradients/Palette3/T_Allosaurus_palette3_MagentaLayer.uasset",
+    "../../../TheIsle/Content/TheIsle/Characters/Dinosaurs/Allosaurus/Textures/Gradients/Palette3/T_Allosaurus_palette3_RedLayer.uasset",
+    "../../../TheIsle/Content/TheIsle/Characters/Dinosaurs/Austroraptor/Textures/Gradients/Palette3/T_Austroraptor_palette3_BlueLayer.uasset",
+    "../../../TheIsle/Content/TheIsle/Characters/Dinosaurs/Austroraptor/Textures/Gradients/Palette3/T_Austroraptor_palette3_CyanLayer.uasset",
+    "../../../TheIsle/Content/TheIsle/Characters/Dinosaurs/Austroraptor/Textures/Gradients/Palette3/T_Austroraptor_palette3_GreenLayer.uasset",
+    "../../../TheIsle/Content/TheIsle/Characters/Dinosaurs/Austroraptor/Textures/Gradients/Palette3/T_Austroraptor_palette3_MagentaLayer.uasset",
+    "../../../TheIsle/Content/TheIsle/Characters/Dinosaurs/Austroraptor/Textures/Gradients/Palette3/T_Austroraptor_palette3_RedLayer.uasset",
+    "../../../TheIsle/Content/TheIsle/Characters/Dinosaurs/Austroraptor/Textures/Gradients/Palette4Heron/T_Austroraptor_paletteHeron_BlueLayer.uasset",
+    "../../../TheIsle/Content/TheIsle/Characters/Dinosaurs/Austroraptor/Textures/Gradients/Palette4Heron/T_Austroraptor_paletteHeron_ClawColor.uasset",
+    "../../../TheIsle/Content/TheIsle/Characters/Dinosaurs/Austroraptor/Textures/Gradients/Palette4Heron/T_Austroraptor_paletteHeron_CyanLayer.uasset",
+    "../../../TheIsle/Content/TheIsle/Characters/Dinosaurs/Austroraptor/Textures/Gradients/Palette4Heron/T_Austroraptor_paletteHeron_GreenLayer.uasset",
+    "../../../TheIsle/Content/TheIsle/Characters/Dinosaurs/Austroraptor/Textures/Gradients/Palette4Heron/T_Austroraptor_paletteHeron_MagentaLayer.uasset",
+    "../../../TheIsle/Content/TheIsle/Characters/Dinosaurs/Austroraptor/Textures/Gradients/Palette4Heron/T_Austroraptor_paletteHeron_MouthColor.uasset",
+    "../../../TheIsle/Content/TheIsle/Characters/Dinosaurs/Austroraptor/Textures/Gradients/Palette4Heron/T_Austroraptor_paletteHeron_RedLayer.uasset",
+    "../../../TheIsle/Content/TheIsle/Characters/Dinosaurs/Austroraptor/Textures/Gradients/Palette5/T_Austroraptor_palette5_BlueLayer.uasset",
+    "../../../TheIsle/Content/TheIsle/Characters/Dinosaurs/Austroraptor/Textures/Gradients/Palette5/T_Austroraptor_palette5_ClawsColor.uasset",
+    "../../../TheIsle/Content/TheIsle/Characters/Dinosaurs/Austroraptor/Textures/Gradients/Palette5/T_Austroraptor_palette5_CyanLayer.uasset",
+    "../../../TheIsle/Content/TheIsle/Characters/Dinosaurs/Austroraptor/Textures/Gradients/Palette5/T_Austroraptor_palette5_GreenLayer.uasset",
+    "../../../TheIsle/Content/TheIsle/Characters/Dinosaurs/Austroraptor/Textures/Gradients/Palette5/T_Austroraptor_palette5_MagentaLayer.uasset",
+    "../../../TheIsle/Content/TheIsle/Characters/Dinosaurs/Austroraptor/Textures/Gradients/Palette5/T_Austroraptor_palette5_RedLayer.uasset",
+    "../../../TheIsle/Content/TheIsle/Characters/Dinosaurs/Austroraptor/Textures/Gradients/Palette6/T_Austroraptor_palette6_BlueLayer.uasset",
+    "../../../TheIsle/Content/TheIsle/Characters/Dinosaurs/Austroraptor/Textures/Gradients/Palette6/T_Austroraptor_palette6_ClawsColor.uasset",
+    "../../../TheIsle/Content/TheIsle/Characters/Dinosaurs/Austroraptor/Textures/Gradients/Palette6/T_Austroraptor_palette6_CyanLayer.uasset",
+    "../../../TheIsle/Content/TheIsle/Characters/Dinosaurs/Austroraptor/Textures/Gradients/Palette6/T_Austroraptor_palette6_GreenLayer.uasset",
+    "../../../TheIsle/Content/TheIsle/Characters/Dinosaurs/Austroraptor/Textures/Gradients/Palette6/T_Austroraptor_palette6_MagentaLayer.uasset",
+    "../../../TheIsle/Content/TheIsle/Characters/Dinosaurs/Austroraptor/Textures/Gradients/Palette6/T_Austroraptor_palette6_RedLayer.uasset",
+    "../../../TheIsle/Content/TheIsle/Characters/Dinosaurs/Beipiaosaurus/Textures/Gradients/Palette1/T_Beipiaosaurus_palette1_YellowLayer.uasset",
+    "../../../TheIsle/Content/TheIsle/Characters/Dinosaurs/Beipiaosaurus/Textures/Gradients/Palette2/T_Beipiaosaurus_palette2_YellowLayer.uasset",
+    "../../../TheIsle/Content/TheIsle/Characters/Dinosaurs/Beipiaosaurus/Textures/Gradients/Palette3/T_Beipiaosaurus_palette3_BlueLayer.uasset",
+    "../../../TheIsle/Content/TheIsle/Characters/Dinosaurs/Beipiaosaurus/Textures/Gradients/Palette3/T_Beipiaosaurus_palette3_CyanLayer.uasset",
+    "../../../TheIsle/Content/TheIsle/Characters/Dinosaurs/Beipiaosaurus/Textures/Gradients/Palette3/T_Beipiaosaurus_palette3_GreenLayer.uasset",
+    "../../../TheIsle/Content/TheIsle/Characters/Dinosaurs/Beipiaosaurus/Textures/Gradients/Palette3/T_Beipiaosaurus_palette3_MagentaLayer.uasset",
+    "../../../TheIsle/Content/TheIsle/Characters/Dinosaurs/Beipiaosaurus/Textures/Gradients/Palette3/T_Beipiaosaurus_palette3_RedLayer.uasset",
+    "../../../TheIsle/Content/TheIsle/Characters/Dinosaurs/Beipiaosaurus/Textures/Gradients/Palette4/T_Beipiaosaurus_palette4_BlueLayer.uasset",
+    "../../../TheIsle/Content/TheIsle/Characters/Dinosaurs/Beipiaosaurus/Textures/Gradients/Palette4/T_Beipiaosaurus_palette4_CyanLayer.uasset",
+    "../../../TheIsle/Content/TheIsle/Characters/Dinosaurs/Beipiaosaurus/Textures/Gradients/Palette4/T_Beipiaosaurus_palette4_GreenLayer.uasset",
+    "../../../TheIsle/Content/TheIsle/Characters/Dinosaurs/Beipiaosaurus/Textures/Gradients/Palette4/T_Beipiaosaurus_palette4_MagentaLayer.uasset",
+    "../../../TheIsle/Content/TheIsle/Characters/Dinosaurs/Beipiaosaurus/Textures/Gradients/Palette4/T_Beipiaosaurus_palette4_RedLayer.uasset",
+    "../../../TheIsle/Content/TheIsle/Characters/Dinosaurs/Carnotaurus/Textures/Carnotaurus_SimpleSkin_Test.uasset",
+    "../../../TheIsle/Content/TheIsle/Characters/Dinosaurs/Carnotaurus/Textures/Gradients/Palette3/T_Carnotaurus_palette3_BlueLayer.uasset",
+    "../../../TheIsle/Content/TheIsle/Characters/Dinosaurs/Carnotaurus/Textures/Gradients/Palette3/T_Carnotaurus_palette3_CyanLayer.uasset",
+    "../../../TheIsle/Content/TheIsle/Characters/Dinosaurs/Carnotaurus/Textures/Gradients/Palette3/T_Carnotaurus_palette3_GreenLayer.uasset",
+    "../../../TheIsle/Content/TheIsle/Characters/Dinosaurs/Carnotaurus/Textures/Gradients/Palette3/T_Carnotaurus_palette3_MagentaLayer.uasset",
+    "../../../TheIsle/Content/TheIsle/Characters/Dinosaurs/Carnotaurus/Textures/Gradients/Palette3/T_Carnotaurus_palette3_RedLayer.uasset",
+    "../../../TheIsle/Content/TheIsle/Characters/Dinosaurs/Carnotaurus/Textures/Gradients/Palette5/T_Carnotaurus_palette5_BlueLayer.uasset",
+    "../../../TheIsle/Content/TheIsle/Characters/Dinosaurs/Carnotaurus/Textures/Gradients/Palette5/T_Carnotaurus_palette5_ClawColor.uasset",
+    "../../../TheIsle/Content/TheIsle/Characters/Dinosaurs/Carnotaurus/Textures/Gradients/Palette5/T_Carnotaurus_palette5_CyanLayer.uasset",
+    "../../../TheIsle/Content/TheIsle/Characters/Dinosaurs/Carnotaurus/Textures/Gradients/Palette5/T_Carnotaurus_palette5_GreenLayer.uasset",
+    "../../../TheIsle/Content/TheIsle/Characters/Dinosaurs/Carnotaurus/Textures/Gradients/Palette5/T_Carnotaurus_palette5_MouthColor.uasset",
+    "../../../TheIsle/Content/TheIsle/Characters/Dinosaurs/Ceratosaurus/Textures/Gradients/Palette3/T_Ceratosaurus_palette3_BlueLayer.uasset",
+    "../../../TheIsle/Content/TheIsle/Characters/Dinosaurs/Ceratosaurus/Textures/Gradients/Palette3/T_Ceratosaurus_palette3_CyanLayer.uasset",
+    "../../../TheIsle/Content/TheIsle/Characters/Dinosaurs/Ceratosaurus/Textures/Gradients/Palette3/T_Ceratosaurus_palette3_GreenLayer.uasset",
+    "../../../TheIsle/Content/TheIsle/Characters/Dinosaurs/Ceratosaurus/Textures/Gradients/Palette3/T_Ceratosaurus_palette3_MagentaLayer.uasset",
+    "../../../TheIsle/Content/TheIsle/Characters/Dinosaurs/Ceratosaurus/Textures/Gradients/Palette3/T_Ceratosaurus_palette3_MouthColor.uasset",
+    "../../../TheIsle/Content/TheIsle/Characters/Dinosaurs/Ceratosaurus/Textures/Gradients/Palette3/T_Ceratosaurus_palette3_RedLayer.uasset",
+    "../../../TheIsle/Content/TheIsle/Characters/Dinosaurs/Ceratosaurus/Textures/Gradients/Palette4/T_Ceratosaurus_palette2_BlueLayer.uasset",
+    "../../../TheIsle/Content/TheIsle/Characters/Dinosaurs/Ceratosaurus/Textures/Gradients/Palette4/T_Ceratosaurus_palette2_CyanLayer.uasset",
+    "../../../TheIsle/Content/TheIsle/Characters/Dinosaurs/Ceratosaurus/Textures/Gradients/Palette4/T_Ceratosaurus_palette2_GreenLayer.uasset",
+    "../../../TheIsle/Content/TheIsle/Characters/Dinosaurs/Ceratosaurus/Textures/Gradients/Palette4/T_Ceratosaurus_palette2_MagentaLayer.uasset",
+    "../../../TheIsle/Content/TheIsle/Characters/Dinosaurs/Ceratosaurus/Textures/Gradients/Palette4/T_Ceratosaurus_palette2_RedLayer.uasset",
+    "../../../TheIsle/Content/TheIsle/Characters/Dinosaurs/Diabloceratops/Textures/Gradients/Palette3/T_Diabloceratops_palette3_BlueLayer.uasset",
+    "../../../TheIsle/Content/TheIsle/Characters/Dinosaurs/Diabloceratops/Textures/Gradients/Palette3/T_Diabloceratops_palette3_ClawsColor.uasset",
+    "../../../TheIsle/Content/TheIsle/Characters/Dinosaurs/Diabloceratops/Textures/Gradients/Palette3/T_Diabloceratops_palette3_CyanLayer.uasset",
+    "../../../TheIsle/Content/TheIsle/Characters/Dinosaurs/Diabloceratops/Textures/Gradients/Palette3/T_Diabloceratops_palette3_GreenLayer.uasset",
+    "../../../TheIsle/Content/TheIsle/Characters/Dinosaurs/Diabloceratops/Textures/Gradients/Palette3/T_Diabloceratops_palette3_MagentaLayer.uasset",
+    "../../../TheIsle/Content/TheIsle/Characters/Dinosaurs/Diabloceratops/Textures/Gradients/Palette3/T_Diabloceratops_palette3_RedLayer.uasset",
+    "../../../TheIsle/Content/TheIsle/Characters/Dinosaurs/Diabloceratops/Textures/Gradients/Palette4/T_Diabloceratops_palette4_BlueLayer.uasset",
+    "../../../TheIsle/Content/TheIsle/Characters/Dinosaurs/Diabloceratops/Textures/Gradients/Palette4/T_Diabloceratops_palette4_CyanLayer.uasset",
+    "../../../TheIsle/Content/TheIsle/Characters/Dinosaurs/Diabloceratops/Textures/Gradients/Palette4/T_Diabloceratops_palette4_GreenLayer.uasset",
+    "../../../TheIsle/Content/TheIsle/Characters/Dinosaurs/Diabloceratops/Textures/Gradients/Palette5/T_Diabloceratops_palette5_BlueLayer.uasset",
+    "../../../TheIsle/Content/TheIsle/Characters/Dinosaurs/Diabloceratops/Textures/Gradients/Palette5/T_Diabloceratops_palette5_CyanLayer.uasset",
+    "../../../TheIsle/Content/TheIsle/Characters/Dinosaurs/Diabloceratops/Textures/Gradients/Palette5/T_Diabloceratops_palette5_GreenLayer.uasset",
+    "../../../TheIsle/Content/TheIsle/Characters/Dinosaurs/Diabloceratops/Textures/T_Diabloceratops_Adult_Pattern_4.uasset",
+    "../../../TheIsle/Content/TheIsle/Characters/Dinosaurs/Dilophosaurus/Textures/Gradients/Palette3/T_Dilophosaurus_palette2_BlueLayer.uasset",
+    "../../../TheIsle/Content/TheIsle/Characters/Dinosaurs/Dilophosaurus/Textures/Gradients/Palette3/T_Dilophosaurus_palette2_ClawsColor.uasset",
+    "../../../TheIsle/Content/TheIsle/Characters/Dinosaurs/Dilophosaurus/Textures/Gradients/Palette3/T_Dilophosaurus_palette2_CyanLayer.uasset",
+    "../../../TheIsle/Content/TheIsle/Characters/Dinosaurs/Dilophosaurus/Textures/Gradients/Palette3/T_Dilophosaurus_palette2_GreenLayer.uasset",
+    "../../../TheIsle/Content/TheIsle/Characters/Dinosaurs/Dilophosaurus/Textures/Gradients/Palette3/T_Dilophosaurus_palette2_MagentaLayer.uasset",
+    "../../../TheIsle/Content/TheIsle/Characters/Dinosaurs/Dilophosaurus/Textures/Gradients/Palette3/T_Dilophosaurus_palette2_MouthColor.uasset",
+    "../../../TheIsle/Content/TheIsle/Characters/Dinosaurs/Dilophosaurus/Textures/Gradients/Palette3/T_Dilophosaurus_palette2_RedLayer.uasset",
+    "../../../TheIsle/Content/TheIsle/Characters/Dinosaurs/Dryosaurus/Textures/Gradients/Palette4/T_Dryosaurus_palette4_BlueLayer.uasset",
+    "../../../TheIsle/Content/TheIsle/Characters/Dinosaurs/Dryosaurus/Textures/Gradients/Palette4/T_Dryosaurus_palette4_cyanLayer.uasset",
+    "../../../TheIsle/Content/TheIsle/Characters/Dinosaurs/Dryosaurus/Textures/Gradients/Palette4/T_Dryosaurus_palette4_GreenLayer.uasset",
+    "../../../TheIsle/Content/TheIsle/Characters/Dinosaurs/Dryosaurus/Textures/Gradients/Palette4/T_Dryosaurus_palette4_MagentaLayer.uasset",
+    "../../../TheIsle/Content/TheIsle/Characters/Dinosaurs/Dryosaurus/Textures/Gradients/Palette4/T_Dryosaurus_palette4_MouthColor.uasset",
+    "../../../TheIsle/Content/TheIsle/Characters/Dinosaurs/Dryosaurus/Textures/Gradients/Palette4/T_Dryosaurus_palette4_RedLayer.uasset",
+    "../../../TheIsle/Content/TheIsle/Characters/Dinosaurs/Gallimimus/Textures/Gallimimus_Simple_Test2.uasset",
+    "../../../TheIsle/Content/TheIsle/Characters/Dinosaurs/Gallimimus/Textures/Gradients/Palette3/T_Gallimimus_palette3_BlueLayer.uasset",
+    "../../../TheIsle/Content/TheIsle/Characters/Dinosaurs/Gallimimus/Textures/Gradients/Palette3/T_Gallimimus_palette3_CyanLayer.uasset",
+    "../../../TheIsle/Content/TheIsle/Characters/Dinosaurs/Gallimimus/Textures/Gradients/Palette3/T_Gallimimus_palette3_GreenLayer.uasset",
+    "../../../TheIsle/Content/TheIsle/Characters/Dinosaurs/Gallimimus/Textures/Gradients/Palette3/T_Gallimimus_palette3_MagentaLayer.uasset",
+    "../../../TheIsle/Content/TheIsle/Characters/Dinosaurs/Gallimimus/Textures/Gradients/Palette3/T_Gallimimus_palette3_RedLayer.uasset",
+    "../../../TheIsle/Content/TheIsle/Characters/Dinosaurs/Gallimimus/Textures/Gradients/Palette4/T_Gallimimus_palette4_CyanLayer.uasset",
+    "../../../TheIsle/Content/TheIsle/Characters/Dinosaurs/Gallimimus/Textures/Gradients/Palette4/T_Gallimimus_palette4_GreenLayer.uasset",
+    "../../../TheIsle/Content/TheIsle/Characters/Dinosaurs/Gallimimus/Textures/Gradients/Palette5/T_Gallimimus_palette5_CyanLayer.uasset",
+    "../../../TheIsle/Content/TheIsle/Characters/Dinosaurs/Gallimimus/Textures/Gradients/Palette5/T_Gallimimus_palette5_GreenLayer.uasset",
+    "../../../TheIsle/Content/TheIsle/Characters/Dinosaurs/Herrerasaurus/Textures/Gradients/Palette3/T_Herrerasaurus_palette3_BlueLayer.uasset",
+    "../../../TheIsle/Content/TheIsle/Characters/Dinosaurs/Herrerasaurus/Textures/Gradients/Palette3/T_Herrerasaurus_palette3_ClawsColor.uasset",
+    "../../../TheIsle/Content/TheIsle/Characters/Dinosaurs/Herrerasaurus/Textures/Gradients/Palette3/T_Herrerasaurus_palette3_cyanLayer.uasset",
+    "../../../TheIsle/Content/TheIsle/Characters/Dinosaurs/Herrerasaurus/Textures/Gradients/Palette3/T_Herrerasaurus_palette3_GreenLayer.uasset",
+    "../../../TheIsle/Content/TheIsle/Characters/Dinosaurs/Herrerasaurus/Textures/Gradients/Palette3/T_Herrerasaurus_palette3_MagentaLayer.uasset",
+    "../../../TheIsle/Content/TheIsle/Characters/Dinosaurs/Herrerasaurus/Textures/Gradients/Palette3/T_Herrerasaurus_palette3_Mouthcolor.uasset",
+    "../../../TheIsle/Content/TheIsle/Characters/Dinosaurs/Herrerasaurus/Textures/Gradients/Palette3/T_Herrerasaurus_palette3_RedLayer.uasset",
+    "../../../TheIsle/Content/TheIsle/Characters/Dinosaurs/Herrerasaurus/Textures/Gradients/Palette4Ocelot/T_Herrerasaurus_paletteOcelot_BlueLayer.uasset",
+    "../../../TheIsle/Content/TheIsle/Characters/Dinosaurs/Herrerasaurus/Textures/Gradients/Palette4Ocelot/T_Herrerasaurus_paletteOcelot_CyanLayer.uasset",
+    "../../../TheIsle/Content/TheIsle/Characters/Dinosaurs/Herrerasaurus/Textures/Gradients/Palette4Ocelot/T_Herrerasaurus_paletteOcelot_GreenLayer.uasset",
+    "../../../TheIsle/Content/TheIsle/Characters/Dinosaurs/Herrerasaurus/Textures/Gradients/Palette4Ocelot/T_Herrerasaurus_paletteOcelot_MagentaLayer.uasset",
+    "../../../TheIsle/Content/TheIsle/Characters/Dinosaurs/Herrerasaurus/Textures/Gradients/Palette4Ocelot/T_Herrerasaurus_paletteOcelot_MouthColor.uasset",
+    "../../../TheIsle/Content/TheIsle/Characters/Dinosaurs/Herrerasaurus/Textures/Gradients/Palette4Ocelot/T_Herrerasaurus_paletteOcelot_RedLayer.uasset",
+    "../../../TheIsle/Content/TheIsle/Characters/Dinosaurs/Herrerasaurus/Textures/Gradients/Palette6/T_Herrerasaurus_palette6_BlueLayer.uasset",
+    "../../../TheIsle/Content/TheIsle/Characters/Dinosaurs/Herrerasaurus/Textures/Gradients/Palette6/T_Herrerasaurus_palette6_CyanLayer.uasset",
+    "../../../TheIsle/Content/TheIsle/Characters/Dinosaurs/Herrerasaurus/Textures/Gradients/Palette6/T_Herrerasaurus_palette6_GreenLayer.uasset",
+    "../../../TheIsle/Content/TheIsle/Characters/Dinosaurs/Herrerasaurus/Textures/Gradients/Palette6/T_Herrerasaurus_palette6_MagentaLayer.uasset",
+    "../../../TheIsle/Content/TheIsle/Characters/Dinosaurs/Herrerasaurus/Textures/Gradients/Palette6/T_Herrerasaurus_palette6_RedLayer.uasset",
+    "../../../TheIsle/Content/TheIsle/Characters/Dinosaurs/Herrerasaurus/Textures/Gradients/Palette7/T_Herrerasaurus_palette7_BlueLayer.uasset",
+    "../../../TheIsle/Content/TheIsle/Characters/Dinosaurs/Herrerasaurus/Textures/Gradients/Palette7/T_Herrerasaurus_palette7_CyanLayer.uasset",
+    "../../../TheIsle/Content/TheIsle/Characters/Dinosaurs/Herrerasaurus/Textures/Gradients/Palette7/T_Herrerasaurus_palette7_GreenLayer.uasset",
+    "../../../TheIsle/Content/TheIsle/Characters/Dinosaurs/Herrerasaurus/Textures/Gradients/Palette7/T_Herrerasaurus_palette7_MagentaLayer.uasset",
+    "../../../TheIsle/Content/TheIsle/Characters/Dinosaurs/Herrerasaurus/Textures/Gradients/Palette7/T_Herrerasaurus_palette7_RedLayer.uasset",
+    "../../../TheIsle/Content/TheIsle/Characters/Dinosaurs/Hypsilophodon/Textures/Gradients/Palette4/T_Hypsilophodon_palette4_BlueLayer.uasset",
+    "../../../TheIsle/Content/TheIsle/Characters/Dinosaurs/Hypsilophodon/Textures/Gradients/Palette4/T_Hypsilophodon_palette4_CyanLayer.uasset",
+    "../../../TheIsle/Content/TheIsle/Characters/Dinosaurs/Hypsilophodon/Textures/Gradients/Palette4/T_Hypsilophodon_palette4_GreenLayer.uasset",
+    "../../../TheIsle/Content/TheIsle/Characters/Dinosaurs/Hypsilophodon/Textures/Gradients/Palette4/T_Hypsilophodon_palette4_MagentaLayer.uasset",
+    "../../../TheIsle/Content/TheIsle/Characters/Dinosaurs/Hypsilophodon/Textures/Gradients/Palette4/T_Hypsilophodon_palette4_RedLayer.uasset",
+    "../../../TheIsle/Content/TheIsle/Characters/Dinosaurs/Kentrosaurus/Textures/Gradients/Palette3/T_Kentrosaurus_palette3_BlueLayer.uasset",
+    "../../../TheIsle/Content/TheIsle/Characters/Dinosaurs/Kentrosaurus/Textures/Gradients/Palette3/T_Kentrosaurus_palette3_CyanLayer.uasset",
+    "../../../TheIsle/Content/TheIsle/Characters/Dinosaurs/Kentrosaurus/Textures/Gradients/Palette3/T_Kentrosaurus_palette3_GreenLayer.uasset",
+    "../../../TheIsle/Content/TheIsle/Characters/Dinosaurs/Kentrosaurus/Textures/Gradients/Palette3/T_Kentrosaurus_palette3_MagentaLayer.uasset",
+    "../../../TheIsle/Content/TheIsle/Characters/Dinosaurs/Kentrosaurus/Textures/Gradients/Palette3/T_Kentrosaurus_palette3_RedLayer.uasset",
+    "../../../TheIsle/Content/TheIsle/Characters/Dinosaurs/Maiasaura/Textures/Gradients/Palette3/T_Maiasaura_palette3_BlueLayer.uasset",
+    "../../../TheIsle/Content/TheIsle/Characters/Dinosaurs/Maiasaura/Textures/Gradients/Palette3/T_Maiasaura_palette3_CyanLayer.uasset",
+    "../../../TheIsle/Content/TheIsle/Characters/Dinosaurs/Maiasaura/Textures/Gradients/Palette3/T_Maiasaura_palette3_GreenLayer.uasset",
+    "../../../TheIsle/Content/TheIsle/Characters/Dinosaurs/Maiasaura/Textures/Gradients/Palette3/T_Maiasaura_palette3_MagentaLayer.uasset",
+    "../../../TheIsle/Content/TheIsle/Characters/Dinosaurs/Maiasaura/Textures/Gradients/Palette3/T_Maiasaura_palette3_RedLayer.uasset",
+    "../../../TheIsle/Content/TheIsle/Characters/Dinosaurs/Maiasaura/Textures/Gradients/Palette4Simple/T_Maiasaura_palette4_CyanLayer.uasset",
+    "../../../TheIsle/Content/TheIsle/Characters/Dinosaurs/Maiasaura/Textures/Gradients/Palette4Simple/T_Maiasaura_palette4_GreenLayer.uasset",
+    "../../../TheIsle/Content/TheIsle/Characters/Dinosaurs/Maiasaura/Textures/T_Maiasaurua_Pattern_Simple.uasset",
+    "../../../TheIsle/Content/TheIsle/Characters/Dinosaurs/Omniraptor/Textures/PaletteGradients/Palette7/T_Omniraptor_palette7_BlueLayer.uasset",
+    "../../../TheIsle/Content/TheIsle/Characters/Dinosaurs/Omniraptor/Textures/PaletteGradients/Palette7/T_Omniraptor_palette7_CyanLayer.uasset",
+    "../../../TheIsle/Content/TheIsle/Characters/Dinosaurs/Omniraptor/Textures/PaletteGradients/Palette7/T_Omniraptor_palette7_GreenLayer.uasset",
+    "../../../TheIsle/Content/TheIsle/Characters/Dinosaurs/Omniraptor/Textures/PaletteGradients/Palette7/T_Omniraptor_palette7_MagentaLayer.uasset",
+    "../../../TheIsle/Content/TheIsle/Characters/Dinosaurs/Omniraptor/Textures/PaletteGradients/Palette7/T_Omniraptor_palette7_RedLayer.uasset",
+    "../../../TheIsle/Content/TheIsle/Characters/Dinosaurs/Oviraptor/Textures/Gradients/Palette3/T_Oviraptor_palette3_BlueLayer.uasset",
+    "../../../TheIsle/Content/TheIsle/Characters/Dinosaurs/Oviraptor/Textures/Gradients/Palette3/T_Oviraptor_palette3_ClawsColor.uasset",
+    "../../../TheIsle/Content/TheIsle/Characters/Dinosaurs/Oviraptor/Textures/Gradients/Palette3/T_Oviraptor_palette3_CyanLayer.uasset",
+    "../../../TheIsle/Content/TheIsle/Characters/Dinosaurs/Oviraptor/Textures/Gradients/Palette3/T_Oviraptor_palette3_GreenLayer.uasset",
+    "../../../TheIsle/Content/TheIsle/Characters/Dinosaurs/Oviraptor/Textures/Gradients/Palette3/T_Oviraptor_palette3_MagentaLayer.uasset",
+    "../../../TheIsle/Content/TheIsle/Characters/Dinosaurs/Oviraptor/Textures/Gradients/Palette3/T_Oviraptor_palette3_RedLayer.uasset",
+    "../../../TheIsle/Content/TheIsle/Characters/Dinosaurs/Pachycephalosaurus/Textures/Gradients/Palette3/T_Pachycephalosaurus_palette3_BlueLayer.uasset",
+    "../../../TheIsle/Content/TheIsle/Characters/Dinosaurs/Pachycephalosaurus/Textures/Gradients/Palette3/T_Pachycephalosaurus_palette3_ClawsColor.uasset",
+    "../../../TheIsle/Content/TheIsle/Characters/Dinosaurs/Pachycephalosaurus/Textures/Gradients/Palette3/T_Pachycephalosaurus_palette3_CyanLayer.uasset",
+    "../../../TheIsle/Content/TheIsle/Characters/Dinosaurs/Pachycephalosaurus/Textures/Gradients/Palette3/T_Pachycephalosaurus_palette3_greenLayer.uasset",
+    "../../../TheIsle/Content/TheIsle/Characters/Dinosaurs/Pachycephalosaurus/Textures/Gradients/Palette3/T_Pachycephalosaurus_palette3_MagentaLayer.uasset",
+    "../../../TheIsle/Content/TheIsle/Characters/Dinosaurs/Pachycephalosaurus/Textures/Gradients/Palette3/T_Pachycephalosaurus_palette3_RedLayer.uasset",
+    "../../../TheIsle/Content/TheIsle/Characters/Dinosaurs/Pteranodon/Textures/Gradients/Palette3/T_Pteranodon_palette3_BlueLayer.uasset",
+    "../../../TheIsle/Content/TheIsle/Characters/Dinosaurs/Pteranodon/Textures/Gradients/Palette3/T_Pteranodon_palette3_CyanLayer.uasset",
+    "../../../TheIsle/Content/TheIsle/Characters/Dinosaurs/Pteranodon/Textures/Gradients/Palette3/T_Pteranodon_palette3_GreenLayer.uasset",
+    "../../../TheIsle/Content/TheIsle/Characters/Dinosaurs/Pteranodon/Textures/Gradients/Palette3/T_Pteranodon_palette3_MagentaLayer.uasset",
+    "../../../TheIsle/Content/TheIsle/Characters/Dinosaurs/Pteranodon/Textures/Gradients/Palette3/T_Pteranodon_palette3_RedLayer.uasset",
+    "../../../TheIsle/Content/TheIsle/Characters/Dinosaurs/Stegosaurus/Textures/Gradients/Palette5/T_Stegosaurus_palette2_BlueLayer.uasset",
+    "../../../TheIsle/Content/TheIsle/Characters/Dinosaurs/Stegosaurus/Textures/Gradients/Palette5/T_Stegosaurus_palette2_CyanLayer.uasset",
+    "../../../TheIsle/Content/TheIsle/Characters/Dinosaurs/Stegosaurus/Textures/Gradients/Palette5/T_Stegosaurus_palette2_GreenLayer.uasset",
+    "../../../TheIsle/Content/TheIsle/Characters/Dinosaurs/Stegosaurus/Textures/Gradients/Palette5/T_Stegosaurus_palette2_MagentaLayer.uasset",
+    "../../../TheIsle/Content/TheIsle/Characters/Dinosaurs/Stegosaurus/Textures/Gradients/Palette5/T_Stegosaurus_palette2_RedLayer.uasset",
+    "../../../TheIsle/Content/TheIsle/Characters/Dinosaurs/Tenontosaurus/Textures/Gradients/Palette3/T_Tenontosaurus_palette3_BlueLayer.uasset",
+    "../../../TheIsle/Content/TheIsle/Characters/Dinosaurs/Tenontosaurus/Textures/Gradients/Palette3/T_Tenontosaurus_palette3_cyanLayer.uasset",
+    "../../../TheIsle/Content/TheIsle/Characters/Dinosaurs/Tenontosaurus/Textures/Gradients/Palette3/T_Tenontosaurus_palette3_GreenLayer.uasset",
+    "../../../TheIsle/Content/TheIsle/Characters/Dinosaurs/Tenontosaurus/Textures/Gradients/Palette3/T_Tenontosaurus_palette3_MagentaLayer.uasset",
+    "../../../TheIsle/Content/TheIsle/Characters/Dinosaurs/Tenontosaurus/Textures/Gradients/Palette3/T_Tenontosaurus_palette3_RedLayer.uasset",
+    "../../../TheIsle/Content/TheIsle/Characters/Dinosaurs/Tenontosaurus/Textures/Gradients/Palette4/T_Tenontosaurus_palette4_BlueLayer.uasset",
+    "../../../TheIsle/Content/TheIsle/Characters/Dinosaurs/Tenontosaurus/Textures/Gradients/Palette4/T_Tenontosaurus_palette4_CyanLayer.uasset",
+    "../../../TheIsle/Content/TheIsle/Characters/Dinosaurs/Tenontosaurus/Textures/Gradients/Palette4/T_Tenontosaurus_palette4_GreenLayer.uasset",
+    "../../../TheIsle/Content/TheIsle/Characters/Dinosaurs/Tenontosaurus/Textures/Gradients/Palette4/T_Tenontosaurus_palette4_MagentaLayer.uasset",
+    "../../../TheIsle/Content/TheIsle/Characters/Dinosaurs/Tenontosaurus/Textures/Gradients/Palette4/T_Tenontosaurus_palette4_RedLayer.uasset",
+    "../../../TheIsle/Content/TheIsle/Characters/Dinosaurs/Tenontosaurus/Textures/Gradients/Palette5_simple/T_Tenontosaurus_palette5_CyanLayer.uasset",
+    "../../../TheIsle/Content/TheIsle/Characters/Dinosaurs/Tenontosaurus/Textures/Gradients/Palette5_simple/T_Tenontosaurus_palette5_GreenLayer.uasset",
+    "../../../TheIsle/Content/TheIsle/Characters/Dinosaurs/Tenontosaurus/Textures/Tenontosaurus_Simple_Test_1.uasset",
+    "../../../TheIsle/Content/TheIsle/Characters/Dinosaurs/Triceratops/Textures/Gradients/Palette7/T_Triceratops_palette3_BlueLayer.uasset",
+    "../../../TheIsle/Content/TheIsle/Characters/Dinosaurs/Triceratops/Textures/Gradients/Palette7/T_Triceratops_palette3_CyanLayer.uasset",
+    "../../../TheIsle/Content/TheIsle/Characters/Dinosaurs/Triceratops/Textures/Gradients/Palette7/T_Triceratops_palette3_GreenLayer.uasset",
+    "../../../TheIsle/Content/TheIsle/Characters/Dinosaurs/Triceratops/Textures/Gradients/Palette7/T_Triceratops_palette3_MagentaLayer.uasset",
+    "../../../TheIsle/Content/TheIsle/Characters/Dinosaurs/Triceratops/Textures/Gradients/Palette7/T_Triceratops_palette3_RedLayer.uasset",
+    "../../../TheIsle/Content/TheIsle/Characters/Dinosaurs/Troodon/Textures/Gradients/Palette3/T_Troodon_palette3_BlueLayer.uasset",
+    "../../../TheIsle/Content/TheIsle/Characters/Dinosaurs/Troodon/Textures/Gradients/Palette3/T_Troodon_palette3_ClawsColor.uasset",
+    "../../../TheIsle/Content/TheIsle/Characters/Dinosaurs/Troodon/Textures/Gradients/Palette3/T_Troodon_palette3_CyanLayer.uasset",
+    "../../../TheIsle/Content/TheIsle/Characters/Dinosaurs/Troodon/Textures/Gradients/Palette3/T_Troodon_palette3_GreenLayer.uasset",
+    "../../../TheIsle/Content/TheIsle/Characters/Dinosaurs/Troodon/Textures/Gradients/Palette3/T_Troodon_palette3_MagentaLayer.uasset",
+    "../../../TheIsle/Content/TheIsle/Characters/Dinosaurs/Troodon/Textures/Gradients/Palette3/T_Troodon_palette3_RedLayer.uasset",
+    "../../../TheIsle/Content/TheIsle/Characters/Dinosaurs/Troodon/Textures/Gradients/Palette4/T_Troodon_palette3_BlueLayer.uasset",
+    "../../../TheIsle/Content/TheIsle/Characters/Dinosaurs/Troodon/Textures/Gradients/Palette4/T_Troodon_palette3_CyanLayer.uasset",
+    "../../../TheIsle/Content/TheIsle/Characters/Dinosaurs/Troodon/Textures/Gradients/Palette4/T_Troodon_palette3_GreenLayer.uasset",
+    "../../../TheIsle/Content/TheIsle/Characters/Dinosaurs/Troodon/Textures/Gradients/Palette4/T_Troodon_palette3_MagentaLayer.uasset",
+    "../../../TheIsle/Content/TheIsle/Characters/Dinosaurs/Troodon/Textures/Gradients/Palette4/T_Troodon_palette3_RedLayer.uasset",
+    "../../../TheIsle/Content/TheIsle/Characters/Dinosaurs/Tyrannosaurus/Textures/Gradients/Palette6/T_Tyrannosaurus_palette3_BlueLayer.uasset",
+    "../../../TheIsle/Content/TheIsle/Characters/Dinosaurs/Tyrannosaurus/Textures/Gradients/Palette6/T_Tyrannosaurus_palette3_ClawsColor.uasset",
+    "../../../TheIsle/Content/TheIsle/Characters/Dinosaurs/Tyrannosaurus/Textures/Gradients/Palette6/T_Tyrannosaurus_palette3_CyanLayer.uasset",
+    "../../../TheIsle/Content/TheIsle/Characters/Dinosaurs/Tyrannosaurus/Textures/Gradients/Palette6/T_Tyrannosaurus_palette3_GreenLayer.uasset",
+    "../../../TheIsle/Content/TheIsle/Characters/Dinosaurs/Tyrannosaurus/Textures/Gradients/Palette6/T_Tyrannosaurus_palette3_MagentaLayer.uasset",
+    "../../../TheIsle/Content/TheIsle/Characters/Dinosaurs/Tyrannosaurus/Textures/Gradients/Palette6/T_Tyrannosaurus_palette3_MouthColour.uasset",
+    "../../../TheIsle/Content/TheIsle/Characters/Dinosaurs/Tyrannosaurus/Textures/Gradients/Palette6/T_Tyrannosaurus_palette3_RedLayer.uasset"
+  ],
+  "removed": [
+    "../../../TheIsle/Content/TheIsle/Characters/Dinosaurs/Austroraptor/Textures/Gradients/Palette3Heron/T_Austroraptor_paletteHeron_BlueLayer.uasset",
+    "../../../TheIsle/Content/TheIsle/Characters/Dinosaurs/Austroraptor/Textures/Gradients/Palette3Heron/T_Austroraptor_paletteHeron_ClawColor.uasset",
+    "../../../TheIsle/Content/TheIsle/Characters/Dinosaurs/Austroraptor/Textures/Gradients/Palette3Heron/T_Austroraptor_paletteHeron_CyanLayer.uasset",
+    "../../../TheIsle/Content/TheIsle/Characters/Dinosaurs/Austroraptor/Textures/Gradients/Palette3Heron/T_Austroraptor_paletteHeron_GreenLayer.uasset",
+    "../../../TheIsle/Content/TheIsle/Characters/Dinosaurs/Austroraptor/Textures/Gradients/Palette3Heron/T_Austroraptor_paletteHeron_MagentaLayer.uasset",
+    "../../../TheIsle/Content/TheIsle/Characters/Dinosaurs/Austroraptor/Textures/Gradients/Palette3Heron/T_Austroraptor_paletteHeron_MouthColor.uasset",
+    "../../../TheIsle/Content/TheIsle/Characters/Dinosaurs/Austroraptor/Textures/Gradients/Palette3Heron/T_Austroraptor_paletteHeron_RedLayer.uasset",
+    "../../../TheIsle/Content/TheIsle/Characters/Dinosaurs/Avaceratops/Textures/T_Avaceratops_Adult_Pattern_1.uasset",
+    "../../../TheIsle/Content/TheIsle/Characters/Dinosaurs/Avaceratops/Textures/T_Avaceratops_Hatchling_Pattern.uasset",
+    "../../../TheIsle/Content/TheIsle/Characters/Dinosaurs/Avaceratops/Textures/T_Avaceratops_Juvenile_Pattern.uasset",
+    "../../../TheIsle/Content/TheIsle/Characters/Dinosaurs/Avaceratops/Textures/T_Avaceratops_Mask_RAC.uasset",
+    "../../../TheIsle/Content/TheIsle/Characters/Dinosaurs/Avaceratops/Textures/T_Avaceratops_Mask_TMC.uasset",
+    "../../../TheIsle/Content/TheIsle/Characters/Dinosaurs/Avaceratops/Textures/T_Avaceratops_Normal.uasset",
+    "../../../TheIsle/Content/TheIsle/Characters/Dinosaurs/Baryonyx/Textures/Gradients/Palette1/T_Baryonyx_palette1_BlueLayer.uasset",
+    "../../../TheIsle/Content/TheIsle/Characters/Dinosaurs/Baryonyx/Textures/Gradients/Palette1/T_Baryonyx_palette1_CyanLayer.uasset",
+    "../../../TheIsle/Content/TheIsle/Characters/Dinosaurs/Baryonyx/Textures/Gradients/Palette1/T_Baryonyx_palette1_GreenLayer.uasset",
+    "../../../TheIsle/Content/TheIsle/Characters/Dinosaurs/Baryonyx/Textures/Gradients/Palette1/T_Baryonyx_palette1_MagentaLayer.uasset",
+    "../../../TheIsle/Content/TheIsle/Characters/Dinosaurs/Baryonyx/Textures/Gradients/Palette1/T_Baryonyx_palette1_RedLayer.uasset",
+    "../../../TheIsle/Content/TheIsle/Characters/Dinosaurs/Baryonyx/Textures/Gradients/Palette2/T_Baryonyx_palette2_BlueLayer.uasset",
+    "../../../TheIsle/Content/TheIsle/Characters/Dinosaurs/Baryonyx/Textures/Gradients/Palette2/T_Baryonyx_palette2_CyanLayer.uasset",
+    "../../../TheIsle/Content/TheIsle/Characters/Dinosaurs/Baryonyx/Textures/Gradients/Palette2/T_Baryonyx_palette2_GreenLayer.uasset",
+    "../../../TheIsle/Content/TheIsle/Characters/Dinosaurs/Baryonyx/Textures/Gradients/Palette2/T_Baryonyx_palette2_MagentaLayer.uasset",
+    "../../../TheIsle/Content/TheIsle/Characters/Dinosaurs/Baryonyx/Textures/Gradients/Palette2/T_Baryonyx_palette2_RedLayer.uasset",
+    "../../../TheIsle/Content/TheIsle/Characters/Dinosaurs/Baryonyx/Textures/Gradients/Palette4Royal/T_Baryonyx_palette4_Royal_BlueLayer.uasset",
+    "../../../TheIsle/Content/TheIsle/Characters/Dinosaurs/Baryonyx/Textures/Gradients/Palette4Royal/T_Baryonyx_palette4_Royal_CyanLayer.uasset",
+    "../../../TheIsle/Content/TheIsle/Characters/Dinosaurs/Baryonyx/Textures/Gradients/Palette4Royal/T_Baryonyx_palette4_Royal_GreenLayer.uasset",
+    "../../../TheIsle/Content/TheIsle/Characters/Dinosaurs/Baryonyx/Textures/Gradients/Palette4Royal/T_Baryonyx_palette4_Royal_MagentaLayer.uasset",
+    "../../../TheIsle/Content/TheIsle/Characters/Dinosaurs/Baryonyx/Textures/Gradients/Palette4Royal/T_Baryonyx_palette4_Royal_MouthColor.uasset",
+    "../../../TheIsle/Content/TheIsle/Characters/Dinosaurs/Baryonyx/Textures/Gradients/Palette4Royal/T_Baryonyx_palette4_Royal_RedLayer.uasset",
+    "../../../TheIsle/Content/TheIsle/Characters/Dinosaurs/Baryonyx/Textures/Gradients/Palette5Brindle/T_Baryonyx_palette5_Brindle_BlueLayer.uasset",
+    "../../../TheIsle/Content/TheIsle/Characters/Dinosaurs/Baryonyx/Textures/Gradients/Palette5Brindle/T_Baryonyx_palette5_Brindle_CyanLayer.uasset",
+    "../../../TheIsle/Content/TheIsle/Characters/Dinosaurs/Baryonyx/Textures/Gradients/Palette5Brindle/T_Baryonyx_palette5_Brindle_GreenLayer.uasset",
+    "../../../TheIsle/Content/TheIsle/Characters/Dinosaurs/Baryonyx/Textures/Gradients/Palette5Brindle/T_Baryonyx_palette5_Brindle_MagentaLayer.uasset",
+    "../../../TheIsle/Content/TheIsle/Characters/Dinosaurs/Baryonyx/Textures/Gradients/Palette5Brindle/T_Baryonyx_palette5_Brindle_MouthColor.uasset",
+    "../../../TheIsle/Content/TheIsle/Characters/Dinosaurs/Baryonyx/Textures/Gradients/Palette5Brindle/T_Baryonyx_palette5_Brindle_RedLayer.uasset",
+    "../../../TheIsle/Content/TheIsle/Characters/Dinosaurs/Baryonyx/Textures/T_Baryonyx_Adult_Pattern_2.uasset",
+    "../../../TheIsle/Content/TheIsle/Characters/Dinosaurs/Baryonyx/Textures/T_Baryonyx_Adult_Pattern_3.uasset",
+    "../../../TheIsle/Content/TheIsle/Characters/Dinosaurs/Baryonyx/Textures/T_Baryonyx_Adult_Pattern_4_Royal.uasset",
+    "../../../TheIsle/Content/TheIsle/Characters/Dinosaurs/Baryonyx/Textures/T_Baryonyx_Adult_Pattern_5_Brindle.uasset",
+    "../../../TheIsle/Content/TheIsle/Characters/Dinosaurs/Camarasaurus/Textures/T_Camarasaurus_Adult_Normal.uasset",
+    "../../../TheIsle/Content/TheIsle/Characters/Dinosaurs/Camarasaurus/Textures/T_Camarasaurus_Adult_Pattern_1.uasset",
+    "../../../TheIsle/Content/TheIsle/Characters/Dinosaurs/Camarasaurus/Textures/T_Camarasaurus_Hatchling_Pattern.uasset",
+    "../../../TheIsle/Content/TheIsle/Characters/Dinosaurs/Camarasaurus/Textures/T_Camarasaurus_Juvenile_Pattern.uasset",
+    "../../../TheIsle/Content/TheIsle/Characters/Dinosaurs/Camarasaurus/Textures/T_Camarasaurus_Mask_RAC.uasset",
+    "../../../TheIsle/Content/TheIsle/Characters/Dinosaurs/Camarasaurus/Textures/T_Camarasaurus_Mask_TMC.uasset",
+    "../../../TheIsle/Content/TheIsle/Characters/Dinosaurs/Camarasaurus/Textures/T_Camarasaurus_Mask_VFX.uasset",
+    "../../../TheIsle/Content/TheIsle/Characters/Dinosaurs/Herrerasaurus/Textures/Gradients/PaletteOcelot/T_Herrerasaurus_paletteOcelot_BlueLayer.uasset",
+    "../../../TheIsle/Content/TheIsle/Characters/Dinosaurs/Herrerasaurus/Textures/Gradients/PaletteOcelot/T_Herrerasaurus_paletteOcelot_CyanLayer.uasset",
+    "../../../TheIsle/Content/TheIsle/Characters/Dinosaurs/Herrerasaurus/Textures/Gradients/PaletteOcelot/T_Herrerasaurus_paletteOcelot_GreenLayer.uasset",
+    "../../../TheIsle/Content/TheIsle/Characters/Dinosaurs/Herrerasaurus/Textures/Gradients/PaletteOcelot/T_Herrerasaurus_paletteOcelot_MagentaLayer.uasset",
+    "../../../TheIsle/Content/TheIsle/Characters/Dinosaurs/Herrerasaurus/Textures/Gradients/PaletteOcelot/T_Herrerasaurus_paletteOcelot_MouthColor.uasset",
+    "../../../TheIsle/Content/TheIsle/Characters/Dinosaurs/Herrerasaurus/Textures/Gradients/PaletteOcelot/T_Herrerasaurus_paletteOcelot_RedLayer.uasset"
+  ],
+  "source_catalog_sha256": "bff21b2a52d7123d83c36168b8b3dbf22219a0bbb23a3a2ff10f272d086d88bc"
+}

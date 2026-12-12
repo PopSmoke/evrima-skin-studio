@@ -1,0 +1,56 @@
+EVRIMA SKIN STUDIO   /   1.14.0 PREVIEW
+
+Idle Edition  |  Windows x64  |  Created by Pops
+
+1. Extract the complete ZIP or use the offline update with an extracted
+   1.13.0 Preview. Open the new EvrimaSkinStudio-1.14.0-preview folder.
+2. Double-click Open-Skin-Studio.cmd. The package includes its own runtime.
+3. Press Ctrl+K to browse dinosaurs. Select a species, press Enter and
+   choose a pattern. Drag to turn the model. Scroll to zoom.
+4. Click the model to see the colors affecting a spot. Choose a swatch
+   to edit it. Under Colors, try a harmony or create a palette from a
+   picture. Ctrl+Z undoes an edit. Ctrl+H opens History.
+5. Press F4 for Scene. Try Sunlit glade and Clearing 3D. Drag to orbit.
+   View > Orbit quality adjusts detail while you drag. Try Fast on a
+   wide display, Balanced for daily use or Full for close inspection.
+   Press F11 for full screen. B cycles backdrops and Shift+B goes back.
+   G toggles Check on gray. R toggles the color reference strip.
+   The strip stays out of saved images. H shows the other controls.
+6. In Tools > Compare versions, choose a saved snapshot or open a
+   second project. Transfer colors copies selected regions into your
+   current design. Locked colors stay in place. Undo reverses the edit.
+7. Open Scene > Cinematic still. Choose Browse presets to preview
+   six built-in compositions on your current design or choose a folder
+   of saved shots. Apply a preset, adjust the crop and save a PNG.
+   Contact sheet compares designs. Turntable exports a rotating WebP.
+8. Choose Save project to keep the editable design. Export skin offers
+   compact color JSON and a PNG skin card. File > Save studio setup
+   stores the scene, lights and camera separately.
+9. In Library, use Transfer colors to borrow regions from a selected
+   design. Choose Batch render to export individual PNGs for filtered
+   designs across all pages. Review the list before rendering. For 2 to
+   12 designs, check Contact sheet to also save a labeled comparison.
+10. Save library keeps your designs and notes. File > Workspace
+    settings can remember the camera slots, lighting and layout.
+    Use Save set in History to keep named snapshots for later.
+
+Read Documentation\WHAT IS NEW.txt for the 1.14.0 workflows.
+Documentation\TECHNICAL NOTES.txt explains ZIP and file verification.
+
+F1 opens help. Ctrl+F searches help topics. Right-click a color name to
+copy, paste, swap or reset its color. Use Tools for Experiment Lab, design
+comparisons, workspace preferences and optional draft recovery.
+
+Store your projects and library outside this folder. Earlier Studio versions
+can stay alongside this one. Open a project in this preview and save to a
+new filename to keep both copies.
+
+This unsigned offline preview needs Windows x64 with OpenGL support. No
+administrator rights or online account are required. If it will not start,
+run Documentation\Verify-Installation.cmd. For startup errors check
+%LOCALAPPDATA%\EvrimaSkinStudio\startup-error.txt or
+app\studio\editor\last-error.txt.
+
+Game lighting and some patterns can differ from Studio. This is an
+independent tool for The Isle. Original assets belong to their respective
+owners. See Documentation for credits, license notices and preview limits.

@@ -1,0 +1,303 @@
+EVRIMA SKIN STUDIO   /   PACKAGE GUIDE
+
+1.14.0 collections and presets
+
+studio_presets.py supplies fresh settings to the browser and batch
+renderer. Keep the six shots valid against studio_composition.py and
+keep the preset count in app/version.json current. In studio_browser.py,
+test an empty folder, invalid files, a file removed after scanning,
+search, page changes, a second folder and closure during preview.
+
+skin_library_ui.py determines the selected design and matching rows.
+Exercise active filters, sort order, visibility across pages and pending
+metadata edits. Test color transfer from a different species with locked
+regions. Check the destination project, original library and Undo history
+after applying and after cancelling.
+
+In studio_batch.py, confirm the output of a single job matches the
+same composition opened on that design in Cinematic still. Run material
+work on the editor worker. Keep Tk and OpenGL operations on the UI thread.
+Check completion, exceptions, mid-run cancellation, retry and button state.
+
+Test studio_batch_files.py with duplicate titles, case differences, long
+Unicode names, reserved Windows device names and existing output files.
+Repeat with a second writer taking a target after the filename preview.
+Keep previous files intact and remove incomplete temporary outputs.
+
+Before sharing a build, compare the package manifest with the intended
+change list. Regenerate RUNTIME-INVENTORY.json if any runtime binary
+or dependency notice changes. Check THIRD-PARTY-NOTICES.txt against the
+actual files. Review content permissions and third-party distribution
+terms, check different drivers and screen scaling, and verify any signing
+process separately. Keep signing material outside the application folder.
+
+Build both ZIPs from the same verified tree. Keep release dates fixed
+in archive metadata. Verify the final hashes after packaging and preserve
+each ZIP with its matching .sha256 file. If an archive changes, regenerate
+the checksum and test another fresh installation.
+
+1.13.0 compositions, color transfer and motion
+
+studio_composition.py defines the saved shot. Keep accepted JSON fields
+explicit. Reject unknown scenes, personal pictures and invalid numbers
+before changing the held shot. Preserve the absence of local paths and
+design data. In studio_cinema.py, test save, close, reopen and export
+on a fresh editor. Compare decoded PNG pixels for the same design, stage
+and graphics driver. Change species and check the pose and framing.
+Exit the photo tool and compare the editor, camera and lights with
+their initial state.
+
+studio_sheet.py applies one composition to the current design and named
+snapshots. Test a single selection, a full sheet, long labels and mixed
+species. Check cancellation, refusal to overwrite active project files
+and existing output preservation on failure. Run these tests in a
+temporary directory. Keep local pictures out of the release folder.
+
+studio_compare.py owns sources for the comparison window. In
+studio_transfer.py, test a project with negative, tiny and high color
+values and distinct alpha. Preserve unselected regions and locks.
+Check both alpha modes, fixed eyes and default eyes. Confirm one Undo
+returns the exact destination document after a cross-species transfer.
+Verify that closing a comparison leaves imported source files intact.
+
+Test studio_motion.py with Fast, Balanced and Full in an ordinary and
+an ultrawide window. Record viewport dimensions and median and 90th
+percentile times for the same pointer path after warming the cache.
+Check that rapid release, interrupted movement and export during drag
+all yield native frames. Exercise old preferences without a quality
+setting and verify that workspace opt-out still removes saved settings.
+
+1.12.0 editing and presentation
+
+Clearing 3D and Sunlit glade share scenes/clearing.npz. Changes to
+placement or lighting live in studio_clearing.py. Regenerate each
+affected tile from the corresponding stage with the model hidden.
+Check that both WebP tiles display the correct scene and carry no
+source metadata. Keep the scene archive free of source paths.
+
+Test the complete drag cycle in regular and full screen. Check an
+odd viewport width and an ultrawide size. Verify the settled frame
+against a direct render at the final camera angle. Confirm a click
+still finds the right region after dragging, including on gray. Test
+releasing the pointer, pausing mid-drag, changing scenes and exiting.
+Toggle the color reference strip in studio_photo.py. Save a portrait
+with the strip on and off. The two pictures should be identical for
+the same pose, camera, lighting and scene.
+
+studio_compare.py reads history and checkpoint documents. Keep exact
+channel values separate from swatch display colors. Compare designs
+on different species. Verify that cancellation leaves the document
+unchanged and restoring a design can be undone in one step.
+
+studio_cinema.py keeps composition and effects local to the photo.
+Test every output shape. Save the same composition with the grid on
+and off and compare decoded pixels. Keep framing guides and personal
+paths out of PNGs. Test cancellation and active project protection.
+
+1.11.0 editor and rendering modules
+
+studio_recent.py manages shortcuts. Keep file paths out of setups,
+skin exports and default preferences. Verify the second opt-in and
+test relocation and list clearing with a temporary workspace.
+
+Test studio_harmony.py at original, fractional and full strength.
+Preserve the stored alpha, locked slots and out-of-range values.
+Test skin_library_ui.py against a filtered collection with a hidden
+member. Reopen the export and verify that unrelated designs and
+memberships are absent. Keep personal libraries outside release trees.
+
+studio_clearing.py loads the scene from scenes/clearing.npz. Ship
+numeric data only. Check each nested array for unexpected names,
+nonfinite values, object data, development paths and trailing content.
+Test the camera at front, side, rear and elevated angles. Keep the
+dinosaur as the subject of color inspection.
+
+studio_antialias.py handles optional smoothing. Keep measurement data,
+model selection and transparent coverage independent of the presentation
+filter. studio_angles.py reports outline contrast at eight angles.
+Recheck the held pose and original camera after closing a preview.
+
+studio_turntable.py produces animation and a contact sheet. Check
+success, cancellation and early close. Keep generated images, working
+frames and any personal background out of release packages.
+The incremental encoder uses Pillow's private _webp interface. Test the
+encoder before updating Pillow. Verify that the loop decodes as multiple
+frames and that its playback duration matches the selected number of
+seconds. Check that cancelling an export preserves an existing file.
+
+studio_history.py connects design history and named checkpoints.
+Keep projects, checkpoint sets and application settings separate.
+Test restoring a snapshot across species and returning with Undo.
+In skin_compare_ui.py, keep a snapshot label separate from the original
+project title when importing a saved set. Test both names on reload.
+
+mesh_renderer.py computes vertex normals for the current pose. Preserve
+the order in which face contributions are added. Compare the original
+and optimized render with the same pose, lighting and camera before
+changing the accumulation algorithm.
+
+1.10.0 editor modules
+
+studio_species.py uses species.webp, a 5 by 6 sheet of 220 by 100 pixel
+transparent thumbnails. Regenerate in sorted species order after catalog
+changes. Verify all occupied cells contain visible alpha and all unused
+cells are empty. Ship no paths, source metadata or generation scripts.
+
+studio_reference.py generates colors from a local photo. Keep reference
+pixels and filenames out of projects, preferences and setup files.
+studio_portrait.py previews the fitted image. Keep display scaling
+separate from the full export image and exclude overlay controls.
+
+studio_setups.py handles portable setup files. Validate all values
+before modifying the active camera, lighting or scene. A one-step setup
+return is separate from design Undo. skin_workflow.py manages local
+preferences, which can include a private export folder. Never include
+workspace-preferences.json in a release or a portable setup.
+
+skin_library.py stores memberships in the optional top-level collections
+map keyed by entry ID. Keep notes and IDs intact when renaming or moving.
+Test a library from 1.9.0 and one with named collections. The 1.9.0
+reader accepts the original design rows but omits the membership map
+when saving. Keep a separate copy when working with the older editor.
+
+1.9.0 editor modules
+
+Keep the active document separate from temporary camera, lighting and
+layout controls. studio_workspace.py owns the divider and pattern strip.
+studio_inspect.py identifies regions under the pointer. studio_inspector.py
+measures silhouette contrast. Keep their user controls distinct.
+
+studio_harmony.py previews coordinated colors. Commit a selected palette
+through the ordinary document history and preserve locked channels and
+exact alpha. studio_photo.py handles camera controls and photography.
+Check keyboard focus and restoration of editor controls when exiting
+full screen. studio_lights.py exposes the lighting controls.
+
+studio_features.py connects these controls after the workspace exists.
+Keep depth data from the main viewport separate from temporary renders.
+Only the main frame should replace the mask used for model clicks.
+The inspector reads depth immediately after drawing its held frame.
+
+studio_gallery.py groups duplicate designs before filtering. Match
+exact values, including alpha and negative channels. Keep row identity
+and notes separate from the matching criteria. skin_library_ui.py
+owns the filter and leaves the collection unchanged when it is toggled.
+
+Scene rendering
+
+studio_scene.py reads OpenGL depth immediately after the model pass.
+Keep GL_PACK_ALIGNMENT at one for odd viewport widths. Never infer a
+silhouette from the RGB clear color. The depth pass preserves dark skin
+pixels. Use the uncomposited model for color tests and thumbnails.
+The preview, live picker, original comparison and exports use Scene.render.
+
+studio_scene_ui.py controls the scene independently of design history.
+Each change invalidates the display cache and schedules a redraw. A
+single full-size woodland backdrop and a session photo can be resident.
+Portrait renders bypass cache writes. Keep personal photos, paths and
+source metadata out of preferences and export labels.
+
+app/studio/editor/scenes contains three WebP stills, their small tiles,
+the two 3D stage tiles and the shared scene archive.
+When replacing a landscape, update its thumbnail and digest in PLATES.
+Check-Editor.cmd checks a forest view, gray comparison and cutout in
+memory. Repeat the odd-width and large export tests after renderer changes.
+
+Open-Skin-Studio.cmd starts app/launch.py using the bundled Windows runtime.
+app/version.json records the release and catalog versions.
+
+app/studio/editor      Editor, documents, experiments, palettes and idles
+app/studio/rendering   Mesh, lighting, camera and material support
+app/studio/assets      Catalog resources and texture inputs
+app/studio/models      Model geometry and growth shapes
+app/studio/textures    Full-resolution source images
+app/studio/patterns    Additional pattern assets
+app/kernels            Specialized color calculations
+runtime                Python and third-party libraries with their licenses
+
+Editing and rendering
+The main window owns Tk and the OpenGL context. A single background worker
+prepares materials. Each request receives a generation number so that older
+results cannot replace newer edits. The same worker serves comparison and
+pattern tools. Keep cached texture arrays read-only and copy before editing.
+
+skin_preview_cache.py retains a bounded set of sampled tiles. A tile key
+includes source identity, output size, row offset and any transformed
+coordinates. Sampling a new variation must never reuse a different noise
+scale. A model change releases the previous working set. Per-source limits
+are separate from GPU memory and the currently displayed frame.
+
+Compatibility and checks
+Use paths relative to the application root in the asset catalog. Preserve
+the project format identifier and the distinction between verified patterns
+and manual previews. The release manifest lists SHA-256 checksums and sizes
+for shipped files except the manifest itself. Keep user designs outside the
+application folder. See VALIDATION.txt for the release checks.
+
+Run Verify-Installation.cmd from Documentation to check the extracted files.
+It reports modified files without altering your settings or saved work.
+The manifest checks consistency. It is not a digital signature.
+
+Workspace and overlays
+studio_workspace.py owns layout, controls, temporary locks and quick palettes.
+Route changes through SkinEditor.commit to preserve validation and history.
+studio_inspect.py holds one displayed frame while testing color regions or
+comparing with defaults. It draws overlays on copies. An inspection must end
+on view changes to avoid stale pixel coordinates. Equal texture resolution
+for both probes avoids false matches along texture edges.
+
+PatternStrip makes one thumbnail at a time. Only the serial worker may use
+the secondary material cache. Its 36 MiB tile budget is independent of the
+main editor's sampled tiles. Release both sets when switching species.
+Keep renderer calls on the Tk thread.
+
+Picker and preview lifetime
+
+studio_color.py starts with a copy of the working document. The active
+preview must never become editor.image. Apply commits once through the
+editor. Cancel restores the previously held frame. Avoid conversion through
+hex when copying exact numbers. studio_regions.py is the shortcut menu.
+
+studio_preview.py allows one in-flight job and the most recent request.
+Intermediate 256 px updates are valid only inside the same drag on one
+held frame. Reset, invalid input, cancellation and resizing invalidate
+stale work. The last frame uses the selected detail. Full-resolution picker
+edits reuse the editor's immutable texture samples. Other previews use the
+secondary cache, even when they show the same species. Never move Tk or
+OpenGL calls into a material worker.
+
+Use studio_bindings.watch to remove variable traces when their owner is
+destroyed. An outstanding Tcl callback can retain an entire window and its
+images. Break bound-method references on close and keep worker closures
+free of widgets. Closing a dialog may leave an already running bake, whose
+result must no longer reach the window. An iconic window skips idle frames.
+
+Supporting tools
+
+studio_gallery.py renders the current library page first and limits cached
+images to 18. Its keys include the model and color settings. Renames, tags
+and favorite edits do not invalidate a thumbnail. The saved library stays
+metadata-only. studio_palettes.py separates historical reference images
+from current-model renders. studio_lab.py draws the results strip and the
+selected candidate. Experiment settings remain in the workflow modules.
+
+studio_theme.py scopes styles to supporting windows. studio_export.py
+renders cards from the last successful design pose, using fresh framing.
+Only the public design labels and sRGB swatches belong on a card. Leave
+source paths, notes and project file contents out of the PNG.
+
+For another preview, update the application version, window title,
+release notes and file checks together. Rebuild in a clean folder, compare
+the ship list against the previous manifest, then verify the archive and
+a separate test installation. Never bundle saved user preferences, drafts,
+local run logs or an existing user's skin collection.
+
+Local checks
+
+Documentation\Verify-Installation.cmd verifies the file list and hashes.
+Documentation\Check-Editor.cmd runs an independent graphics check using a
+temporary in-memory design. It exercises editing, comparison and export
+without reading your projects or writing a test file. Pass --catalog to
+also render every pattern thumbnail, or --quiet to skip the final pause.
+This may take several minutes on a slower computer. The checks use the
+bundled runtime and need a Windows desktop with working OpenGL.

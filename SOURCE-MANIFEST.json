@@ -1,374 +1,564 @@
 {
   "format": "skin-studio-source-1",
-  "version": "1.4.1",
+  "version": "1.14.0-preview",
   "edition": "Idle Edition",
-  "release_archive": "Evrima-Skin-Studio-Idle-1.4.1.zip",
-  "release_sha256": "088a3e40c4d243088c020618a760b0f202cf9de8367c96a3ed906f57a3f99e57",
+  "release_archive": "EvrimaSkinStudio-1.14.0-preview.zip",
+  "release_sha256": "4e3f76777de45d0d1d9290fc7f2c02e3280c04157a81f1207c0289cc0b48b817",
   "files": [
     {
-      "file": "app/outputs/AssetDecode/morph-coverage.json",
-      "bytes": 19780,
-      "sha256": "f8ff53e4e7dedfb3fe3a6c886ced79cb232c762220f984f7571c67213c310e3a"
+      "file": "Documentation/COLOR DISCOVERY.txt",
+      "bytes": 5571,
+      "sha256": "6cb350b14af1472829b361d0e2b47fdbad782444b84e5fac7a404c3a5256f1c8"
     },
     {
-      "file": "app/outputs/EvrimaReplayViewer/blood-library.json",
-      "bytes": 1050,
-      "sha256": "846cf2aea44aadf91a2fbfb2074aa56ef6390a304b782c0540a15b47a014b1cb"
-    },
-    {
-      "file": "app/outputs/EvrimaReplayViewer/carcass_morphs.py",
-      "bytes": 2220,
-      "sha256": "c452071e6e566e25cf683841d2000a61072cee60fe00c9f12c3349f40c42d414"
-    },
-    {
-      "file": "app/outputs/EvrimaReplayViewer/dinosaur-models.json",
-      "bytes": 5849,
-      "sha256": "846a8dd483662c9324f26bd363f84ebe9b76eeed5fdcf11e9b8c2cd20354a963"
-    },
-    {
-      "file": "app/outputs/EvrimaReplayViewer/dinosaur_masked_normal.glsl",
-      "bytes": 3039,
-      "sha256": "828a66f3501c6a19b14cf01e38166d844dba532194624cc73dda7b98a0b4a3e5"
-    },
-    {
-      "file": "app/outputs/EvrimaReplayViewer/dinosaur_models.py",
-      "bytes": 6366,
-      "sha256": "0fc3bb223b44953406989b6c44f93927f8e6d471fac73c05592cec1774629f4e"
-    },
-    {
-      "file": "app/outputs/EvrimaReplayViewer/dinosaur_skins.py",
-      "bytes": 15466,
-      "sha256": "8bfc5891b64791663d9aae47fa6ff4f256ed1bb0eed405e6a04b2bb9a55ba7c6"
-    },
-    {
-      "file": "app/outputs/EvrimaReplayViewer/dinosaur_surface.py",
-      "bytes": 19271,
-      "sha256": "bc6ed1ea17a4bd5e987fb0b9343e566e83f25470267a8c364c7a5d7feb7c3d8c"
-    },
-    {
-      "file": "app/outputs/EvrimaReplayViewer/dirt_road_surface.py",
-      "bytes": 6969,
-      "sha256": "5725685d686cce7d90305bc01a6e66e3b2631f68a0613f99f8e38592abf316e6"
-    },
-    {
-      "file": "app/outputs/EvrimaReplayViewer/eye-library.json",
-      "bytes": 8209,
-      "sha256": "c3b9677d673885630248b5246f9d0d2b8211fcb0cfd66dbb61d9b0b99f6a749a"
-    },
-    {
-      "file": "app/outputs/EvrimaReplayViewer/eye_color_kernel.py",
-      "bytes": 10388,
-      "sha256": "baa7a35a78274e9fcee877756d4c2e4c9576ab12c2048ebcbf7927999378a4a0"
-    },
-    {
-      "file": "app/outputs/EvrimaReplayViewer/hangar_surface.py",
-      "bytes": 6935,
-      "sha256": "01f1166ca564868684920a2d0fa9e097cf559ae87158eca951683fb86a90a7c6"
-    },
-    {
-      "file": "app/outputs/EvrimaReplayViewer/injury-library.json",
-      "bytes": 921,
-      "sha256": "74eefc346a0e7cf56edd9d62805b7a1046b9bf55567bfa878b5fc05ccc45c76f"
-    },
-    {
-      "file": "app/outputs/EvrimaReplayViewer/mesh_renderer.py",
-      "bytes": 35806,
-      "sha256": "fa1cbc5e1b2edae1bd56033b24fed152301691bfc9f5cad3e9cab2d21a554a0d"
-    },
-    {
-      "file": "app/outputs/EvrimaReplayViewer/morph_inspector.py",
-      "bytes": 10565,
-      "sha256": "924bf19d16dd064ec13acd6b09a5c7b7f63393527f24833cd8100505608939d2"
-    },
-    {
-      "file": "app/outputs/EvrimaReplayViewer/morph_library.py",
-      "bytes": 5117,
-      "sha256": "4b1e54f8a51e35c02774c8462fbb72f99eb182addaf14c43d77e1ea48d5445de"
-    },
-    {
-      "file": "app/outputs/EvrimaReplayViewer/reflectance-library.json",
-      "bytes": 2881,
-      "sha256": "988abaaf9c55688857152cf65afe052dd63de7d69ddc473ea766a63a93576995"
-    },
-    {
-      "file": "app/outputs/EvrimaReplayViewer/replay_identity.py",
-      "bytes": 8039,
-      "sha256": "d1c96850ccc50e9f3d58c93b21dafedd4abfb43ca750683d5b15f9c566f1fa8a"
-    },
-    {
-      "file": "app/outputs/EvrimaReplayViewer/replay_render.py",
-      "bytes": 9827,
-      "sha256": "75c8e92ffa78bb7a2db55424f3c33a490828a3e47683f26f5c977ee1bf07da0b"
-    },
-    {
-      "file": "app/outputs/EvrimaReplayViewer/replay_texture_filter.py",
-      "bytes": 4834,
-      "sha256": "97ea553bc95c6c475c94f2693b31a9b132cc6c367efa57fae96c576f93a9c620"
-    },
-    {
-      "file": "app/outputs/EvrimaReplayViewer/sharp_rock_surface.py",
-      "bytes": 7434,
-      "sha256": "7b4a5ed60b99700098d91b2545bf88949fd8abdde5071b327c02f191821eb832"
-    },
-    {
-      "file": "app/outputs/EvrimaReplayViewer/skin-library.json",
-      "bytes": 43693,
-      "sha256": "5388852ca03376ea202f286ff405e2db6102d659c1a0c4c3cde166cdf23bd75d"
-    },
-    {
-      "file": "app/outputs/EvrimaReplayViewer/skin_blood.glsl",
-      "bytes": 673,
-      "sha256": "47f4c45c5cbd6ff0e63c9faabc4c8e9019257cede59391e62ce625d50ce8b8bf"
-    },
-    {
-      "file": "app/outputs/EvrimaReplayViewer/skin_color_kernel.py",
-      "bytes": 11920,
-      "sha256": "fd21819411aaa713e6ed239d16676fc476745142ee191e80c11c6a28f80e9c16"
-    },
-    {
-      "file": "app/outputs/EvrimaReplayViewer/skin_injury.glsl",
-      "bytes": 821,
-      "sha256": "cd8980a5f6460b6262875d2dc0f4c4bbcaba7478a1bf76d083ccc17bdfabf6b1"
-    },
-    {
-      "file": "app/outputs/EvrimaReplayViewer/skin_normal.glsl",
-      "bytes": 2895,
-      "sha256": "43fbab8119a36a9e3078fe807acd1e0475102c9e46facebef6b6aad6bee9c694"
-    },
-    {
-      "file": "app/outputs/EvrimaReplayViewer/skin_reflectance.glsl",
-      "bytes": 216,
-      "sha256": "ac1f44b4fe560a6f3966ad3c847a3ed41a3b6dbc2f414f192cb8a8ebf5255523"
-    },
-    {
-      "file": "app/outputs/EvrimaReplayViewer/skin_wetness.glsl",
-      "bytes": 492,
-      "sha256": "719b8049c90b9944dff69899b80a9dd20fdb565ab3b41089fa1aac32202a1d96"
-    },
-    {
-      "file": "app/outputs/EvrimaReplayViewer/surface-library.json",
-      "bytes": 7720,
-      "sha256": "e031589bfbdb2b3fd5f334469cf1f542d59bd8e678b1538663de0ff34a71f66a"
-    },
-    {
-      "file": "app/outputs/EvrimaReplayViewer/terrain_mip_cache.py",
-      "bytes": 2950,
-      "sha256": "cdebc1d669ed2bb1c14c663b5fcb5560a97b46c4539c9f1591c3bae23baea039"
-    },
-    {
-      "file": "app/outputs/EvrimaReplayViewer/terrain_snow.py",
-      "bytes": 4496,
-      "sha256": "777847bdf41c8d1768ff27f7b6505042e2d75088bff542add9f26b18f67d2cbb"
-    },
-    {
-      "file": "app/outputs/EvrimaReplayViewer/water_surface.py",
-      "bytes": 7615,
-      "sha256": "698ee616e21c50a7d4aa55c4a5d19e7e749fef1b97d76f7adb9ec308c7a942c1"
-    },
-    {
-      "file": "app/outputs/EvrimaReplayViewer/wetness-library.json",
-      "bytes": 548,
-      "sha256": "1e7541508b778abf9575496c57b8df7d9823f0ad8259b5f99e20462f28e71497"
-    },
-    {
-      "file": "app/outputs/EvrimaSkinEditor/animation-catalog.json",
-      "bytes": 67591,
-      "sha256": "54c01de3f638daca69289b533008f207340160b5cd95a7b68571cabb74f28bb1"
-    },
-    {
-      "file": "app/outputs/EvrimaSkinEditor/assets.json",
-      "bytes": 404335,
-      "sha256": "64ccb88270d1b148b4adb173e388c02eff9f3a6324a04ef1b50489888b2e45d5"
-    },
-    {
-      "file": "app/outputs/EvrimaSkinEditor/model-support.json",
-      "bytes": 8771,
-      "sha256": "c3b7c732b4eb7db5028622818847b673be8f30a36dc59010c730dfc376169454"
-    },
-    {
-      "file": "app/outputs/EvrimaSkinEditor/skin_animations.py",
-      "bytes": 6749,
-      "sha256": "6eee222b0c93ec32d71f9abd28e2fcd79cc40cad14445ba57527629d72bb09e8"
-    },
-    {
-      "file": "app/outputs/EvrimaSkinEditor/skin_assets.py",
-      "bytes": 14138,
-      "sha256": "7d29059d9dfcd3eb82d25afa9d35c383cae315e34df9f24dda61242cbc50a4f1"
-    },
-    {
-      "file": "app/outputs/EvrimaSkinEditor/skin_checkpoints.py",
-      "bytes": 2836,
-      "sha256": "4df23b2ee7c9983842d57addd1bb3d8a602d417d3546241b4a0caf91607c53e2"
-    },
-    {
-      "file": "app/outputs/EvrimaSkinEditor/skin_compare_ui.py",
-      "bytes": 17030,
-      "sha256": "109a2b65ffaf54aee613c2c17d8bcf102f186f0db182ae74b368faf69aa25027"
-    },
-    {
-      "file": "app/outputs/EvrimaSkinEditor/skin_discovery.py",
-      "bytes": 7392,
-      "sha256": "b723be0c2939ffdadb3221c1e54ba26d50a77013dad4e305639188fde433f87d"
-    },
-    {
-      "file": "app/outputs/EvrimaSkinEditor/skin_discovery_ui.py",
-      "bytes": 5629,
-      "sha256": "751b57fab9b8f4dade5bbf972b29fbeb12e7eb7c2afbb256cb386269bedf5442"
-    },
-    {
-      "file": "app/outputs/EvrimaSkinEditor/skin_document.py",
-      "bytes": 13665,
-      "sha256": "8abe87513245c8a8a679b7be5172d1b7a09d754fde768f11f2956b79bbeeeed0"
-    },
-    {
-      "file": "app/outputs/EvrimaSkinEditor/skin_editor.py",
-      "bytes": 63208,
-      "sha256": "47b4f47af5ed9ef45190edbce260e717004195625720de462176ffa684a58261"
-    },
-    {
-      "file": "app/outputs/EvrimaSkinEditor/skin_experiment_ui.py",
-      "bytes": 27935,
-      "sha256": "91e3760c141ced19dcc9d53d0ee7354613d4cd98000c5f842c0a72d11c3674ab"
-    },
-    {
-      "file": "app/outputs/EvrimaSkinEditor/skin_experiments.py",
-      "bytes": 10169,
-      "sha256": "ea00e8565c87c5a61f83451919f198014e750ebfc19ee2d2eae2c4a44811c859"
-    },
-    {
-      "file": "app/outputs/EvrimaSkinEditor/skin_help.py",
-      "bytes": 9279,
-      "sha256": "897c610f63408c1450649e19a57658af0ba3d225339c5d050abb35c924ee2a40"
-    },
-    {
-      "file": "app/outputs/EvrimaSkinEditor/skin_idle.py",
-      "bytes": 5342,
-      "sha256": "30b900ad650e18a47cee126eb2a3050832918f6f557bc227d4062657b9f62229"
-    },
-    {
-      "file": "app/outputs/EvrimaSkinEditor/skin_influence.py",
-      "bytes": 1777,
-      "sha256": "a1cfdc24c0c27fa45ba64f4146959659fe648e638b020d050c325baffb6b9d2a"
-    },
-    {
-      "file": "app/outputs/EvrimaSkinEditor/skin_influence_ui.py",
-      "bytes": 12371,
-      "sha256": "a509d791ba1ef03f037b22c9a77a88ecec64c1d4e65909fdf50627f33974b62c"
-    },
-    {
-      "file": "app/outputs/EvrimaSkinEditor/skin_lab_workflow.py",
-      "bytes": 7786,
-      "sha256": "89076099e97fcc81fa51ded42eba543c9ddf840e300f3d3a0d1ebbfe0bbbae3b"
-    },
-    {
-      "file": "app/outputs/EvrimaSkinEditor/skin_legacy_color.py",
-      "bytes": 3047,
-      "sha256": "ba94495f948de976f9cd7e3b5d260e8c87b2375a84d7fadff95f12c3d917973c"
-    },
-    {
-      "file": "app/outputs/EvrimaSkinEditor/skin_library.py",
-      "bytes": 3165,
-      "sha256": "4669b369a3a117b66a66773c43e07da7566a2b3cf5f1113c8bf6747053192012"
-    },
-    {
-      "file": "app/outputs/EvrimaSkinEditor/skin_library_ui.py",
-      "bytes": 14811,
-      "sha256": "a7273387cc87b7f0027ed924eddb4392c5d00282aae42fb66a8af1d07f71517a"
-    },
-    {
-      "file": "app/outputs/EvrimaSkinEditor/skin_lighting.py",
-      "bytes": 2647,
-      "sha256": "9d62a58a8a707cb63ae3cbff38e0ceb66a6435af91928167bc92df5dc1b37059"
-    },
-    {
-      "file": "app/outputs/EvrimaSkinEditor/skin_palettes.py",
-      "bytes": 10134,
-      "sha256": "7c7e984baa5390eb33df360e1c7a1b0b8d4ba87f8bc3a6d82cc138a30d4a99b9"
-    },
-    {
-      "file": "app/outputs/EvrimaSkinEditor/skin_pattern_audition.py",
-      "bytes": 19215,
-      "sha256": "20821d362ed320b3d1d2a3ac2e23cfc2e47dcc31ecc2fb3898899b4cd8320717"
-    },
-    {
-      "file": "app/outputs/EvrimaSkinEditor/skin_recovery.py",
-      "bytes": 3121,
-      "sha256": "bc860d66a83be513ca77c47fbb8afa378d68030e201e16b82049877135b10e8f"
-    },
-    {
-      "file": "app/outputs/EvrimaSkinEditor/skin_shapes.py",
-      "bytes": 3706,
-      "sha256": "c44c82e15a25aa971de43fcdf44b525a26747c65671d57369ae4ff0a872f2923"
-    },
-    {
-      "file": "app/outputs/EvrimaSkinEditor/skin_workflow.py",
-      "bytes": 13652,
-      "sha256": "fc341930ffe437cd7163e02d9fa8cb90f219ae9d1188f9507543c43ae616b2c1"
-    },
-    {
-      "file": "app/outputs/EvrimaSkinEditor/skin_workflow_ui.py",
-      "bytes": 19091,
-      "sha256": "023de8fdb63b60ab6e6bcc8926994e446e6fdf2542a152ccbfb4e5581e2d6f5f"
-    },
-    {
-      "file": "app/work/additional_eye_kernel.py",
-      "bytes": 10388,
-      "sha256": "c37aa9a3a9cd63a8077de54f521a39e410b2a60bce77cf2de613343b4f3c45c0"
-    },
-    {
-      "file": "app/work/dilophosaurus_color_kernel.py",
-      "bytes": 12121,
-      "sha256": "011beb1856d5e85e87cf428318946ff445f36a1ecc34bb20f3b5bf12be4913c6"
-    },
-    {
-      "file": "COLOR DISCOVERY.txt",
-      "bytes": 5750,
-      "sha256": "52f5da769ecf304c9c5dd69e7d954861649f85ab366659b7970b19a9038994cf"
-    },
-    {
-      "file": "CREDITS.txt",
+      "file": "Documentation/CREDITS.txt",
       "bytes": 441,
       "sha256": "f68bed6ebf442589eb651c3428b61b7adb4531c4333e949a78565fde014566c5"
     },
     {
-      "file": "launch.py",
-      "bytes": 1522,
-      "sha256": "58c852da12919172d95d069c6ba66ef3f02a8425fa25370f71f581a6f6caf023"
+      "file": "Documentation/Check-Editor.cmd",
+      "bytes": 290,
+      "sha256": "73f88f1b2c1498f48ed59598923d73d8d6ed0f3abaf83c3484ae057cfba49f38"
     },
     {
-      "file": "Open Skin Studio.cmd",
-      "bytes": 691,
-      "sha256": "134a19f2e84b0d20ab290061db69c86ef30a5fcbcaea9c0c23811ebfcb037386"
+      "file": "Documentation/MAINTENANCE.txt",
+      "bytes": 16647,
+      "sha256": "9d76890d482470a0d698efceba94eb18bb5ad064166da2c0e4e163fbc5b5af33"
     },
     {
-      "file": "READ ME.txt",
-      "bytes": 2131,
-      "sha256": "8201951e833029dd6221d129e3e0477ff77a4fd96b2e87d96b7ed131bbdc4e41"
+      "file": "Documentation/RUNTIME-INVENTORY.json",
+      "bytes": 16426,
+      "sha256": "845d94100df9e96d9b911b11616f9030005bc9df4d6183c754dd36e55ab0c3fa"
     },
     {
-      "file": "TECHNICAL NOTES.txt",
-      "bytes": 9049,
-      "sha256": "b1537cdcfd7d515d42f0b1a7af84811e4c3d4640ef0805e2aecbbb88e46c6e48"
+      "file": "Documentation/TECHNICAL NOTES.txt",
+      "bytes": 20726,
+      "sha256": "0c71da1cae90d349f584b54a89963634a648e269287ecd7bb1686efddebde1d0"
     },
     {
-      "file": "THIRD-PARTY-NOTICES.txt",
-      "bytes": 553,
-      "sha256": "ca43e140d531fd4be0835450d39f3c464eca33ee8679978e820da503a08890a7"
+      "file": "Documentation/THIRD-PARTY-NOTICES.txt",
+      "bytes": 1281,
+      "sha256": "a5bde965ef0565db82bbd2472f306f2ad5efb43ddb2268a9c396f166277e646b"
     },
     {
-      "file": "VALIDATION.txt",
-      "bytes": 1590,
-      "sha256": "f8c7bf4d24ff413fb25efdc7cbbb8a4d9425951157df81737a4ce55f706f20ee"
+      "file": "Documentation/VALIDATION.txt",
+      "bytes": 10602,
+      "sha256": "fb1bcabecaf73c9505c99abbb3feddf67f9321a5eedc9c42703f499d8fa78fd4"
     },
     {
-      "file": "version.json",
-      "bytes": 330,
-      "sha256": "ae899202753e9beeffb19694b52588dce279b1550cd5f717a530ad5ec8307ede"
+      "file": "Documentation/Verify-Installation.cmd",
+      "bytes": 200,
+      "sha256": "e6e58247ffd8d9bb9b02334489a0c26a41990c308f3b8a43f18680f9b4108751"
     },
     {
-      "file": "WHAT IS NEW.txt",
-      "bytes": 2321,
-      "sha256": "be1580366a7e65272dad0614e342a540275ccadeceda42c1e4e3e87eb2ed2828"
+      "file": "Documentation/WHAT IS NEW.txt",
+      "bytes": 2740,
+      "sha256": "c82a632cf7be7898d38eac2e92e855b3e2e10a1beccfe7badc68957bb35854cc"
+    },
+    {
+      "file": "Open-Skin-Studio.cmd",
+      "bytes": 577,
+      "sha256": "3469a8263485bbcf30d95fba40fc8737000e1b7fdedf7ed29dd8f7bdda862307"
+    },
+    {
+      "file": "START-HERE.txt",
+      "bytes": 3307,
+      "sha256": "87268967c6616a5dc8e1cbf51bbf5f933806a67d97d6da8eb1f87b08959c2c06"
+    },
+    {
+      "file": "app/check_editor.py",
+      "bytes": 7140,
+      "sha256": "351a3fc6115f00da0562af3dd5ebe6aa329e3f4140da0a9b393695eef89f6636"
+    },
+    {
+      "file": "app/kernels/additional_eye_kernel.py",
+      "bytes": 10388,
+      "sha256": "c37aa9a3a9cd63a8077de54f521a39e410b2a60bce77cf2de613343b4f3c45c0"
+    },
+    {
+      "file": "app/kernels/dilophosaurus_color_kernel.py",
+      "bytes": 12121,
+      "sha256": "011beb1856d5e85e87cf428318946ff445f36a1ecc34bb20f3b5bf12be4913c6"
+    },
+    {
+      "file": "app/launch.py",
+      "bytes": 2051,
+      "sha256": "eb0c6518011139166e6cff826abd21dfd1d7ed37f94f61f9a095ce0fbd4078bb"
+    },
+    {
+      "file": "app/studio/assets/morph-coverage.json",
+      "bytes": 18922,
+      "sha256": "6a7e573bdccd29dc8ba431094d8173a4b5e0f3b164f97a056512cd671c3e8fe3"
+    },
+    {
+      "file": "app/studio/editor/animation-catalog.json",
+      "bytes": 67591,
+      "sha256": "54c01de3f638daca69289b533008f207340160b5cd95a7b68571cabb74f28bb1"
+    },
+    {
+      "file": "app/studio/editor/assets.json",
+      "bytes": 592174,
+      "sha256": "a51304eef0e2b1e85a7f60e718876c71e4eb043d5a270c7c2fdcad70f1ae6603"
+    },
+    {
+      "file": "app/studio/editor/model-support.json",
+      "bytes": 8771,
+      "sha256": "c3b7c732b4eb7db5028622818847b673be8f30a36dc59010c730dfc376169454"
+    },
+    {
+      "file": "app/studio/editor/skin_animations.py",
+      "bytes": 1354,
+      "sha256": "d8fb38e17734867a5bd1074f49f3c10c7c3c26b30c9fd96e27651a28e4ce8c26"
+    },
+    {
+      "file": "app/studio/editor/skin_assets.py",
+      "bytes": 17163,
+      "sha256": "6e35feb106b7a67f54971df1db427650b5e5f3313c3be52812cf07e156bcb0b9"
+    },
+    {
+      "file": "app/studio/editor/skin_checkpoints.py",
+      "bytes": 2836,
+      "sha256": "4df23b2ee7c9983842d57addd1bb3d8a602d417d3546241b4a0caf91607c53e2"
+    },
+    {
+      "file": "app/studio/editor/skin_compare_ui.py",
+      "bytes": 18118,
+      "sha256": "814885b34ef32432851856976c11ce8646fe339cd98594333ecc2fbbf32405c7"
+    },
+    {
+      "file": "app/studio/editor/skin_discovery.py",
+      "bytes": 7392,
+      "sha256": "b723be0c2939ffdadb3221c1e54ba26d50a77013dad4e305639188fde433f87d"
+    },
+    {
+      "file": "app/studio/editor/skin_discovery_ui.py",
+      "bytes": 5365,
+      "sha256": "54e5b8256d84655562ee5dc950e711553a7f8d3c221ae30b91c5047723fa7701"
+    },
+    {
+      "file": "app/studio/editor/skin_document.py",
+      "bytes": 13481,
+      "sha256": "ab60d5a6ee96cfa9c4d7ebb3f00eb18626ed4b9821ee2205b734ed31d78c9172"
+    },
+    {
+      "file": "app/studio/editor/skin_editor.py",
+      "bytes": 58943,
+      "sha256": "891b4f18dbeb8e259f72b3e77dbfb4ae305498a92105847cc52c9e7e32c67d4b"
+    },
+    {
+      "file": "app/studio/editor/skin_experiment_ui.py",
+      "bytes": 24667,
+      "sha256": "555162e73e21329eecd636556d85694ea6c6a257dcc7201946cc0a82c0573ff8"
+    },
+    {
+      "file": "app/studio/editor/skin_experiments.py",
+      "bytes": 10169,
+      "sha256": "ea00e8565c87c5a61f83451919f198014e750ebfc19ee2d2eae2c4a44811c859"
+    },
+    {
+      "file": "app/studio/editor/skin_help.py",
+      "bytes": 26288,
+      "sha256": "023b053fa3438d757106f1ac552a78605dda313ac63759aaca9ab8bf93f74ef4"
+    },
+    {
+      "file": "app/studio/editor/skin_idle.py",
+      "bytes": 5410,
+      "sha256": "6088bdc3c2c9d4c57d4ec26cbbefb02b842594866a1d806a6566f0be02b310fc"
+    },
+    {
+      "file": "app/studio/editor/skin_influence.py",
+      "bytes": 1777,
+      "sha256": "a1cfdc24c0c27fa45ba64f4146959659fe648e638b020d050c325baffb6b9d2a"
+    },
+    {
+      "file": "app/studio/editor/skin_influence_ui.py",
+      "bytes": 12799,
+      "sha256": "fa31ddeb2ac15ec09b643898c1ab116cbb53d1fcfa7f2dfeaf8f7cd1402cb387"
+    },
+    {
+      "file": "app/studio/editor/skin_lab_workflow.py",
+      "bytes": 7334,
+      "sha256": "5ba2c02fa06d5fd4f54d69950d227f6bca762e348ad16f02739a8b9f58a22acc"
+    },
+    {
+      "file": "app/studio/editor/skin_legacy_color.py",
+      "bytes": 3047,
+      "sha256": "ba94495f948de976f9cd7e3b5d260e8c87b2375a84d7fadff95f12c3d917973c"
+    },
+    {
+      "file": "app/studio/editor/skin_library.py",
+      "bytes": 6277,
+      "sha256": "f1bb4c7eee51531a70880382f03d5ffd24e6a98c7f2a73babce51e14dc7dbdb7"
+    },
+    {
+      "file": "app/studio/editor/skin_library_ui.py",
+      "bytes": 28345,
+      "sha256": "0164b7ded76b3a7427e56ec765a01aa7093faf33caad3637aa5550c12904cece"
+    },
+    {
+      "file": "app/studio/editor/skin_lighting.py",
+      "bytes": 5770,
+      "sha256": "2db5999120c937988a77423e8a03b9c22021909cd7d1c97f31ab6958b6efa170"
+    },
+    {
+      "file": "app/studio/editor/skin_palettes.py",
+      "bytes": 3389,
+      "sha256": "0ab980f28b0c7e5f497625fad5f490062093a77ba3884a3dd7e4d96fa0a55f3a"
+    },
+    {
+      "file": "app/studio/editor/skin_pattern_audition.py",
+      "bytes": 19832,
+      "sha256": "470ac228e27d1c822390afd5f5d84f56a19f296f0e47e0f8cf561da985caa2eb"
+    },
+    {
+      "file": "app/studio/editor/skin_preview_cache.py",
+      "bytes": 2309,
+      "sha256": "6408b8cdab356affa1df028da240750b3ffb6e9b0197dc5befb6a512e0ec8520"
+    },
+    {
+      "file": "app/studio/editor/skin_recovery.py",
+      "bytes": 3199,
+      "sha256": "300ab87c9d09b44388a9638d2f00d29675b2e8820fb3929d88e80d40f7bd386e"
+    },
+    {
+      "file": "app/studio/editor/skin_shapes.py",
+      "bytes": 3706,
+      "sha256": "c44c82e15a25aa971de43fcdf44b525a26747c65671d57369ae4ff0a872f2923"
+    },
+    {
+      "file": "app/studio/editor/skin_workflow.py",
+      "bytes": 16322,
+      "sha256": "23aca4ea689c88d83624b267f9796171c3e2380a21da60d8fe9b549854f18e99"
+    },
+    {
+      "file": "app/studio/editor/skin_workflow_ui.py",
+      "bytes": 20966,
+      "sha256": "fc29a80e7cb78264768cedb3ee2c956d5200bb634a2bb0f30b84b01341a8e9c8"
+    },
+    {
+      "file": "app/studio/editor/studio_angles.py",
+      "bytes": 11413,
+      "sha256": "a6ffb34b13d7d36acaf69fd2842873dec058c3f6c0db795832f7fc490f81ef75"
+    },
+    {
+      "file": "app/studio/editor/studio_antialias.py",
+      "bytes": 4627,
+      "sha256": "822b1655c320f45cdba4d9173e5e329ced5114c38be51dc571ece128d9f7bf93"
+    },
+    {
+      "file": "app/studio/editor/studio_batch.py",
+      "bytes": 23701,
+      "sha256": "b5339bf825ea23d5792ccda15e9bd886e48d98be773747c556ed2abf31115384"
+    },
+    {
+      "file": "app/studio/editor/studio_batch_files.py",
+      "bytes": 5570,
+      "sha256": "0f7d19dcaf3e31827e2d9e3eac0c038a531eea160e392a85d96d2b45ab9b07cb"
+    },
+    {
+      "file": "app/studio/editor/studio_bindings.py",
+      "bytes": 618,
+      "sha256": "dac37bf7a777211e03a6c9b7a10283190dc57571ca3d8d6b95d91c9f1d1b3cbb"
+    },
+    {
+      "file": "app/studio/editor/studio_browser.py",
+      "bytes": 16822,
+      "sha256": "f92c431f144eba75976898c96f2b4cded2bbeaf9d5bdabfafb3327def06819cc"
+    },
+    {
+      "file": "app/studio/editor/studio_cinema.py",
+      "bytes": 21053,
+      "sha256": "ba7cdb09aff8053fdef27cdc3c7a9aecc78dec38ba22b4713ab251b9d9aba76f"
+    },
+    {
+      "file": "app/studio/editor/studio_clearing.py",
+      "bytes": 17267,
+      "sha256": "e5ec5957e13a55cddded2a66cace442a99dee6185d5a68511ef5a915aafe87e0"
+    },
+    {
+      "file": "app/studio/editor/studio_color.py",
+      "bytes": 17890,
+      "sha256": "ecf7bce1489795a2760747abe9cd89ca62a7990e89cc3c291cecb04726b09e7a"
+    },
+    {
+      "file": "app/studio/editor/studio_compare.py",
+      "bytes": 20185,
+      "sha256": "35f32941e18fe502fc4feed03962e1d18dae4b3be7a2a3e83dfb2b5000de6bc4"
+    },
+    {
+      "file": "app/studio/editor/studio_composition.py",
+      "bytes": 5323,
+      "sha256": "697720b441af0cc0f8ee882a467312c06628d86ca707cee10651eef40297096b"
+    },
+    {
+      "file": "app/studio/editor/studio_export.py",
+      "bytes": 9429,
+      "sha256": "74cd7621a3254d6f7e093c0c059ab9ae038b236517e586cdd93ad6d243206c59"
+    },
+    {
+      "file": "app/studio/editor/studio_features.py",
+      "bytes": 3537,
+      "sha256": "6c7a9e34f0f790b3616136b7e6b03bbe17af02a5a31e20deabce4442c0e65fd3"
+    },
+    {
+      "file": "app/studio/editor/studio_gallery.py",
+      "bytes": 11219,
+      "sha256": "26f1b6d0a0b17f6fa75dbef83103d457af1dc01f80dd93d9a6aafb9fa98a4fc0"
+    },
+    {
+      "file": "app/studio/editor/studio_harmony.py",
+      "bytes": 13539,
+      "sha256": "d3b7e8c4454c0b89f4cb34db667670f5f0091fd85599f376bf7c40dd28f8a778"
+    },
+    {
+      "file": "app/studio/editor/studio_history.py",
+      "bytes": 17200,
+      "sha256": "c591cc5709ecb2be5cdf1a82751179ae582ba6b5fd87245605a6a607b26b6875"
+    },
+    {
+      "file": "app/studio/editor/studio_inspect.py",
+      "bytes": 23661,
+      "sha256": "7f2830b78aa24ed1a1dc34be65e4a6a8d764395d67794ff9e8a3e2abb23f0ea9"
+    },
+    {
+      "file": "app/studio/editor/studio_inspector.py",
+      "bytes": 12619,
+      "sha256": "7509ff9c74f8b4a9501ffe723343c4936cfac9841a3c851ab228a56db2f5b230"
+    },
+    {
+      "file": "app/studio/editor/studio_lab.py",
+      "bytes": 16451,
+      "sha256": "ca9189942abaa9e2f3772c5157fb7f3a72f63bd4f5398a286e807eea4f288e58"
+    },
+    {
+      "file": "app/studio/editor/studio_lights.py",
+      "bytes": 6142,
+      "sha256": "53406e8e0564e72ae436a2821d87b4db8a2c5d3ed45d8f3b58ce1d49d4c3d5db"
+    },
+    {
+      "file": "app/studio/editor/studio_motion.py",
+      "bytes": 2029,
+      "sha256": "9514276d8c6e096f32249cba9aa0d0996321b873ece82ca4f4a34ccde4b1e0c5"
+    },
+    {
+      "file": "app/studio/editor/studio_palettes.py",
+      "bytes": 16342,
+      "sha256": "43c2714596d612556cb56cd4f1a68167501d67433a8b9230f4639dca5dbed2e7"
+    },
+    {
+      "file": "app/studio/editor/studio_photo.py",
+      "bytes": 12466,
+      "sha256": "533a07d21dfed286bf1545b57a8425e304cfe1bca9762c6f289b008c3b294e19"
+    },
+    {
+      "file": "app/studio/editor/studio_portrait.py",
+      "bytes": 7032,
+      "sha256": "74a77a27f65de8c864013cab6bb506226769bc52b26214507798c31c0f7dea2b"
+    },
+    {
+      "file": "app/studio/editor/studio_presets.py",
+      "bytes": 2392,
+      "sha256": "083cbda431fe472f25a80e9bd0540f690fc67ca5a1ce18713161abc1c3e109fa"
+    },
+    {
+      "file": "app/studio/editor/studio_preview.py",
+      "bytes": 5587,
+      "sha256": "f397173888babbca210133413e7e312be9d3bc4342a10fe3dfe4baeac93ae489"
+    },
+    {
+      "file": "app/studio/editor/studio_recent.py",
+      "bytes": 3243,
+      "sha256": "62f7936acf7fcd92952669dae80d6c77a81a30a3a0db5e5b4875048da7376602"
+    },
+    {
+      "file": "app/studio/editor/studio_reference.py",
+      "bytes": 14312,
+      "sha256": "46d93716d4a9a1247e8c3f5a030afd8efb4ff8ba68f1d066487e894bde716dac"
+    },
+    {
+      "file": "app/studio/editor/studio_regions.py",
+      "bytes": 4874,
+      "sha256": "58732132cc755a8d0e5f296601f57d2ba55b15d89a101bcd5e0e600b1fec2310"
+    },
+    {
+      "file": "app/studio/editor/studio_scene.py",
+      "bytes": 12931,
+      "sha256": "c6b1468519a58f1d1bf7bb21da1e9b5a4eaaf56f1dcd750b6b5bf92fc7bc5bff"
+    },
+    {
+      "file": "app/studio/editor/studio_scene_ui.py",
+      "bytes": 16700,
+      "sha256": "0c3f9bd65b13901947539847105f913e9cd8c3d599251bd582d1ce5df21b4683"
+    },
+    {
+      "file": "app/studio/editor/studio_setups.py",
+      "bytes": 5904,
+      "sha256": "38e14c006f8d9491d6d08733f2cb13da7f9e52ed1c727312d59828714ae9adeb"
+    },
+    {
+      "file": "app/studio/editor/studio_sheet.py",
+      "bytes": 12035,
+      "sha256": "7aba5643c4f3c11e34a123797c98dc512003e2da050c1b8d0eb1f301e48b6b7f"
+    },
+    {
+      "file": "app/studio/editor/studio_species.py",
+      "bytes": 10611,
+      "sha256": "e45b987abab0c2eefc48d45c1c45c29b6c357312d8ed98e09c608b7c01701566"
+    },
+    {
+      "file": "app/studio/editor/studio_theme.py",
+      "bytes": 4896,
+      "sha256": "be15fc3d07af6e6d95fb373ecca642be1d3550a25557a252f252d4d5ba9362ad"
+    },
+    {
+      "file": "app/studio/editor/studio_transfer.py",
+      "bytes": 9577,
+      "sha256": "1c355f568fd7d867b9406702f28cb98609d41efb41c1727496e2b917c5c70c13"
+    },
+    {
+      "file": "app/studio/editor/studio_turntable.py",
+      "bytes": 15668,
+      "sha256": "8b962dd4968f830e3fe2c4540c1c97e3bc34c57f0b0bf587010ad4d982c45b69"
+    },
+    {
+      "file": "app/studio/editor/studio_workspace.py",
+      "bytes": 36587,
+      "sha256": "a8261a93d044b0b43c9818bf746fdbd2c99158c09b59a07c9bffb9b7a74674c0"
+    },
+    {
+      "file": "app/studio/editor/texture-changes/comparison.json",
+      "bytes": 186421,
+      "sha256": "dc95fbf97ce2bef1c8a4e5a4769560d1662888293fb8505922aeb13a69803fa2"
+    },
+    {
+      "file": "app/studio/editor/texture_updates.py",
+      "bytes": 18966,
+      "sha256": "f760cffbbb992e690c513e277196304c9b8f5fc17593f11027f77b737704a1db"
+    },
+    {
+      "file": "app/studio/rendering/blood-library.json",
+      "bytes": 1050,
+      "sha256": "846cf2aea44aadf91a2fbfb2074aa56ef6390a304b782c0540a15b47a014b1cb"
+    },
+    {
+      "file": "app/studio/rendering/dinosaur-models.json",
+      "bytes": 5849,
+      "sha256": "846a8dd483662c9324f26bd363f84ebe9b76eeed5fdcf11e9b8c2cd20354a963"
+    },
+    {
+      "file": "app/studio/rendering/dinosaur_masked_normal.glsl",
+      "bytes": 3039,
+      "sha256": "828a66f3501c6a19b14cf01e38166d844dba532194624cc73dda7b98a0b4a3e5"
+    },
+    {
+      "file": "app/studio/rendering/dinosaur_models.py",
+      "bytes": 6356,
+      "sha256": "1688e786caf2374375b4b823de2313f0f5a077835ceffb60ed5b48c699fe085f"
+    },
+    {
+      "file": "app/studio/rendering/dinosaur_skins.py",
+      "bytes": 15466,
+      "sha256": "86b20e00bf9357ba2b7a253cec82ecc6c1b9101c4173051ae6418145a0d5d0ed"
+    },
+    {
+      "file": "app/studio/rendering/dinosaur_surface.py",
+      "bytes": 21541,
+      "sha256": "a5930627bba1c04a3639ec83cb08d07afbe52eb1c6c0b65cc226a546f37657b1"
+    },
+    {
+      "file": "app/studio/rendering/eye-library.json",
+      "bytes": 8209,
+      "sha256": "c3b9677d673885630248b5246f9d0d2b8211fcb0cfd66dbb61d9b0b99f6a749a"
+    },
+    {
+      "file": "app/studio/rendering/eye_color_kernel.py",
+      "bytes": 10388,
+      "sha256": "baa7a35a78274e9fcee877756d4c2e4c9576ab12c2048ebcbf7927999378a4a0"
+    },
+    {
+      "file": "app/studio/rendering/injury-library.json",
+      "bytes": 924,
+      "sha256": "abd520afda73e9163b7163ae6076ed64a1c9e70f208b4c4932d609fcfe99e6c0"
+    },
+    {
+      "file": "app/studio/rendering/mesh_renderer.py",
+      "bytes": 20055,
+      "sha256": "a024852ec823aca2cdcb5562fd30eef2d0659aef0944d1093972b7aefc2d3624"
+    },
+    {
+      "file": "app/studio/rendering/morph_library.py",
+      "bytes": 4419,
+      "sha256": "9ebad6c5ffe9e81c3efbfd8850ce016aad5d93c570c40d973333baf143878049"
+    },
+    {
+      "file": "app/studio/rendering/reflectance-library.json",
+      "bytes": 2881,
+      "sha256": "988abaaf9c55688857152cf65afe052dd63de7d69ddc473ea766a63a93576995"
+    },
+    {
+      "file": "app/studio/rendering/skin-library.json",
+      "bytes": 43693,
+      "sha256": "5388852ca03376ea202f286ff405e2db6102d659c1a0c4c3cde166cdf23bd75d"
+    },
+    {
+      "file": "app/studio/rendering/skin_blood.glsl",
+      "bytes": 673,
+      "sha256": "47f4c45c5cbd6ff0e63c9faabc4c8e9019257cede59391e62ce625d50ce8b8bf"
+    },
+    {
+      "file": "app/studio/rendering/skin_color_kernel.py",
+      "bytes": 11920,
+      "sha256": "fd21819411aaa713e6ed239d16676fc476745142ee191e80c11c6a28f80e9c16"
+    },
+    {
+      "file": "app/studio/rendering/skin_injury.glsl",
+      "bytes": 821,
+      "sha256": "cd8980a5f6460b6262875d2dc0f4c4bbcaba7478a1bf76d083ccc17bdfabf6b1"
+    },
+    {
+      "file": "app/studio/rendering/skin_normal.glsl",
+      "bytes": 2895,
+      "sha256": "43fbab8119a36a9e3078fe807acd1e0475102c9e46facebef6b6aad6bee9c694"
+    },
+    {
+      "file": "app/studio/rendering/skin_reflectance.glsl",
+      "bytes": 216,
+      "sha256": "ac1f44b4fe560a6f3966ad3c847a3ed41a3b6dbc2f414f192cb8a8ebf5255523"
+    },
+    {
+      "file": "app/studio/rendering/skin_texture_filter.py",
+      "bytes": 1551,
+      "sha256": "9edd6dd2eb0b9b7a765d6b423e949334d60be693938709c71fd37c0161acecf0"
+    },
+    {
+      "file": "app/studio/rendering/skin_wetness.glsl",
+      "bytes": 492,
+      "sha256": "719b8049c90b9944dff69899b80a9dd20fdb565ab3b41089fa1aac32202a1d96"
+    },
+    {
+      "file": "app/studio/rendering/studio_camera.py",
+      "bytes": 1388,
+      "sha256": "878813e44a0b2383197b520f6cd2ae82e867bbb9230f5353a940d142286bdd01"
+    },
+    {
+      "file": "app/studio/rendering/surface-library.json",
+      "bytes": 7720,
+      "sha256": "e031589bfbdb2b3fd5f334469cf1f542d59bd8e678b1538663de0ff34a71f66a"
+    },
+    {
+      "file": "app/studio/rendering/wetness-library.json",
+      "bytes": 548,
+      "sha256": "1e7541508b778abf9575496c57b8df7d9823f0ad8259b5f99e20462f28e71497"
+    },
+    {
+      "file": "app/verify.py",
+      "bytes": 1451,
+      "sha256": "cb10258f1db38a167cd4a077106c2ae14f06b83acc8534dc6ab1d686b05e4f71"
+    },
+    {
+      "file": "app/version.json",
+      "bytes": 632,
+      "sha256": "1174e5333a2b4ef5ee0b07b95e86c2fe338819807bb549f83722321963c581f1"
     }
   ]
 }

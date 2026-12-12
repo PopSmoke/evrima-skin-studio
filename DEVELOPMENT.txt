@@ -1,23 +1,26 @@
-SKIN STUDIO SOURCE — 1.4.1 IDLE EDITION
+EVRIMA SKIN STUDIO   /   1.14.0 PREVIEW
 
-This source snapshot matches the published 1.4.1 package. It includes the
-application Python, GLSL shaders, small JSON catalogs, launcher and user guides.
-SOURCE-MANIFEST.json records the original release checksums for copied files.
+The application source, shaders, small catalogs, launcher and guides here
+match the Windows preview byte for byte. SOURCE-MANIFEST.json lists the
+size and SHA-256 of each copied file. Git attributes preserve line endings.
 
-Large dependencies remain in the release ZIP: bundled Python/Tcl/Tk runtime,
-models, morph data, idle clips, textures, palette images and their bulk catalog.
-No additional game installation is required to run the complete release.
+The complete package also contains its Windows runtime, meshes, textures,
+animations, morphs, stage data, palette images, bulk catalogs and install
+manifest. A source checkout alone cannot run the editor. Use matching
+1.14.0 Preview files for development. Earlier releases have different
+layouts and asset catalogs.
 
-For local code changes, extract the complete release into a development folder.
-Copy edited repository files into that folder at the same relative paths.
-Keep an unchanged copy of the release for comparison. Launch the development
-folder's Open Skin Studio.cmd to use its bundled runtime and assets.
+1. Extract a clean copy of the complete preview. Run the installation
+   check in Documentation before working on the files.
+2. Keep that verified copy intact. Create a second folder for development
+   and overlay the files you change at their matching relative paths.
+3. Open Open-Skin-Studio.cmd in the development copy. Check-Editor.cmd
+   in Documentation exercises the editor and graphics driver. Pass
+   --catalog to render the complete pattern catalog.
+4. For rendering changes, check the integrity entries in assets.json.
+   Verify any refreshed hashes against the actual files and test the
+   visible result. Keep the original distribution manifest unchanged.
 
-Some recovered rendering modules have integrity hashes in assets.json. Editing
-those files requires updating their corresponding catalog hashes and validating
-the changed rendering. This is separate from the published release's checksum.
-
-The application source is not a complete reproduction of the research workspace
-or an automated asset-extraction/release-build pipeline. Source code (zip) on a
-GitHub release reflects that release's tag; the existing v1.4.1 tag predates this
-source import. Browse main for these files, or use the full application ZIP.
+Read Documentation/MAINTENANCE.txt for module boundaries and checks.
+Keep local preferences, recovery files, personal designs and screenshots
+out of commits. Distribute the complete Windows package via Releases.
